@@ -51,6 +51,12 @@ graphic as a 300 dpi TIF, which `generate_toc_graphic.py` produces by calling
 ImageMagick's `magick`. Without it on `PATH` the script still writes the PNG
 and PDF and says it skipped the TIF.
 
+Anything under `benchmark/` or `doe/` compiles `redshift-ms` from source, which
+needs a Rust toolchain and, on Linux, `pkg-config` plus the fontconfig
+development headers (`sudo apt install pkg-config libfontconfig-dev`, or
+`sudo dnf install pkgconf-pkg-config fontconfig-devel`). The figure scripts
+above need none of that.
+
 ## Which script makes what
 
 Each row gives the plotting step and, where the plot consumes something other
