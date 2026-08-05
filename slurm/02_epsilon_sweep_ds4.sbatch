@@ -76,6 +76,9 @@ for ds in PXD000561 PXD000865 PXD004452; do
     N_ROWS=$(( $(wc -l < "$GRID") - 1 ))
     echo "-- $ds: running $N_ROWS epsilon points (concurrency $CONCURRENCY, $RAYON_NUM_THREADS threads/run)"
 
+    # As-run path. The maintained version of this runner is doe/run_grid.py in
+    # this repository; it takes the same flags except --n-rows, which it no
+    # longer needs. Use that one for a fresh run.
     "$MAMBA_EXE" run -r "$MAMBA_ROOT_PREFIX" -n "$ENV_NAME" python3 \
         "$MANIFESTS/run_all_local.py" \
         --grid-csv "$GRID" \

@@ -4,11 +4,11 @@ Epsilon sweep grid for the proteomics preset (Table: Proteomics epsilon sweep).
 Every factor except epsilon is pinned to the shipped proteomics preset, so the
 resulting rows differ in epsilon alone and can be placed in one table. The
 factor levels here are the winning levels of the 8-factor screen produced by
-../../dataset_manifests/generate_doe_grid.py.
+doe/generate_grid.py.
 
-Output schema is identical to that screening grid, so the same runner
-(run_doe_row.py / run_all_local.py) and the same evaluator
-(evaluate_clustering.py) apply unchanged.
+Output schema is identical to that screening grid, so the same runners
+(doe/run_row.py for one point, doe/run_grid.py for a whole grid) and the same
+evaluator (doe/evaluate_clustering.py) apply unchanged.
 
 Usage:
   python3 generate_epsilon_grid.py --dataset PXD000561 \
