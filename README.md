@@ -29,6 +29,28 @@ Related repositories:
 
 ## Setup
 
+### With Docker
+
+The `Dockerfile` builds the whole environment from a bare Ubuntu image: the
+RedshiftMS CLI, the Python bindings, and this repository's scripts. It
+regenerates the data-free figures as part of the build, so a successful build
+is itself the check that the environment is complete.
+
+```bash
+docker build -t redshiftms-paper .
+docker run --rm -it redshiftms-paper
+```
+
+Datasets are not baked into the image. Mount them and point
+`REDSHIFT_SPECTRA_DIR` at the mount:
+
+```bash
+docker run --rm -it -v /path/to/datasets:/data \
+    -e REDSHIFT_SPECTRA_DIR=/data redshiftms-paper
+```
+
+### Without Docker
+
 Python 3.10 or newer, and nothing else for the figures that need no external
 data:
 

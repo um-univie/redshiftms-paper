@@ -16,7 +16,8 @@
 
 FROM ubuntu:24.04
 
-ENV DEBIAN_FRONTEND=noninteractive
+ENV DEBIAN_FRONTEND=noninteractive \
+    MPLBACKEND=Agg
 
 # pkg-config and the fontconfig headers are required: the plotting support in
 # OxideMS links against fontconfig, so the Rust build fails without them.
