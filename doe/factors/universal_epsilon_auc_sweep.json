@@ -1,0 +1,15 @@
+{
+  "_comment": "Phase 2 of the universal (cross-domain) preset search. Auxiliary factors (fragment_tolerance, precursor_tolerance, transform, top_n_peaks, min_peaks, min_relative_intensity) are fixed at the Phase 1 winner (see shortlist_universal_auxiliary.py output, ranked by worst-case crude AUC across 3 proteomics + 3 metabolomics benchmarks). This phase varies epsilon over a fine grid (the free, user-facing tradeoff dial) crossed with min_mz_range at {50, 100} -- the one factor with a confirmed direction split between domains (inert 100-250 for proteomics, dominant/monotonic lower-is-better 50-100 for metabolomics) -- to get a proper trapezoidal purity-vs-completeness AUC per benchmark and settle min_mz_range's universal value.",
+  "factors": [
+    {"name": "epsilon", "flag": "--epsilon", "levels": [0.02, 0.05, 0.1, 0.2, 0.3, 0.5], "format": "{}"},
+    {"name": "min_mz_range", "flag": "--min-mz-range", "levels": [50, 100], "format": "{}"}
+  ],
+  "fixed_args": [
+    "--fragment-tolerance", "0.05da",
+    "--precursor-tolerance", "20ppm",
+    "--transform", "none",
+    "--top-n-peaks", "150",
+    "--min-peaks", "3",
+    "--min-relative-intensity", "0.0"
+  ]
+}

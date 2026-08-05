@@ -1,0 +1,37 @@
+# Environment for the falcon / redshift-ms / Incremental_Clustering comparison.
+#
+# falcon is pulled from XianghuWang-287/falcon@public-version (not upstream
+# bittremieuxlab/falcon) because Incremental_Clustering's internal clustering
+# step shells out to this fork's CLI specifically -- swapping in upstream
+# falcon changes its output format and breaks incremental_clustering_sep_ver.py.
+#
+# thermorawfileparser is pinned to 1.4.5 to match the version cited in the
+# publication's Experimental Section for raw -> MGF conversion.
+name: ms_cluster_eval
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+channel_priority: strict
+dependencies:
+  - python=3.10
+  - pandas=1.5.0
+  - pyteomics=4.7.1
+  - libglib
+  - libstdcxx-ng
+  - gcc=12.2.0
+  - thermorawfileparser=1.4.5
+  - pip:
+    - numpy==1.23.4
+    - xmltodict
+    - requests
+    - tqdm
+    - psutil
+    - h5py
+    - pyopenms==3.0.0
+    - spectrum-utils==0.3.5
+    - pymzml
+    - numcodecs
+    - pyarrow
+    - joblib
+    - git+https://github.com/XianghuWang-287/falcon.git@public-version

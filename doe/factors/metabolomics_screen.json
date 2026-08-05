@@ -1,0 +1,14 @@
+{
+  "_comment": "8-factor 2-level full-factorial screen (256 runs) for the metabolomics preset, mirroring proteomics_screen.json's methodology. Several levels are directly informed by the published metabolomics preset tuning (oxidems_lib/publication/main.tex, 'Tuning and Validation of the Metabolomics Preset'): min_mz_range 100->50 was reported as the dominant completeness lever (>2x coverage), min_peaks relaxed 5->3, and the relative-intensity floor removed (0.01->0.0) in the final tuned preset. epsilon and precursor_tolerance bracket the current ClusterEngine default (epsilon=0.1, 20ppm) the same wide way the proteomics screen did, since the paper reports epsilon as the primary purity determinant without giving its exact tested levels. transform intentionally excludes log: the paper found log is not scale-invariant and collapses completeness on raw (non-base-peak-normalized) instrument data, even though it can look good on normalized library spectra -- not a safe default candidate regardless of in-library performance.",
+  "factors": [
+    {"name": "epsilon", "flag": "--epsilon", "levels": [0.05, 0.3], "format": "{}"},
+    {"name": "fragment_tolerance", "flag": "--fragment-tolerance", "levels": [0.02, 0.05], "format": "{}da"},
+    {"name": "precursor_tolerance", "flag": "--precursor-tolerance", "levels": [10, 20], "format": "{}ppm"},
+    {"name": "transform", "flag": "--transform", "levels": ["none", "sqrt"], "format": "{}"},
+    {"name": "top_n_peaks", "flag": "--top-n-peaks", "levels": [50, 150], "format": "{}"},
+    {"name": "min_peaks", "flag": "--min-peaks", "levels": [3, 5], "format": "{}"},
+    {"name": "min_mz_range", "flag": "--min-mz-range", "levels": [50, 100], "format": "{}"},
+    {"name": "min_relative_intensity", "flag": "--min-relative-intensity", "levels": [0.0, 0.01], "format": "{}"}
+  ],
+  "fixed_args": []
+}

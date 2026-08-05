@@ -1,0 +1,15 @@
+{
+  "_comment": "Follow-up refinement after the 8-factor screen (see proteomics_screen.json): fragment_tolerance=0.05, precursor_tolerance=20ppm, min_relative_intensity=0.01, min_peaks and min_mz_range fixed at screen defaults (confirmed to have zero measurable effect on any dataset -- any value is fine). epsilon and transform showed a real boundary optimum / per-dataset interaction under the screen's naive scoring and needed a dedicated sweep to resolve: epsilon=0.3 turned out to be at or near the true interior optimum for all three validation datasets (PXD000561, PXD000865, PXD004452) -- see README.md for the full writeup and per-dataset numbers.",
+  "factors": [
+    {"name": "epsilon", "flag": "--epsilon", "levels": [0.3, 0.5, 0.7], "format": "{}"},
+    {"name": "transform", "flag": "--transform", "levels": ["none", "sqrt"], "format": "{}"},
+    {"name": "top_n_peaks", "flag": "--top-n-peaks", "levels": [50, 150], "format": "{}"}
+  ],
+  "fixed_args": [
+    "--fragment-tolerance", "0.05da",
+    "--precursor-tolerance", "20ppm",
+    "--min-relative-intensity", "0.01",
+    "--min-peaks", "3",
+    "--min-mz-range", "100"
+  ]
+}

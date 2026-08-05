@@ -14,3 +14,25 @@ __pycache__/
 clusters.csv
 *_out.csv
 rt_proxy_ground_truth*.csv
+
+# benchmark/: toolchains and conda environments are bootstrapped by
+# benchmark/setup.sh, not versioned here
+benchmark/.micromamba/
+benchmark/.bin/
+benchmark/.cargo/
+benchmark/.rustup/
+benchmark/vendor/
+
+# benchmark/ and doe/: inputs and outputs are large and machine-specific
+benchmark/data/raw/
+benchmark/data/mgf/
+benchmark/results/
+benchmark/logs/
+doe/results/
+doe/**/metrics/
+doe/**/*_out/
+doe/*.json
+!doe/factors/*.json
+
+._*
+.DS_Store

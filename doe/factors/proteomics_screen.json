@@ -1,0 +1,14 @@
+{
+  "_comment": "8-factor 2-level full-factorial screen (256 runs), levels centered on redshift-ms's proteomics preset defaults vs a relaxed/alternate level. precursor_tolerance's high level is 20ppm, not 50ppm: 50ppm was tested first and found too coarse, driving OOM under concurrent execution (wide precursor window -> huge candidate-pair blowup) without a corresponding quality benefit.",
+  "factors": [
+    {"name": "epsilon", "flag": "--epsilon", "levels": [0.05, 0.3], "format": "{}"},
+    {"name": "fragment_tolerance", "flag": "--fragment-tolerance", "levels": [0.02, 0.05], "format": "{}da"},
+    {"name": "precursor_tolerance", "flag": "--precursor-tolerance", "levels": [10, 20], "format": "{}ppm"},
+    {"name": "transform", "flag": "--transform", "levels": ["none", "sqrt"], "format": "{}"},
+    {"name": "top_n_peaks", "flag": "--top-n-peaks", "levels": [50, 150], "format": "{}"},
+    {"name": "min_peaks", "flag": "--min-peaks", "levels": [3, 5], "format": "{}"},
+    {"name": "min_mz_range", "flag": "--min-mz-range", "levels": [100, 250], "format": "{}"},
+    {"name": "min_relative_intensity", "flag": "--min-relative-intensity", "levels": [0.0, 0.01], "format": "{}"}
+  ],
+  "fixed_args": []
+}

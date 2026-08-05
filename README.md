@@ -7,13 +7,25 @@ this repository. Nothing here is hand-drawn or hand-tabulated.
 The manuscript source itself lives elsewhere; this repository is the analysis
 code only.
 
+It is organised in three layers, from raw data to finished figure:
+
+| Directory | Stage |
+|---|---|
+| `benchmark/` | Runs Falcon, `redshift-ms`, and Incremental_Clustering head to head, and produces the epsilon-sweep results Figure 1 is scored from |
+| `doe/` | The design-of-experiments screens behind the proteomics and metabolomics presets, plus the cross-domain study |
+| `scripts/` | Turns the outputs of the two stages above, or the summary CSVs in `data/`, into the figures and LaTeX tables in the paper |
+
+`benchmark/` and `doe/` each carry their own README with full setup and
+reproduction instructions; start there for anything requiring a re-run rather
+than just re-plotting what is already in `data/`.
+
 Related repositories:
 
 | Repository | What it is |
 |---|---|
 | [`um-univie/RedshiftMS`](https://github.com/um-univie/RedshiftMS) | The clustering CLI benchmarked in the paper |
-| [`um-univie/OxideMS`](https://github.com/um-univie/OxideMS) | The Rust toolkit it is built on, plus the Python bindings |
-| `ms-cluster-benchmark` | The Falcon comparison harness and the design-of-experiments screens |
+| [`um-univie/OxideMS`](https://github.com/um-univie/OxideMS) | The Rust toolkit it is built on, including the `examples/` used by some figures |
+| [`um-univie/oxidems_py`](https://github.com/um-univie/oxidems_py) | Python bindings for OxideMS |
 
 ## Setup
 
@@ -41,20 +53,29 @@ and PDF and says it skipped the TIF.
 
 ## Which script makes what
 
-| Figure / table in the paper | Script | Needs external data? |
+Each row gives the plotting step and, where the plot consumes something other
+than a summary CSV shipped in `data/`, the step that produced that input.
+
+| Figure / table in the paper | Plotted by | Its input comes from |
 |---|---|---|
-| Fig. 1 `master_csv_proteomics_final_comparison.png` | `scripts/generate_fig1_comparison.py` | yes — sweep results + raw spectra |
-| Fig. 2 `performance_metrics.png`, Table `redshift_performance_gb` | `scripts/generate_performance_metrics.py` | no — ships in `data/` |
-| Fig. 3 `rubisco_true_eic.png` | `scripts/generate_rubisco_eic.py` | yes — clustering output + raw spectra |
-| Fig. 4 `astral_purity_completeness.png` | `scripts/generate_astral_purity_completeness.py` | yes — a compiled OxideMS example |
-| Windowed-partitioning schematic | `scripts/generate_partitioning_figure.py` | no — seeded synthetic illustration |
-| Table-of-contents graphic | `scripts/generate_toc_graphic.py` | no — seeded synthetic illustration |
-| Proteomics epsilon table | `scripts/build_epsilon_table.py` | no — ships in `data/` |
-| SI Tables S1, S2 | `scripts/build_si_tables.py` | no — ships in `data/` |
-| MS-RT proxy ground truth (input to Fig. 1) | `scripts/build_ms_rt_proxy.py` | yes — raw spectra |
+| Fig. 1 `master_csv_proteomics_final_comparison.png` | `scripts/generate_fig1_comparison.py` | `benchmark/run_falcon_eps_sweep_ds4.sh` (Falcon + `redshift-ms` sweep), `scripts/build_ms_rt_proxy.py` (MS-RT ground truth), `scripts/extract_mzid_annotations.py` (MS-DB ground truth) |
+| Fig. 2 `performance_metrics.png`, Table `redshift_performance_gb` | `scripts/generate_performance_metrics.py` | `slurm/run_pxd000561_scaling_ds4_v2.sh`; summary ships in `data/` |
+| Fig. 3 `rubisco_true_eic.png` | `scripts/generate_rubisco_eic.py` | one `redshift-ms` run (see below) plus `scripts/extract_mzid_annotations.py` |
+| Fig. 4 `astral_purity_completeness.png` | `scripts/generate_astral_purity_completeness.py` | the compiled `astral_figures` example from the OxideMS repository |
+| Windowed-partitioning schematic | `scripts/generate_partitioning_figure.py` | nothing — seeded synthetic illustration |
+| Table-of-contents graphic | `scripts/generate_toc_graphic.py` | nothing — seeded synthetic illustration |
+| Table `tab:proteomics_preset` (epsilon sweep) | `scripts/build_epsilon_table.py` | `slurm/02_epsilon_sweep_ds4.sbatch` + `scripts/generate_epsilon_grid.py`; metrics ship in `data/eps_fill/` |
+| Table `tab:metab_preset` (preset tuning) | — | `doe/` (`factors/metabolomics_screen.json`, `prepare_metabolomics_library.py`) and OxideMS's `astral_doe_screen` example |
+| SI Tables S1, S2 | `scripts/build_si_tables.py` | `slurm/06_si_sensitivity_ds4.sbatch`; summary ships in `data/` |
+| SI Table S3 (Astral full-scale run) | — | `slurm/09_astral_si_ds4.sbatch`; summary ships in `data/` |
+| Speedup figures quoted in the text | `scripts/summarize_timing.py` | `slurm/04_timing_repeats_ds4.sbatch`; summary ships in `data/` |
 
 Figures are written to `figures/`, LaTeX table bodies to `tables/`. Both are
 gitignored: this repository stores the code that makes them, not the outputs.
+
+Everything whose input "ships in `data/`" can be re-plotted immediately on a
+fresh clone with no datasets present — that is what `make figures-selftest`
+exercises. Everything else needs the raw data staged first.
 
 ## Data you need to supply
 
@@ -67,7 +88,7 @@ explicit message naming the variable if it is unset.
 |---|---|
 | `REDSHIFT_SPECTRA_DIR` | Parent directory holding one subdirectory per accession, e.g. `$REDSHIFT_SPECTRA_DIR/PXD021518/*.mgf` |
 | `OXIDEMS_REPO` | An `oxidems_lib` checkout, used for its compiled Rust examples |
-| `MSCB_RESULTS` | The `ms-cluster-benchmark` `benchmark/results` directory |
+| `MSCB_RESULTS` | This repository's `benchmark/results` directory, once `benchmark/` has been run |
 
 Every dataset is public and was published before this work:
 
@@ -81,9 +102,21 @@ Every dataset is public and was published before this work:
 | ALL_GNPS | [GNPS](https://gnps-external.ucsd.edu/gnpslibrary) | Community spectral library |
 
 Raw Thermo files were converted to MGF with ThermoRawFileParser 1.4.5 at
-default parameters. Peptide ground truth came from MS-GF+ 2024.03.26; each
-accession directory is expected to carry the resulting
-`overall_spectrum_annotations.csv` alongside its MGFs.
+default parameters (`benchmark/data/convert_raw_to_mgf.sh` wraps this).
+
+Peptide ground truth came from searching those MGFs with MS-GF+ 2024.03.26
+against the matching reference proteome. `scripts/extract_mzid_annotations.py`
+turns the resulting `.mzid` files into the `overall_spectrum_annotations.csv`
+that Figure 1's MS-DB panel and Figure 3 both read, filtered to 1% FDR:
+
+```bash
+python scripts/extract_mzid_annotations.py \
+    --basenames basenames.txt \
+    --mzid-search-root /path/to/msgf_output \
+    --output "$REDSHIFT_SPECTRA_DIR/PXD021518/overall_spectrum_annotations.csv"
+```
+
+Each accession directory is expected to carry that CSV alongside its MGFs.
 
 ## Reproducing a figure that needs data
 
@@ -101,12 +134,20 @@ The script reports the cluster it picked, how many members MS-GF+ confirms as
 DLAVEGNEIIR, and the largest retention-time-cohesive component within them —
 the three numbers quoted in the paper's case-study section.
 
-## Cluster jobs
+## Re-running the benchmarks and the DOE screens
 
-`slurm/` holds the SLURM batch scripts behind the benchmark numbers, kept as a
-record of exactly how the reported runs were submitted. They carry absolute
-paths and partition names specific to the cluster the benchmarks ran on, so
-treat them as documentation rather than as portable scripts — the timing and
-memory figures in the paper were all measured on one exclusively reserved node
-(Intel Xeon Gold 6230, 80 cores, 512 GB RAM), and reproducing those numbers
-meaningfully requires equivalent isolation.
+`benchmark/setup.sh` bootstraps its own toolchain, conda environment, Falcon
+installation, and `redshift-ms` build; `benchmark/data/download_data.sh` stages
+the public datasets. `doe/` takes a path to an already-built `redshift-ms`
+binary and a factor definition from `doe/factors/`. Both are written to run on
+an ordinary machine and are the entry points to use for an independent re-run —
+see their own READMEs.
+
+`slurm/` is different in kind: those batch scripts are the record of exactly how
+the reported runs were submitted on our cluster, absolute paths and partition
+names included. Treat them as documentation of what was run, not as portable
+scripts. The timing and memory figures in the paper were all measured on one
+exclusively reserved node (Intel Xeon Gold 6230, 80 cores, 512 GB RAM), so
+reproducing those particular numbers meaningfully requires equivalent isolation;
+clustering quality metrics (purity, completeness, N10) are deterministic
+functions of the input and parameters and carry no such requirement.
