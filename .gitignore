@@ -1,0 +1,16 @@
+# This repository stores the code that produces the figures and tables,
+# not the outputs themselves.
+figures/*
+tables/*
+!figures/.gitkeep
+!tables/.gitkeep
+
+.venv/
+__pycache__/
+*.pyc
+
+# Clustering outputs and ground-truth CSVs are far too large to version;
+# they are produced by the pipeline described in the README.
+clusters.csv
+*_out.csv
+rt_proxy_ground_truth*.csv

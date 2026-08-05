@@ -1,0 +1,2 @@
+tool,epsilon,weighted_purity,simple_purity,weighted_completeness,simple_completeness,n_clusters,n_annotated_matched,n_annotated_total,n_spectra_clustered
+falcon,0.2,0.2982827937829975,0.6948534600763066,0.16518676685646722,0.325010210314346,66184,486022,1641264,694472

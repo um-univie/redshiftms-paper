@@ -1,0 +1,2 @@
+tool,epsilon,weighted_purity,simple_purity,weighted_completeness,simple_completeness,n_clusters,n_annotated_matched,n_annotated_total,n_spectra_clustered
+redshift,0.2,0.5182515320629104,0.795443078447426,0.5157395739340572,0.6842804199527005,188371,1369885,1641264,1610065
