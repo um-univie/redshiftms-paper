@@ -70,12 +70,16 @@ plt.close()
 # TIFF output with ResolutionUnit=cm, so write the TIF from the PNG instead and
 # set the resolution unit explicitly to inches.
 tif_path = figure_path('toc_graphic.tif')
-if shutil.which('magick') is None:
-    print(f"Wrote {png_path} (skipped {tif_path.name}: ImageMagick 'magick' not "
-          f"on PATH; only the ACS submission needs the TIF)")
+# ImageMagick 7 installs `magick`; ImageMagick 6, still what Debian and Ubuntu
+# ship, installs `convert` instead. Both accept these flags.
+magick = next((c for c in ('magick', 'convert', 'convert-im6.q16')
+               if shutil.which(c) is not None), None)
+if magick is None:
+    print(f"Wrote {png_path} (skipped {tif_path.name}: no ImageMagick on PATH; "
+          f"only the ACS submission needs the TIF)")
 else:
     subprocess.run(
-        ['magick', str(png_path), '-units', 'PixelsPerInch',
+        [magick, str(png_path), '-units', 'PixelsPerInch',
          '-density', '300', '-compress', 'lzw', str(tif_path)],
         check=True,
     )

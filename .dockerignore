@@ -1,0 +1,22 @@
+.git
+.venv
+__pycache__
+*.pyc
+
+# Generated outputs -- the image regenerates these during the build.
+figures/*
+tables/*
+!figures/.gitkeep
+!tables/.gitkeep
+
+# Large inputs and run outputs, if a local checkout happens to have them.
+benchmark/.micromamba
+benchmark/.bin
+benchmark/.cargo
+benchmark/.rustup
+benchmark/vendor
+benchmark/data/raw
+benchmark/data/mgf
+benchmark/results
+benchmark/logs
+doe/results
