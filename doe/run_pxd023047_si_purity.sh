@@ -15,8 +15,11 @@
 #              scripts/extract_mzid_annotations.py.
 #   $REDSHIFT  a built redshift-ms binary
 #
-# Each epsilon takes roughly 11 minutes on the reference node, so the full
-# sweep is about 70 minutes plus scoring.
+# Clustering each epsilon takes well under a second on the reference node
+# (SI table S1), so the sweep's wall time is dominated by scoring the six
+# clusterings with evaluate_clustering.py, not by redshift-ms itself.
+# (An earlier version of this header quoted ~11 min per epsilon and ~70 min
+# for the sweep; those are Falcon's numbers on this dataset, not ours.)
 set -uo pipefail
 
 SPECTRA="${SPECTRA:?set SPECTRA to the PXD023047 mgf directory}"

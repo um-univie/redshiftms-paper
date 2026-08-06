@@ -53,7 +53,9 @@ def emit(groups, table, keycol, out):
     for k in rows:
         g = groups[k]
         w, wh = ci95(g["wall"])
-        rss_mb = statistics.fmean(g["rss"]) / 1024
+        # /usr/bin/time %M is in KiB, so this is MiB -- the SI tables are
+        # labelled MiB to match, not MB.
+        rss_mib = statistics.fmean(g["rss"]) / 1024
         clustered = g["clustered"]
         # the clustered count is deterministic; flag it loudly if it is not
         if clustered and len(set(clustered)) > 1:
@@ -61,7 +63,7 @@ def emit(groups, table, keycol, out):
                   f"{sorted(set(clustered))} -- clustering is meant to be deterministic")
         c = clustered[0] if clustered else "n/a"
         label = k[1] if keycol == "epsilon" else k[2]
-        lines.append(f"{label} & {w:.3f} $\\pm$ {wh:.3f} & {rss_mb:.0f} & "
+        lines.append(f"{label} & {w:.3f} $\\pm$ {wh:.3f} & {rss_mib:.0f} & "
                      f"{c:,} \\\\".replace(",", "{,}"))
     with open(out, "w") as f:
         f.write("\n".join(lines) + "\n")

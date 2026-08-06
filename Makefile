@@ -20,6 +20,7 @@ figures-selftest:
 	$(PYTHON) $(SCRIPTS)/generate_partitioning_figure.py
 	$(PYTHON) $(SCRIPTS)/generate_toc_graphic.py
 	$(PYTHON) $(SCRIPTS)/generate_performance_metrics.py
+	$(PYTHON) $(SCRIPTS)/generate_si_purity_figure.py
 
 figures: figures-selftest
 	$(PYTHON) $(SCRIPTS)/generate_fig1_comparison.py
@@ -33,4 +34,4 @@ tables:
 	@echo "explicit input/output paths; see --help on each."
 
 clean:
-	rm -rf figures/*.png figures/*.pdf figures/*.tif tables/*.tex
+	rm -rf figures/*.png figures/*.pdf figures/*.tif figures/si/*.png figures/si/*.pdf tables/*.tex

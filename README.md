@@ -57,7 +57,7 @@ data:
 ```bash
 ./setup.sh                 # creates .venv and installs requirements.txt
 source .venv/bin/activate
-make figures-selftest      # regenerates the three data-free figures
+make figures-selftest      # regenerates the four data-free figures
 ```
 
 `setup.sh` is idempotent — rerunning it reuses the existing virtual
@@ -96,6 +96,7 @@ than a summary CSV shipped in `data/`, the step that produced that input.
 | Table `tab:metab_preset` (preset tuning) | — | `doe/` (`factors/metabolomics_screen.json`, `prepare_metabolomics_library.py`) and OxideMS's `astral_doe_screen` example |
 | SI Tables S1, S2 | `scripts/build_si_tables.py` | `slurm/06_si_sensitivity_ds4.sbatch`; summary ships in `data/` |
 | SI Table S3 (Astral full-scale run) | — | `slurm/09_astral_si_ds4.sbatch`; summary ships in `data/` |
+| SI Fig. S1 `si/pxd023047_purity_completeness_eps.pdf` | `scripts/generate_si_purity_figure.py` | `doe/run_pxd023047_si_purity.sh`; metrics ship in `data/si_purity/` |
 | SI Table S4 (PXD023047 MS-DB purity/completeness) | `scripts/build_si_purity_table.py` | `doe/run_pxd023047_si_purity.sh`; metrics ship in `data/si_purity/` |
 | Speedup figures quoted in the text | `scripts/summarize_timing.py` | `slurm/04_timing_repeats_ds4.sbatch`; summary ships in `data/` |
 
