@@ -96,10 +96,35 @@ than a summary CSV shipped in `data/`, the step that produced that input.
 | Table `tab:metab_preset` (preset tuning) | — | `doe/` (`factors/metabolomics_screen.json`, `prepare_metabolomics_library.py`) and OxideMS's `astral_doe_screen` example |
 | SI Tables S1, S2 | `scripts/build_si_tables.py` | `slurm/06_si_sensitivity_ds4.sbatch`; summary ships in `data/` |
 | SI Table S3 (Astral full-scale run) | — | `slurm/09_astral_si_ds4.sbatch`; summary ships in `data/` |
+| SI Table S4 (PXD023047 MS-DB purity/completeness) | `scripts/build_si_purity_table.py` | `doe/run_pxd023047_si_purity.sh`; metrics ship in `data/si_purity/` |
 | Speedup figures quoted in the text | `scripts/summarize_timing.py` | `slurm/04_timing_repeats_ds4.sbatch`; summary ships in `data/` |
 
 Figures are written to `figures/`, LaTeX table bodies to `tables/`. Both are
 gitignored: this repository stores the code that makes them, not the outputs.
+
+### Purity and completeness
+
+`doe/evaluate_clustering.py` computes both, weighted differently, and they are
+not interchangeable:
+
+- **Weighted purity** is per cluster, weighted by the cluster's annotated
+  spectrum count: the fraction of a cluster's annotated spectra carrying its
+  dominant ground-truth identity.
+- **Weighted completeness** is per ground-truth identity, weighted by that
+  identity's total annotated spectrum count: the fraction of *all* of a
+  peptide's (or InChIKey's) annotated spectra that ended up together in the
+  single largest cluster containing it. The denominator is the identity's full
+  count in the ground truth, not just the part that was clustered, so spectra
+  left as noise count against it. Without that correction a run that clusters
+  almost nothing, but places the few easy near-duplicates together, would score
+  a near-perfect completeness while having fragmented that identity into one
+  small cluster plus noise.
+
+A consequence worth remembering when reading the tables: completeness can never
+exceed `n_annotated_matched / n_annotated_total`, the fraction of the annotated
+corpus that entered any cluster. Both `scripts/build_epsilon_table.py` and
+`scripts/build_si_purity_table.py` refuse to typeset rows that violate this,
+since such a row carries the older uncorrected metric.
 
 Everything whose input "ships in `data/`" can be re-plotted immediately on a
 fresh clone with no datasets present — that is what `make figures-selftest`

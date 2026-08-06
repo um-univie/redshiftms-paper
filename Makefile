@@ -27,8 +27,10 @@ figures: figures-selftest
 	@echo "generate_rubisco_eic.py needs a clusters.csv argument; see the README."
 
 tables:
+	$(PYTHON) $(SCRIPTS)/build_si_purity_table.py
 	$(PYTHON) $(SCRIPTS)/build_epsilon_table.py --help >/dev/null
-	@echo "Table builders take explicit input/output paths; see --help on each."
+	@echo "SI table S4 rebuilt from data/si_purity/. The other builders take"
+	@echo "explicit input/output paths; see --help on each."
 
 clean:
 	rm -rf figures/*.png figures/*.pdf figures/*.tif tables/*.tex
