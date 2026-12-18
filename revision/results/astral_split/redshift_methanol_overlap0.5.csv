@@ -1,0 +1,2 @@
+tool,half,config,epsilon,wall_s,total,clustered,clusters,clustering_rate,compound_purity,compound_pair_error,ion_completeness,ion_pair_error,strict_compound_purity,strict_compound_pair_error,feature_within_run_purity,labelled_clustered
+redshift,methanol,overlap0.5,0.1,27.9,1670453,871708,35990,0.5218392855111758,0.9932307692307693,0.001520150219568972,0.6892427025923658,0.01108966542231793,0.9954219252660232,0.0011044194390253947,0.7959306269713073,21125

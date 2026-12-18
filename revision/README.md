@@ -24,6 +24,7 @@ of the manuscript.
 | EX09: factorial-design reanalysis (all main effects and two-factor interactions) | `reanalyze.py` | `results/factorial_effects.csv`, `results/factorial_levels.csv`, `results/factorial_grid_audit.csv` |
 | EX10 and EX11: partition and input-count audit | `summarize_chaining.py`, `bucket_stacks.py`, `pxd000561_audit.sbatch`, `acquisition_mode_audit.py` | `results/partition_and_input_audit.csv`, `results/revision_20261123/acquisition_mode.csv` |
 | Complete linkage and post-processing options | `mitigation/` | `results/revision_20261127/mitigation/` |
+| Astral water/methanol split: options and epsilon selected on the water half, evaluated on the methanol half | `mitigation/` (`make_linkage_figure.py` reads this folder) | `results/astral_split/`; `SELECTION_water.md` is the selection record written before the first methanol run (27 Nov 2026, 14:27 CET; first methanol result 14:36) |
 | Falcon at identical settings | `matched/` | `results/matched_20261212/` |
 | Falcon similarity work, recall and IVF comparison | `pair_work.py`, `falcon_ivf_complexity.py`, `falcon_fine.py`, `run_window_bench.py` | `results/revision_20261123/`, `results/revision_20261205/` |
 | Runtime, memory and thread scaling of RedshiftMS 0.1.6 | `make_scaling016.py`, `make_figures016.py`, `*016*.sbatch`, `*017*.sbatch` | `results/revision_20261205/`, `results/revision_20261210/` |

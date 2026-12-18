@@ -1,0 +1,2 @@
+tool,half,config,epsilon,wall_s,total,clustered,clusters,clustering_rate,compound_purity,compound_pair_error,ion_completeness,ion_pair_error,strict_compound_purity,strict_compound_pair_error,feature_within_run_purity,labelled_clustered
+falcon,methanol,matched,0.1,519.5,1670453,220074,7355,0.13174510147846122,0.991292264937471,0.0037206003285724654,0.3983670136762605,0.009942265813083218,0.9943810041689324,0.005117107657734765,0.8644917083840069,10795

@@ -1,0 +1,2 @@
+tool,half,config,epsilon,wall_s,total,clustered,clusters,clustering_rate,compound_purity,compound_pair_error,ion_completeness,ion_pair_error,strict_compound_purity,strict_compound_pair_error,feature_within_run_purity,labelled_clustered
+redshift,methanol,preset016,0.3,45.7,1670453,1366242,116896,0.817887124031625,0.9925992192582954,0.0017082913361919916,0.6499285568483364,0.009033571000470642,0.9916854855265859,0.004848827143062118,0.8710521285866547,24592
