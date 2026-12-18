@@ -1,0 +1,240 @@
+{
+  "job": "191260",
+  "script_sha256": "b61f8071747357f4443ee366b17826348a1209ef747d8b20ba0c2e0edb63b69f",
+  "sources": [
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-methods-20261111/target_labels_v2/PXD023047.csv",
+      "sha256": "d2c2a3d3a709772c8b638c1049bb0060c20b2558976ff62f7bfd5f50fb39a701"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-methods-20261111/target_labels_v2/PXD021518.csv",
+      "sha256": "7f2bc6439112f98882751d9d67b6e3d30b8c64db73462bd8f8aaf1a886e9d60a"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/baseline-427eb43/bin/msrt_purity_from_csv",
+      "sha256": "a1550ab409c83c0e19347a6605118d3bb60bcb3f15cfdb761513bee900d33e34"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD023047/eps_0.02/falcon/falcon_out.csv",
+      "sha256": "211d43ce678248484174a59a3fe1b1bae9e4f9d42b3a63f4deaa97e04cb8f47a"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD023047/eps_0.05/falcon/falcon_out.csv",
+      "sha256": "ff4da46184bd806c2248be7d1c568503403dbce930b6cf701992c7d2bf83c2f9"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD023047/eps_0.1/falcon/falcon_out.csv",
+      "sha256": "7100358207704ffbcd394d1049d5a86fff904da3c9b1a79a79a8156435c8cabc"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD023047/eps_0.2/falcon/falcon_out.csv",
+      "sha256": "3be6afeb185cf7da710498cb6c6f14374f7af0c444ea8ce6d64179d6cd637e34"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD023047/eps_0.3/falcon/falcon_out.csv",
+      "sha256": "c6963ef9ef49ed75d147e006e5611264dd0d93929ad18581c83c52758a255b1b"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD023047/eps_0.5/falcon/falcon_out.csv",
+      "sha256": "46193c980f282f893a72962051c850e1035c91a245228991ea047cecf526ffc6"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD023047/eps_0.02/redshift/redshift_out.csv",
+      "sha256": "a1b5598c209c83a99c2d9a6f9168bfe0405fbf32a4f4b876dd16ea1fba67f5c9"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD023047/eps_0.05/redshift/redshift_out.csv",
+      "sha256": "b451dea5db6131906a1f1e3452cabc3173f64011638a483f4b4c8a82d6b5ffd2"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD023047/eps_0.1/redshift/redshift_out.csv",
+      "sha256": "5abd5aeadb38be7ed8d628f9da69ed2a6b9cb2e340d9efc1eb11ea7e6651b465"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD023047/eps_0.2/redshift/redshift_out.csv",
+      "sha256": "9697f6753b15ad843a98d18a6f5f2e3cf14121231bbf6ac8d2a44ae4f6310b0e"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD023047/eps_0.3/redshift/redshift_out.csv",
+      "sha256": "923baaaf92c313d1f60bc45d9b2e922617d59ca839368da13968ec4134032a60"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD023047/eps_0.5/redshift/redshift_out.csv",
+      "sha256": "8bc82ac7094206ad797209af968cbf9089db7ab71d4deb212b063ee9a894dda1"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD023047/eps_0.02/redshift_exact/redshift_out_exact.csv",
+      "sha256": "b30d970a3d03665ad241fafd843cb32db8bf7c52058d574b3a6108a76ccd15fa"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD023047/eps_0.05/redshift_exact/redshift_out_exact.csv",
+      "sha256": "144d5e6b92f5fd9d9b52778ba9129bc47bf8ee6811a26be2694fd831e9e0ebe0"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD023047/eps_0.1/redshift_exact/redshift_out_exact.csv",
+      "sha256": "4904b50aa0f1e80685b5c08bdc5b0549bf538d2d04adf19f6a1216cbe933f3c6"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD023047/eps_0.2/redshift_exact/redshift_out_exact.csv",
+      "sha256": "d09d98c552c50f509430a8d045b2b645510e38ae0222879d6dd50bfc5c94f7d9"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD023047/eps_0.3/redshift_exact/redshift_out_exact.csv",
+      "sha256": "74f3cd893538e6d61fe8e713ed9f583916e7887a381de2b17a6f299da9d3b39a"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD023047/eps_0.5/redshift_exact/redshift_out_exact.csv",
+      "sha256": "6856589c41e3c0ba22dcaf08758ab9dd7b2d2b39972e11b744b8989186d98216"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD021518/eps_0.02/falcon/falcon_out.csv",
+      "sha256": "879f682bc6d4a70b5f9b4b6aedb90477d6221b00756abc0cadb697f9920f1c01"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD021518/eps_0.05/falcon/falcon_out.csv",
+      "sha256": "52e54b142c42969eb572f3814d23089781d15d7e3490f22602275aa680c35f5d"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD021518/eps_0.1/falcon/falcon_out.csv",
+      "sha256": "cd6a73d86e0226c86e1c91ef383af1f36465fa341a6621faa8660ba4461f9a02"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD021518/eps_0.2/falcon/falcon_out.csv",
+      "sha256": "a046d3d6e80a8e0b2ca0a6d3eb53225571052b825b51dfdbab6a1b521ce87763"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD021518/eps_0.3/falcon/falcon_out.csv",
+      "sha256": "7de88b94cc2577a7c8014358defaf929b6c0971a46239acd9b5582e2f692a593"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD021518/eps_0.5/falcon/falcon_out.csv",
+      "sha256": "c7d1a3d39d674165f9365337670b15634a8d098b8fc634cd5319aeed2194b71d"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD021518/eps_0.02/redshift/redshift_out.csv",
+      "sha256": "8d28f447a75bfcee452b4f9a8c788a1bb9254611129b73b1907685c8357a07b6"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD021518/eps_0.05/redshift/redshift_out.csv",
+      "sha256": "740981d4d49ddaf2d20c44a352771a652ffd6751af87323739f59ee2f220d21d"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD021518/eps_0.1/redshift/redshift_out.csv",
+      "sha256": "265945af24335e3f02a580d063c488f473fea1726d9ba59245398152e9e809e2"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD021518/eps_0.2/redshift/redshift_out.csv",
+      "sha256": "6c0943e4094fdff173985580cdd99458b2cd7d7803da6c03f8445d059f0edfba"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD021518/eps_0.3/redshift/redshift_out.csv",
+      "sha256": "a6eb101870dee68fd377d8353f431764ffffe50f831726e4033bdff590f5f846"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD021518/eps_0.5/redshift/redshift_out.csv",
+      "sha256": "43a612fcf8d2e0aaf1dda704d39a8a2424092105779bbbf09b56b85691c2cbf0"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD021518/eps_0.02/redshift_exact/redshift_out_exact.csv",
+      "sha256": "e0c261d2d108cc8630cb7714a2abc8134140ee425bdbd51f4b2f0fabbb8a14a9"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD021518/eps_0.05/redshift_exact/redshift_out_exact.csv",
+      "sha256": "1adbdbcc05ee5c12c1f0639978df55a4b6ca56efdc64694383235fbd3f6d0e24"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD021518/eps_0.1/redshift_exact/redshift_out_exact.csv",
+      "sha256": "b18ef565697114b8e00f9b5196cef87463a915917695ebaa932d50302c92448c"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD021518/eps_0.2/redshift_exact/redshift_out_exact.csv",
+      "sha256": "2a4de991cfa1192adf52da7a52054e2c5b3102ed529f32df3a1e67ae38f55bc8"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD021518/eps_0.3/redshift_exact/redshift_out_exact.csv",
+      "sha256": "cf9ea3476ee8bf364bb0b699bbe68e2bb7369569a1175ae7d7ddaaef623f889a"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD021518/eps_0.5/redshift_exact/redshift_out_exact.csv",
+      "sha256": "190b8c6fcb496e7edba4d270f3ae401d09b1e4cefb21f6ff733c9d7fa39bec03"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/ablation/PXD023047/clusters_signed_1600_0.05.csv",
+      "sha256": "09809f6c4e8fd12305cc7815e814fc53104bf9a2ab30173ed239ccae1b5f91eb"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/ablation/PXD023047/clusters_signed_1600_0.1.csv",
+      "sha256": "26db72cd23f732ade407046160eb1dfb5dddce95412cada2ed9ac49e38417ca5"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/ablation/PXD023047/clusters_signed_200_0.05.csv",
+      "sha256": "332727cd877b517b111773e61c9e9dfc7fc0301ffca6a111f81057507dd9a746"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/ablation/PXD023047/clusters_signed_200_0.1.csv",
+      "sha256": "b6004cbd1467093bb7166a5854aa556084552d3d5068055034eb03b1078d6aea"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/ablation/PXD023047/clusters_signed_400_0.05.csv",
+      "sha256": "5cfda65204826fd71b80847ae2fac09f5fc5084292cce7ee0a1a6bac977d759c"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/ablation/PXD023047/clusters_signed_400_0.1.csv",
+      "sha256": "b6db667e2a81c13ecdb41be902a754c02b3974526c9e5f702c7d8b842e9bc29c"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/ablation/PXD023047/clusters_signed_800_0.05.csv",
+      "sha256": "cdf9562f085f1a752f5a7fdb87c7897c23904737a1366cbee66cd1c6f0d33efb"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/ablation/PXD023047/clusters_signed_800_0.1.csv",
+      "sha256": "2898ce1d507201195c11021f468b81c032a86336539d60c0e3a3d66d35c8b837"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/ablation/PXD023047/clusters_unhashed_26000_0.05.csv",
+      "sha256": "2442a16ff46148ea65f331ea97a309af3e95dcf2e09ff5402f0ab10240489765"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/ablation/PXD023047/clusters_unhashed_26000_0.1.csv",
+      "sha256": "daba1fe43ee17d07c6b8b8b4bf64f67fde64eb253aac2120c5240031ff85b482"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/ablation/PXD023047/clusters_unsigned_1600_0.05.csv",
+      "sha256": "69ae7ef34a83fac09a0ea623732a2c9983e0dde64ee062fa8f7ad86af3ebecca"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/ablation/PXD023047/clusters_unsigned_1600_0.1.csv",
+      "sha256": "67a1126774cfa99c4ab6e235f3be28de8f56e9d7c58d8b797791a700cbc57b60"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/ablation/PXD023047/clusters_unsigned_200_0.05.csv",
+      "sha256": "fa4c2f36eb4f9ec412dffc5ef015b4b0d192719b6170f9bb581024dbf18f1c4a"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/ablation/PXD023047/clusters_unsigned_200_0.1.csv",
+      "sha256": "01bbefd6baa22c1d0694f5276f81a78b0a3ada5efea0d7418da7dc5cae42e669"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/ablation/PXD023047/clusters_unsigned_400_0.05.csv",
+      "sha256": "bd0f86a0dc89f248ede14f4ded8d6e6a90bb2eb68d874bffd15b1a753cce8f60"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/ablation/PXD023047/clusters_unsigned_400_0.1.csv",
+      "sha256": "194cd7c2661fcda2aefe6733b5c467851787b757272a26802e1e0cccca08d7a7"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/ablation/PXD023047/clusters_unsigned_800_0.05.csv",
+      "sha256": "d71e13f4a5b887daacbc748f0b2face03e8839b182e549471333352826997eb4"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/ablation/PXD023047/clusters_unsigned_800_0.1.csv",
+      "sha256": "3afe0fce69d6f73c2ab715fc430ef5c848bbfa288007e692355095e63b189295"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/projects_old/oxidems/manuscript/reproduce/results/sweep_falcon013_20260805_000821/PXD021518/eps_0.05/redshift/redshift_out.csv",
+      "sha256": "740981d4d49ddaf2d20c44a352771a652ffd6751af87323739f59ee2f220d21d"
+    }
+  ],
+  "annotation_policy_sha256": "c5b3381a940384f4c58f5546c41843f83dcf7c203fe62f9196a0670f94ac7d90",
+  "note": "Fixed clustering assignments. No epsilon or preprocessing changes. Historical labels and corrected target-supported labels both retained."
+}

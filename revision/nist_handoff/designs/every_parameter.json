@@ -1,0 +1,29 @@
+{
+  "description": "Template listing every tunable RedshiftMS parameter once. Copy it, delete what you do not tune, and give the rest level lists under grid or explicit cells.",
+  "cells": [
+    {
+      "epsilon": 0.6,
+      "hash_size": 800,
+      "precursor_tolerance": "20ppm",
+      "fragment_tolerance": "0.02da",
+      "transform": "sqrt",
+      "top_n_peaks": 100,
+      "min_peaks": 4,
+      "min_mz_range": 50,
+      "min_relative_intensity": 0.01,
+      "min_mz": 50,
+      "max_mz": 1500,
+      "remove_precursor_tol": "1.5da",
+      "remove_precursor_isotopes": 0,
+      "contaminant_tol": "20ppm",
+      "min_shared_peaks": 3,
+      "linkage": "complete",
+      "min_neighbor_overlap": 0.3,
+      "overlap_measure": "jaccard",
+      "rep_min_cosine": 0.7,
+      "exact": true,
+      "approx_threshold": 30000,
+      "batch_threshold": 10000
+    }
+  ]
+}

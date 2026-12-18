@@ -1,0 +1,50 @@
+{
+  "eps": 0.1,
+  "tol_ppm": 20.0,
+  "buckets": 9296,
+  "spectra": 162867,
+  "within_tol_ordered_pairs": 3633492,
+  "query_dot_products": 6950509,
+  "ann_returned": 7751154,
+  "kept_neighbors": 3418374,
+  "valid_directed": 1080955,
+  "found_directed": 1035616,
+  "valid_undirected": 540478,
+  "found_undirected": 525913,
+  "charges": [
+    {
+      "charge": 2,
+      "valid_undirected_global": 315262,
+      "valid_undirected_within_buckets": 315261,
+      "within_tol_undirected_global": 858850
+    },
+    {
+      "charge": 3,
+      "valid_undirected_global": 198972,
+      "valid_undirected_within_buckets": 198972,
+      "within_tol_undirected_global": 860013
+    },
+    {
+      "charge": 4,
+      "valid_undirected_global": 22643,
+      "valid_undirected_within_buckets": 22643,
+      "within_tol_undirected_global": 80261
+    },
+    {
+      "charge": 5,
+      "valid_undirected_global": 2503,
+      "valid_undirected_within_buckets": 2503,
+      "within_tol_undirected_global": 12137
+    },
+    {
+      "charge": 6,
+      "valid_undirected_global": 1099,
+      "valid_undirected_within_buckets": 1099,
+      "within_tol_undirected_global": 5514
+    }
+  ],
+  "seconds": 275.8709004595876,
+  "recall_directed_within_buckets": 0.9580565333432012,
+  "recall_undirected_global": 0.9730498317233417,
+  "valid_undirected_lost_at_bucket_edges": 1
+}

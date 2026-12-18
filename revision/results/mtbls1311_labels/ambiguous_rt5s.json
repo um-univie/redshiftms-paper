@@ -1,0 +1,290 @@
+[
+  {
+    "identifier": "mzspec:USI000000:SWATH-POS-MODE-PathwayMetabolites_PosIDA-1.wiff:scan:1907",
+    "status": "conflicting_reference_ion",
+    "candidates": [
+      {
+        "name": "HISTIDINE",
+        "source_field": "M+H",
+        "source_row": 7,
+        "mass": 156.0762,
+        "rt_seconds": 63.0,
+        "eligible": true
+      },
+      {
+        "name": "CARNOSINE",
+        "source_field": "ISF2+",
+        "source_row": 13,
+        "mass": 156.0758,
+        "rt_seconds": 61.800000000000004,
+        "eligible": false
+      }
+    ]
+  },
+  {
+    "identifier": "mzspec:USI000000:SWATH-POS-MODE-PathwayMetabolites_PosIDA-1.wiff:scan:1936",
+    "status": "conflicting_reference_ion",
+    "candidates": [
+      {
+        "name": "SUCROSE",
+        "source_field": "M+Na",
+        "source_row": 31,
+        "mass": 365.1059,
+        "rt_seconds": 63.6,
+        "eligible": true
+      },
+      {
+        "name": "ALPHA-D-GLUCOSE",
+        "source_field": "ISF1+",
+        "source_row": 80,
+        "mass": 365.1054,
+        "rt_seconds": 64.80000000000001,
+        "eligible": false
+      },
+      {
+        "name": "SORBOSE",
+        "source_field": "ISF1+",
+        "source_row": 81,
+        "mass": 365.106,
+        "rt_seconds": 63.6,
+        "eligible": false
+      }
+    ]
+  },
+  {
+    "identifier": "mzspec:USI000000:SWATH-POS-MODE-PathwayMetabolites_PosIDA-2.wiff:scan:1907",
+    "status": "conflicting_reference_ion",
+    "candidates": [
+      {
+        "name": "HISTIDINE",
+        "source_field": "M+H",
+        "source_row": 7,
+        "mass": 156.0762,
+        "rt_seconds": 63.0,
+        "eligible": true
+      },
+      {
+        "name": "CARNOSINE",
+        "source_field": "ISF2+",
+        "source_row": 13,
+        "mass": 156.0758,
+        "rt_seconds": 61.800000000000004,
+        "eligible": false
+      }
+    ]
+  },
+  {
+    "identifier": "mzspec:USI000000:SWATH-POS-MODE-PathwayMetabolites_PosIDA-2.wiff:scan:1936",
+    "status": "conflicting_reference_ion",
+    "candidates": [
+      {
+        "name": "SUCROSE",
+        "source_field": "M+Na",
+        "source_row": 31,
+        "mass": 365.1059,
+        "rt_seconds": 63.6,
+        "eligible": true
+      },
+      {
+        "name": "ALPHA-D-GLUCOSE",
+        "source_field": "ISF1+",
+        "source_row": 80,
+        "mass": 365.1054,
+        "rt_seconds": 64.80000000000001,
+        "eligible": false
+      },
+      {
+        "name": "SORBOSE",
+        "source_field": "ISF1+",
+        "source_row": 81,
+        "mass": 365.106,
+        "rt_seconds": 63.6,
+        "eligible": false
+      }
+    ]
+  },
+  {
+    "identifier": "mzspec:USI000000:SWATH-POS-MODE-PathwayMetabolites_PosIDA-3.wiff:scan:1908",
+    "status": "conflicting_reference_ion",
+    "candidates": [
+      {
+        "name": "HISTIDINE",
+        "source_field": "M+H",
+        "source_row": 7,
+        "mass": 156.0762,
+        "rt_seconds": 63.0,
+        "eligible": true
+      },
+      {
+        "name": "CARNOSINE",
+        "source_field": "ISF2+",
+        "source_row": 13,
+        "mass": 156.0758,
+        "rt_seconds": 61.800000000000004,
+        "eligible": false
+      }
+    ]
+  },
+  {
+    "identifier": "mzspec:USI000000:SWATH-POS-MODE-PathwayMetabolites_PosIDA-3.wiff:scan:1936",
+    "status": "conflicting_reference_ion",
+    "candidates": [
+      {
+        "name": "SUCROSE",
+        "source_field": "M+Na",
+        "source_row": 31,
+        "mass": 365.1059,
+        "rt_seconds": 63.6,
+        "eligible": true
+      },
+      {
+        "name": "ALPHA-D-GLUCOSE",
+        "source_field": "ISF1+",
+        "source_row": 80,
+        "mass": 365.1054,
+        "rt_seconds": 64.80000000000001,
+        "eligible": false
+      },
+      {
+        "name": "SORBOSE",
+        "source_field": "ISF1+",
+        "source_row": 81,
+        "mass": 365.106,
+        "rt_seconds": 63.6,
+        "eligible": false
+      }
+    ]
+  },
+  {
+    "identifier": "mzspec:USI000000:SWATH-NEG-MODE-PathwayMetabolites_NEGIDA-1.wiff:scan:1663",
+    "status": "conflicting_reference_ion",
+    "candidates": [
+      {
+        "name": "ASPARTATE",
+        "source_field": "ISF2-",
+        "source_row": 3,
+        "mass": 88.0401,
+        "rt_seconds": 57.0,
+        "eligible": false
+      },
+      {
+        "name": "L-ALANINE",
+        "source_field": "M-H",
+        "source_row": 72,
+        "mass": 88.0403,
+        "rt_seconds": 61.800000000000004,
+        "eligible": true
+      }
+    ]
+  },
+  {
+    "identifier": "mzspec:USI000000:SWATH-NEG-MODE-PathwayMetabolites_NEGIDA-2.wiff:scan:1652",
+    "status": "conflicting_reference_ion",
+    "candidates": [
+      {
+        "name": "ASPARTATE",
+        "source_field": "ISF2-",
+        "source_row": 3,
+        "mass": 88.0401,
+        "rt_seconds": 57.0,
+        "eligible": false
+      },
+      {
+        "name": "L-ALANINE",
+        "source_field": "M-H",
+        "source_row": 72,
+        "mass": 88.0403,
+        "rt_seconds": 61.800000000000004,
+        "eligible": true
+      }
+    ]
+  },
+  {
+    "identifier": "mzspec:USI000000:SWATH-NEG-MODE-PathwayMetabolites_NEGIDA-2.wiff:scan:1674",
+    "status": "conflicting_reference_ion",
+    "candidates": [
+      {
+        "name": "ASPARTATE",
+        "source_field": "ISF2-",
+        "source_row": 3,
+        "mass": 88.0401,
+        "rt_seconds": 57.0,
+        "eligible": false
+      },
+      {
+        "name": "L-ALANINE",
+        "source_field": "M-H",
+        "source_row": 72,
+        "mass": 88.0403,
+        "rt_seconds": 61.800000000000004,
+        "eligible": true
+      }
+    ]
+  },
+  {
+    "identifier": "mzspec:USI000000:SWATH-NEG-MODE-PathwayMetabolites_NEGIDA-2.wiff:scan:1685",
+    "status": "conflicting_reference_ion",
+    "candidates": [
+      {
+        "name": "ASPARTATE",
+        "source_field": "ISF2-",
+        "source_row": 3,
+        "mass": 88.0401,
+        "rt_seconds": 57.0,
+        "eligible": false
+      },
+      {
+        "name": "L-ALANINE",
+        "source_field": "M-H",
+        "source_row": 72,
+        "mass": 88.0403,
+        "rt_seconds": 61.800000000000004,
+        "eligible": true
+      }
+    ]
+  },
+  {
+    "identifier": "mzspec:USI000000:SWATH-NEG-MODE-PathwayMetabolites_NEGIDA-3.wiff:scan:1674",
+    "status": "conflicting_reference_ion",
+    "candidates": [
+      {
+        "name": "ASPARTATE",
+        "source_field": "ISF2-",
+        "source_row": 3,
+        "mass": 88.0401,
+        "rt_seconds": 57.0,
+        "eligible": false
+      },
+      {
+        "name": "L-ALANINE",
+        "source_field": "M-H",
+        "source_row": 72,
+        "mass": 88.0403,
+        "rt_seconds": 61.800000000000004,
+        "eligible": true
+      }
+    ]
+  },
+  {
+    "identifier": "mzspec:USI000000:SWATH-NEG-MODE-PathwayMetabolites_NEGIDA-3.wiff:scan:1685",
+    "status": "conflicting_reference_ion",
+    "candidates": [
+      {
+        "name": "ASPARTATE",
+        "source_field": "ISF2-",
+        "source_row": 3,
+        "mass": 88.0401,
+        "rt_seconds": 57.0,
+        "eligible": false
+      },
+      {
+        "name": "L-ALANINE",
+        "source_field": "M-H",
+        "source_row": 72,
+        "mass": 88.0403,
+        "rt_seconds": 61.800000000000004,
+        "eligible": true
+      }
+    ]
+  }
+]

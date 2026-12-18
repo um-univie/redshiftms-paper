@@ -1,0 +1,6 @@
+{
+  "reason": "Frozen CLI uses the input filename stem in spectrum identifiers, not the filename including .mgf. Corrected metadata map only; input spectra, frozen plan and clustering outputs unchanged.",
+  "rows": 10265,
+  "original_sha256": "bdc9e7b5c741c36575fb15ad138e22bff76de5b13b208ec1e252718b39a57260",
+  "corrected_sha256": "39d6eb4de3ed886f2bf993e3286729b81fc7cda1c04f30669c13a21a15e1cd11"
+}

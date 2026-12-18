@@ -1,0 +1,97 @@
+[
+  {
+    "path": "sources/MTBLS1311-DERIVED-NEG.html",
+    "bytes": 13709,
+    "sha256": "c468931b61cd6c966f7bafb26b241f8c379d666e82678d3e4d6abdf998f8a257"
+  },
+  {
+    "path": "sources/MTBLS1311-DERIVED-POS.html",
+    "bytes": 13709,
+    "sha256": "4c845ea68f16419562a0870d7a17e1095a4eafa012f5ad1f598bd167105f5f5a"
+  },
+  {
+    "path": "sources/MTBLS1311-PosIDA1-header.fragment.xml",
+    "bytes": 65536,
+    "sha256": "83f180a18e791bc93082f0d9a17d51e63bc99a469910f8eeef1b2c85249aff1a"
+  },
+  {
+    "path": "sources/MTBLS1311-RAW-NEG.html",
+    "bytes": 6437,
+    "sha256": "2a3b38a3d841ac9327806a0aa920a4cc11390f18f87e59aee26716365503188b"
+  },
+  {
+    "path": "sources/MTBLS1311-RAW-POS.html",
+    "bytes": 6437,
+    "sha256": "ef46dca925ee6a5c22ba46dca12a5b831768c696cad434222dfccd33ac851a03"
+  },
+  {
+    "path": "sources/MTBLS1311-assay.txt",
+    "bytes": 35524,
+    "sha256": "88323d060c071cac764e6bf9e5306bf57f4e70efe064cfddc807240d29b27996"
+  },
+  {
+    "path": "sources/MTBLS1311-derived-index.html",
+    "bytes": 1232,
+    "sha256": "e9a49bf5445b25197b09d4f03082ec3d7568479396d7cfab2cb750aca30de4f1"
+  },
+  {
+    "path": "sources/MTBLS1311-files.html",
+    "bytes": 1230,
+    "sha256": "1808365bcbb349514f0bd2b50300d9bda3d090c1e40202abf73427ac79c64710"
+  },
+  {
+    "path": "sources/MTBLS1311-index.html",
+    "bytes": 2572,
+    "sha256": "d2a767cd1854ddec220ae22429875c8b55a8fa99216dd537830516c07383c8d8"
+  },
+  {
+    "path": "sources/MTBLS1311-investigation.txt",
+    "bytes": 18463,
+    "sha256": "7991bc1b59128affeb9bb6c58a6d113468ade0bb31598783a39778c9020d07e1"
+  },
+  {
+    "path": "sources/MTBLS1311-raw-index.html",
+    "bytes": 1224,
+    "sha256": "9c8343d35c7402a88f1c567019fe9ea64f31d4d8a91ab031753617ae0bc8e5e3"
+  },
+  {
+    "path": "sources/MTBLS2207-assay-positive.txt",
+    "bytes": 7443,
+    "sha256": "ed1086104910d2f66bfd8364ce8989ba54d72388073da4d0419a36da845d43bc"
+  },
+  {
+    "path": "sources/MTBLS2207-index.html",
+    "bytes": 3476,
+    "sha256": "8cc165751b450257ce1c2848195eea2a71452f2d5c5d786bfe30ed3e59a56061"
+  },
+  {
+    "path": "sources/MTBLS2207-maf-positive.tsv",
+    "bytes": 29528,
+    "sha256": "19dbf6e8de68c933e29dbeb91615703a50af1bb50244bf984ecdacfe6bf838b3"
+  },
+  {
+    "path": "sources/fetch_urls.json",
+    "bytes": 2237,
+    "sha256": "a4a4cc948cf3fa65c1de76fcb19cbb7288bd420e4cfc89fec6a86f6a4f5ff34a"
+  },
+  {
+    "path": "sources/msrt-tree.json",
+    "bytes": 6199,
+    "sha256": "6675ee6f2489a94376db5a82155e0c4eec4d2dfc9bdb83d24b146534491e294d"
+  },
+  {
+    "path": "sources/tims-bench-tree.json",
+    "bytes": 21677,
+    "sha256": "15084a02100e14268bd3e83d607ef0147ad087b3c0b4ba7fbcb8b68dc87c4dc7"
+  },
+  {
+    "path": "sources/tims-constants.py",
+    "bytes": 2875,
+    "sha256": "cdbf3a8710960ad7fbe9c15b13afd8703d59b144b02c4cc6d17f8f4b96b08766"
+  },
+  {
+    "path": "sources/tims-groundtruth.ipynb",
+    "bytes": 668170,
+    "sha256": "b467e2dfe83ebcdb1cc5ddc9c0ac08fde0bf17093c77da6f16926ab5881f939d"
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "dataset": "PXD023047",
+    "old_scans": 75602,
+    "target_unambiguous_scans": 74174,
+    "removed_scans": 1428,
+    "peptide_sequences": 8810
+  },
+  {
+    "dataset": "PXD021518",
+    "old_scans": 464467,
+    "target_unambiguous_scans": 442889,
+    "removed_scans": 21578,
+    "peptide_sequences": 39028
+  }
+]

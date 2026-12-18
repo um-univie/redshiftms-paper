@@ -1,0 +1,37 @@
+{
+  "retrieval_dates": [
+    "2026-11-09",
+    "2026-11-10"
+  ],
+  "recovered_sources": {
+    "metabokit-publisher-metadata.json": "https://api.crossref.org/works/10.1039/d0mo00030b",
+    "metabokit-tree.json": "https://api.github.com/repos/MetaboKit/MetaboKit/git/trees/master?recursive=1",
+    "metabokit-old-tree.json": "https://api.github.com/repos/cssblab/MetaboKit/git/trees/master?recursive=1",
+    "metabokit-releases.json": "https://api.github.com/repos/SLINGhub/MetaboKit/releases",
+    "metabr4-fulltext.xml": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11063062/fullTextXML",
+    "metabr4-source-springer.xlsx": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-48009-6/MediaObjects/41467_2024_48009_MOESM4_ESM.xlsx",
+    "metabr4-supplement.pdf": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-48009-6/MediaObjects/41467_2024_48009_MOESM1_ESM.pdf",
+    "metabr4-supplementary.zip": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11063062/supplementaryFiles",
+    "spectraverse-tree.json": "https://api.github.com/repos/skinniderlab/spectraverse-analysis/git/trees/main?recursive=1",
+    "spectraverse-metadata-header.fragment.gz": "https://zenodo.org/records/19927403/files/spectraverse-1.0.2.csv.gz?download=1"
+  },
+  "unavailable": [
+    {
+      "url": "https://www.rsc.org/suppdata/d0/mo/d0mo00030b/d0mo00030b2.xlsx",
+      "status": "HTTP 403"
+    },
+    {
+      "url": "https://www.rsc.org/suppdata/d0/mo/d0mo00030b/d0mo00030b3.xlsx",
+      "status": "HTTP 403"
+    },
+    {
+      "url": "https://academic.oup.com/molecular-omics/article/16/5/436/8286712",
+      "status": "HTTP 403 using local curl; web tool could access indexed snippets but not the full page"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11063062/bin/41467_2024_48009_MOESM4_ESM.xlsx",
+      "status": "HTML access page, not a workbook; alternative publisher attachment recovered successfully"
+    }
+  ],
+  "notes": "The later benchmark source workbook and inspected author code do not supply the missing MTBLS1311 individual-standard RT/ion table. Spectraverse final metadata header contains identity/adduct information but no retention-time field; it is not substituted for the reference table."
+}

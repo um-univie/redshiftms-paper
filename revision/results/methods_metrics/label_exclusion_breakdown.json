@@ -1,0 +1,30 @@
+[
+  {
+    "dataset": "PXD023047",
+    "archived_unique_labels": 75602,
+    "outside_selected_runs": 0,
+    "unsupported_or_ambiguous_selected_labels": 1428,
+    "retained": 74174,
+    "excluded_run_names": [],
+    "v1_vs_final_note": {
+      "v1_only": 1027,
+      "final_only": 4,
+      "explanation": "Preliminary pass required exact sequence target support; final pass uses I/L equivalence and tests all competing targets. Preliminary pass is not the final curation policy."
+    }
+  },
+  {
+    "dataset": "PXD021518",
+    "archived_unique_labels": 464467,
+    "outside_selected_runs": 15083,
+    "unsupported_or_ambiguous_selected_labels": 6495,
+    "retained": 442889,
+    "excluded_run_names": [
+      "20190716_010_S200325_T48h_2_48h_dirty"
+    ],
+    "v1_vs_final_note": {
+      "v1_only": 2810,
+      "final_only": 7,
+      "explanation": "Preliminary pass required exact sequence target support; final pass uses I/L equivalence and tests all competing targets. Preliminary pass is not the final curation policy."
+    }
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "qvalue_max": 0.01,
+  "source": "Subset of archived annotations with at least one target protein in the mzIdentML peptide evidence",
+  "identity": "Peptide sequence with I/L equivalence; modifications not distinguished",
+  "ambiguity": "Drop scans with competing I/L-distinct target sequences among ALL q-filtered mzIdentML PSMs, including alternatives omitted from the archived annotation CSV",
+  "rank": "No new rank filter; ambiguous passing target sequences are excluded",
+  "purpose": "Annotation correction without retuning or rerunning clustering"
+}

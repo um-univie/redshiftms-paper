@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "scan_map_rows": 10265,
+  "unique_output_ids": true,
+  "exact_positive_peak_fingerprints_verified": 9788,
+  "sparse_spectra_without_fingerprint": 477,
+  "sparse_verification": "Metadata and peak counts verified; <3 positive peaks excluded from fingerprint comparison.",
+  "spectrum_map_sha256": "39d6eb4de3ed886f2bf993e3286729b81fc7cda1c04f30669c13a21a15e1cd11",
+  "runs": [
+    {
+      "polarity": "positive",
+      "nonempty_ms2": 6808,
+      "retained": 6692,
+      "clustered": 6007,
+      "clusters": 1357,
+      "preprocessing_loss": 116,
+      "retained_unclustered": 685,
+      "minimum_cluster_size": 2,
+      "maximum_cluster_size": 28,
+      "output_sha256": "ac3fa7c1b172809da8c96c3b9b7c62b729d74f06fc1d9cb5fa8daf557effab54"
+    },
+    {
+      "polarity": "negative",
+      "nonempty_ms2": 3457,
+      "retained": 2893,
+      "clustered": 2478,
+      "clusters": 519,
+      "preprocessing_loss": 564,
+      "retained_unclustered": 415,
+      "minimum_cluster_size": 2,
+      "maximum_cluster_size": 23,
+      "output_sha256": "f54f509fea2a9e67af4a253fdfaa2a89913d53404d37ff8cdd72469c4d380704"
+    }
+  ],
+  "quality_scores": "not computed: no verified identity labels"
+}

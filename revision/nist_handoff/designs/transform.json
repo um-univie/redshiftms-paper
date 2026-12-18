@@ -1,0 +1,8 @@
+{
+  "description": "Intensity transform (including rank) at three epsilons; precursor tolerance is not tuned because NIST20 precursor m/z values are calculated. The baseline cell is appended because an explicit --transform none is recorded separately from the preset default.",
+  "grid": {
+    "epsilon": [0.3, 0.5, 0.7],
+    "hash_size": [800],
+    "transform": ["none", "sqrt", "log", "rank"]
+  }
+}

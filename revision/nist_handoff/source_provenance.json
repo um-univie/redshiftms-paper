@@ -1,0 +1,177 @@
+{
+  "format": "redshiftms-nist-handoff-v1",
+  "date": "2026-11-12",
+  "core_commit": "427eb433dbf48e89dc0ce6f623826c67b26dcdd9",
+  "cli": "Archived RedshiftMS 0.1.2, uninstrumented main.rs; Cargo dependency redirected to bundled frozen core",
+  "build": "cargo build --locked --release; RUSTC_BOOTSTRAP=1; Rust 1.99.1",
+  "files": {
+    "bin/redshift-ms": {
+      "bytes": 2169376,
+      "sha256": "4294fd1fbeea996e7671b257b9760249a9e92532707429d39bba18b746efb1b0"
+    },
+    "source/oxidems/Cargo.lock": {
+      "bytes": 84467,
+      "sha256": "712c91bdfe0676d96caf4e5379db8769fec68c36d1ee872bd03ee6a338562023"
+    },
+    "source/oxidems/Cargo.toml": {
+      "bytes": 1058,
+      "sha256": "80971cfccf669c0ed1d89f8357231ce26f04643f0005e3ca2f59c1b4957c9e4c"
+    },
+    "source/oxidems/LICENSE": {
+      "bytes": 1057,
+      "sha256": "69db40132c0b7d41541d34b69b272a08eeea5e93f8dbafd3f052f1cf3d8eee3b"
+    },
+    "source/oxidems/README.md": {
+      "bytes": 13612,
+      "sha256": "71f1f48d52e4ed055f05992c319d8e1af1c0705dc6b1a94b6c2f1ad472519070"
+    },
+    "source/oxidems/benches/cosine_benchmark.rs": {
+      "bytes": 4877,
+      "sha256": "b8d1ddc1a3faffa64e6c230ebaa2955aca7cacf5f29c3d39020ef23e6fdbf09e"
+    },
+    "source/oxidems/benches/matrix_bench.rs": {
+      "bytes": 3485,
+      "sha256": "1a8e0805dd24256c9a446be5e979ce0efb4c278066e4f6388bd874df5d086d1d"
+    },
+    "source/oxidems/benches/sprs.rs": {
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    "source/oxidems/benches/wgpu_bench.rs": {
+      "bytes": 59469,
+      "sha256": "c58bb56f802f4b4af11f82c351b5efc8d9c56e2a2ce59e2f919bb66c828e22ac"
+    },
+    "source/oxidems/src/builder_macro.rs": {
+      "bytes": 1214,
+      "sha256": "a8fc8c3a48391a9ee432194c8ea11dd7d1f13c6263d4a8ebd6acc84ce454140d"
+    },
+    "source/oxidems/src/clustering/bitset.rs": {
+      "bytes": 7009,
+      "sha256": "46c01f645bb7ae3c55dde0c846009b4eb2c42f665d464fe18f890e1783aaeb28"
+    },
+    "source/oxidems/src/clustering/cluster/blacklist.rs": {
+      "bytes": 2178,
+      "sha256": "a4684dfa4120ca94084c2dba42424dac5e3a2f3aeae0fb0a56392c5cda4fc49c"
+    },
+    "source/oxidems/src/clustering/cluster/dbscan.rs": {
+      "bytes": 15491,
+      "sha256": "51aff070247990665db53007e0276c797989eab4b74cd2f695e1c51ac3971ad8"
+    },
+    "source/oxidems/src/clustering/cluster/engine.rs": {
+      "bytes": 39177,
+      "sha256": "3a837177469e8b9f00f3652a87d969a545a5a150b469144eaf1326dbb131e671"
+    },
+    "source/oxidems/src/clustering/cluster/experiment.rs": {
+      "bytes": 71460,
+      "sha256": "1428cdbe0bfba586ef7bfdfa0a8da02a5d3a068ccc999c5293e9684a96f6c016"
+    },
+    "source/oxidems/src/clustering/cluster/flat_clusters.rs": {
+      "bytes": 8162,
+      "sha256": "1ba85934a7c53d810bb6d6e1ab035e908ef2142d79038bba3cbc8ed8f21b9558"
+    },
+    "source/oxidems/src/clustering/cluster/mod.rs": {
+      "bytes": 566,
+      "sha256": "694b679c287e7a833d109b5d65fd500cfdc46dfc41fff3ba2f9e9c4f4282c25c"
+    },
+    "source/oxidems/src/clustering/cluster/mz_partition.rs": {
+      "bytes": 2029,
+      "sha256": "cb841d56d6b57fface1e44168e9f688a46a64d749fab4809dcebf7369277a677"
+    },
+    "source/oxidems/src/clustering/gpu.rs": {
+      "bytes": 8934,
+      "sha256": "ed32130a6670ef233d896138aebba02a6bdb27b95bd7e4a39a12dee08edbecf4"
+    },
+    "source/oxidems/src/clustering/k_cluster_ivf.rs": {
+      "bytes": 38006,
+      "sha256": "b567f7fffb3487cdd793416485441b28ce0c2e19a28fda38fb034841327fa93a"
+    },
+    "source/oxidems/src/clustering/kde.rs": {
+      "bytes": 10340,
+      "sha256": "083edc5e26ffced50d80af47b7063d0b808d08b51e1097af454f91ba5c7da6a5"
+    },
+    "source/oxidems/src/clustering/mod.rs": {
+      "bytes": 211,
+      "sha256": "34dea1d5247707794b3111cd33bd085acfb89f5f7fd1f3b51751b7563414a47b"
+    },
+    "source/oxidems/src/clustering/ms_rt.rs": {
+      "bytes": 12410,
+      "sha256": "8a047d75d019b7392f0abe5a2f051016e48dff45844a6f3fbce99e7b6dd241f4"
+    },
+    "source/oxidems/src/clustering/similarities.rs": {
+      "bytes": 1103,
+      "sha256": "0fcb8c6d78851cadb7e297390d3210d35849dd14be786a93ac6ee4925d0c5277"
+    },
+    "source/oxidems/src/clustering/sparse_cosine.rs": {
+      "bytes": 759,
+      "sha256": "4950f594a4737a2e38a19872c84bed384626d2ee5ebcff761801c77835343236"
+    },
+    "source/oxidems/src/feature_extraction/mod.rs": {
+      "bytes": 42,
+      "sha256": "85b4725f3f441b681ef0c5a5d249fbcb000d9b5357830c46e58ba0c41b7646d2"
+    },
+    "source/oxidems/src/io/mgf.rs": {
+      "bytes": 32687,
+      "sha256": "1a7118e2df02eebaf2f03d5db1bde335f6c9f360a70c1536b81613efae3a77dd"
+    },
+    "source/oxidems/src/io/mod.rs": {
+      "bytes": 27,
+      "sha256": "8859681bf66aebf1a0c0e95b384ab239d34b82f821683c232ca5f24a0db0294a"
+    },
+    "source/oxidems/src/io/mzml.rs": {
+      "bytes": 60436,
+      "sha256": "bbd5c03d02fd3ce0283b97d4dc061863ca548035fce341e5e58e7ead7028d23e"
+    },
+    "source/oxidems/src/lib.rs": {
+      "bytes": 740,
+      "sha256": "82aa1a727435cb46193bf569ab8a9773ba63a245a6f5b06d55aaf596535f8b21"
+    },
+    "source/oxidems/src/machine_learning/dataloader.rs": {
+      "bytes": 2438,
+      "sha256": "a01b089d136a7cfca27984e4d0c6e3b84325b55b3c13adc1d4dae8482b579291"
+    },
+    "source/oxidems/src/machine_learning/feature_extraction.rs": {
+      "bytes": 5895,
+      "sha256": "276655ddb61d9f068bee151c158e54e9922614a14925e691e819ebc70042bd97"
+    },
+    "source/oxidems/src/machine_learning/mod.rs": {
+      "bytes": 62,
+      "sha256": "6df3e38062b89861f4412ab63cf484e8749c456267388bb9afdb75803668d5de"
+    },
+    "source/oxidems/src/machine_learning/model.rs": {
+      "bytes": 8277,
+      "sha256": "ff116a41efd600deef02ea992ff80a243bc5ab54ba1ee3b20911c6128df3eba3"
+    },
+    "source/oxidems/src/machine_learning/molecular_formula.rs": {
+      "bytes": 20860,
+      "sha256": "994429cb26f828aa4fcf2eb4fd23510ffca242b84955b12281c7b5b9da488c2c"
+    },
+    "source/oxidems/src/plotting.rs": {
+      "bytes": 47220,
+      "sha256": "f803c26fa6ed4fd1f1db0d635a17818b90339ac043d3172f380a3da16dc5661b"
+    },
+    "source/oxidems/src/spectrum.rs": {
+      "bytes": 48070,
+      "sha256": "18d33523e323b8b280d73b77e9054479d842418523cb3337876b82301a27b114"
+    },
+    "source/oxidems/src/workflow.rs": {
+      "bytes": 77875,
+      "sha256": "ec9043b0fe635677b3cbf6c5032fafa2d04872645da451764e6ad09eb81e83dc"
+    },
+    "source/redshiftms/Cargo.lock": {
+      "bytes": 66350,
+      "sha256": "ccf6f349069498116a029b4f525e3101514b5048d1a6b419a2ba19cce292d2e5"
+    },
+    "source/redshiftms/Cargo.toml": {
+      "bytes": 333,
+      "sha256": "fec6cc6d3d926a81dedfd0e351f1f9c0ee45c16dcdad805a58fec4dd97e682c0"
+    },
+    "source/redshiftms/LICENSE": {
+      "bytes": 1057,
+      "sha256": "69db40132c0b7d41541d34b69b272a08eeea5e93f8dbafd3f052f1cf3d8eee3b"
+    },
+    "source/redshiftms/src/main.rs": {
+      "bytes": 18737,
+      "sha256": "64ba9ef4173c71a84eff99052159a260bb3a3969295a86595dcbbe89889b68db"
+    }
+  }
+}

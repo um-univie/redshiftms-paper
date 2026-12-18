@@ -1,0 +1,6 @@
+{
+  "min_running_fraction": 0.09891282158317165,
+  "l1_miss_le_access": true,
+  "l2_miss_le_access": true,
+  "llc_miss_le_access": true
+}

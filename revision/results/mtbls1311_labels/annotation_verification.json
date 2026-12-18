@@ -1,0 +1,41 @@
+{
+  "tests": "Duplicate ion collapse, ambiguous parents, ISF veto, RT window and polarity checks passed; all annotation keys reconstructed; source hashes and every mass/RT bound verified.",
+  "windows": [
+    {
+      "rt_seconds": 5.0,
+      "labels": 932,
+      "by_run": {
+        "SWATH-POS-MODE-PathwayMetabolites_PosIDA-1.wiff.mzML": 180,
+        "SWATH-POS-MODE-PathwayMetabolites_PosIDA-2.wiff.mzML": 181,
+        "SWATH-POS-MODE-PathwayMetabolites_PosIDA-3.wiff.mzML": 185,
+        "SWATH-NEG-MODE-PathwayMetabolites_NEGIDA-1.wiff.mzML": 129,
+        "SWATH-NEG-MODE-PathwayMetabolites_NEGIDA-2.wiff.mzML": 130,
+        "SWATH-NEG-MODE-PathwayMetabolites_NEGIDA-3.wiff.mzML": 127
+      }
+    },
+    {
+      "rt_seconds": 10.0,
+      "labels": 1072,
+      "by_run": {
+        "SWATH-POS-MODE-PathwayMetabolites_PosIDA-1.wiff.mzML": 207,
+        "SWATH-POS-MODE-PathwayMetabolites_PosIDA-2.wiff.mzML": 208,
+        "SWATH-POS-MODE-PathwayMetabolites_PosIDA-3.wiff.mzML": 203,
+        "SWATH-NEG-MODE-PathwayMetabolites_NEGIDA-1.wiff.mzML": 152,
+        "SWATH-NEG-MODE-PathwayMetabolites_NEGIDA-2.wiff.mzML": 154,
+        "SWATH-NEG-MODE-PathwayMetabolites_NEGIDA-3.wiff.mzML": 148
+      }
+    },
+    {
+      "rt_seconds": 20.0,
+      "labels": 1111,
+      "by_run": {
+        "SWATH-POS-MODE-PathwayMetabolites_PosIDA-1.wiff.mzML": 214,
+        "SWATH-POS-MODE-PathwayMetabolites_PosIDA-2.wiff.mzML": 214,
+        "SWATH-POS-MODE-PathwayMetabolites_PosIDA-3.wiff.mzML": 210,
+        "SWATH-NEG-MODE-PathwayMetabolites_NEGIDA-1.wiff.mzML": 157,
+        "SWATH-NEG-MODE-PathwayMetabolites_NEGIDA-2.wiff.mzML": 161,
+        "SWATH-NEG-MODE-PathwayMetabolites_NEGIDA-3.wiff.mzML": 155
+      }
+    }
+  ]
+}

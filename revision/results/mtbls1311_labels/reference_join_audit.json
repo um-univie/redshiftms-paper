@@ -1,0 +1,780 @@
+[
+  {
+    "name": "PURINE",
+    "s1_row": 2,
+    "s2_rows": [
+      34
+    ],
+    "rt_seconds": 133.20000000000002,
+    "isomer_flag": false
+  },
+  {
+    "name": "ASPARTATE",
+    "s1_row": 3,
+    "s2_rows": [
+      8
+    ],
+    "rt_seconds": 57.0,
+    "isomer_flag": false
+  },
+  {
+    "name": "ADENINE",
+    "s1_row": 4,
+    "s2_rows": [
+      36
+    ],
+    "rt_seconds": 144.60000000000002,
+    "isomer_flag": false
+  },
+  {
+    "name": "HYPOXANTHINE",
+    "s1_row": 5,
+    "s2_rows": [
+      28
+    ],
+    "rt_seconds": 96.0,
+    "isomer_flag": false
+  },
+  {
+    "name": "XANTHINE",
+    "s1_row": 6,
+    "s2_rows": [
+      29
+    ],
+    "rt_seconds": 98.39999999999999,
+    "isomer_flag": false
+  },
+  {
+    "name": "HISTIDINE",
+    "s1_row": 7,
+    "s2_rows": [
+      16
+    ],
+    "rt_seconds": 63.0,
+    "isomer_flag": false
+  },
+  {
+    "name": "PHENYLALANINE",
+    "s1_row": 8,
+    "s2_rows": [
+      39
+    ],
+    "rt_seconds": 185.39999999999998,
+    "isomer_flag": false
+  },
+  {
+    "name": "ARGININE",
+    "s1_row": 9,
+    "s2_rows": [
+      14
+    ],
+    "rt_seconds": 59.4,
+    "isomer_flag": false
+  },
+  {
+    "name": "THEOPHYLLINE",
+    "s1_row": 10,
+    "s2_rows": [
+      46
+    ],
+    "rt_seconds": 328.2,
+    "isomer_flag": false
+  },
+  {
+    "name": "TYROSINE",
+    "s1_row": 11,
+    "s2_rows": [
+      24
+    ],
+    "rt_seconds": 91.8,
+    "isomer_flag": false
+  },
+  {
+    "name": "PANTOTHENATE",
+    "s1_row": 12,
+    "s2_rows": [
+      31
+    ],
+    "rt_seconds": 109.80000000000001,
+    "isomer_flag": false
+  },
+  {
+    "name": "CARNOSINE",
+    "s1_row": 13,
+    "s2_rows": [
+      17
+    ],
+    "rt_seconds": 61.800000000000004,
+    "isomer_flag": false
+  },
+  {
+    "name": "MELATONIN",
+    "s1_row": 14,
+    "s2_rows": [
+      49
+    ],
+    "rt_seconds": 495.59999999999997,
+    "isomer_flag": false
+  },
+  {
+    "name": "ANSERINE",
+    "s1_row": 15,
+    "s2_rows": [
+      20
+    ],
+    "rt_seconds": 64.80000000000001,
+    "isomer_flag": false
+  },
+  {
+    "name": "THYMIDINE",
+    "s1_row": 16,
+    "s2_rows": [
+      41
+    ],
+    "rt_seconds": 253.8,
+    "isomer_flag": false
+  },
+  {
+    "name": "CYTIDINE",
+    "s1_row": 17,
+    "s2_rows": [
+      26
+    ],
+    "rt_seconds": 93.0,
+    "isomer_flag": false
+  },
+  {
+    "name": "URIDINE",
+    "s1_row": 18,
+    "s2_rows": [
+      30
+    ],
+    "rt_seconds": 108.60000000000001,
+    "isomer_flag": false
+  },
+  {
+    "name": "BIOTIN",
+    "s1_row": 19,
+    "s2_rows": [
+      42
+    ],
+    "rt_seconds": 263.4,
+    "isomer_flag": false
+  },
+  {
+    "name": "GLUCOSE 6-PHOSPHATE",
+    "s1_row": 20,
+    "s2_rows": [
+      3,
+      91
+    ],
+    "rt_seconds": 56.4,
+    "isomer_flag": true
+  },
+  {
+    "name": "ADENOSINE",
+    "s1_row": 21,
+    "s2_rows": [
+      45
+    ],
+    "rt_seconds": 273.59999999999997,
+    "isomer_flag": false
+  },
+  {
+    "name": "INOSINE",
+    "s1_row": 22,
+    "s2_rows": [
+      37
+    ],
+    "rt_seconds": 172.79999999999998,
+    "isomer_flag": false
+  },
+  {
+    "name": "1-METHYLADENOSINE",
+    "s1_row": 23,
+    "s2_rows": [
+      33
+    ],
+    "rt_seconds": 343.2,
+    "isomer_flag": false
+  },
+  {
+    "name": "GUANOSINE",
+    "s1_row": 24,
+    "s2_rows": [
+      38
+    ],
+    "rt_seconds": 180.6,
+    "isomer_flag": false
+  },
+  {
+    "name": "OPHTHALMATE",
+    "s1_row": 25,
+    "s2_rows": [
+      21
+    ],
+    "rt_seconds": 64.80000000000001,
+    "isomer_flag": false
+  },
+  {
+    "name": "METHYLTHIOADENOSINE",
+    "s1_row": 26,
+    "s2_rows": [
+      47
+    ],
+    "rt_seconds": 403.2,
+    "isomer_flag": false
+  },
+  {
+    "name": "CYTIDINE 2',3'-CYCLIC PHOSPHATE",
+    "s1_row": 27,
+    "s2_rows": [
+      55
+    ],
+    "rt_seconds": 64.80000000000001,
+    "isomer_flag": false
+  },
+  {
+    "name": "THYMIDINE-MONOPHOSPHATE",
+    "s1_row": 28,
+    "s2_rows": [
+      27
+    ],
+    "rt_seconds": 94.2,
+    "isomer_flag": false
+  },
+  {
+    "name": "URIDINE MONOPHOSPHATE",
+    "s1_row": 29,
+    "s2_rows": [
+      15
+    ],
+    "rt_seconds": 58.199999999999996,
+    "isomer_flag": false
+  },
+  {
+    "name": "CYCLIC AMP",
+    "s1_row": 30,
+    "s2_rows": [
+      43
+    ],
+    "rt_seconds": 265.79999999999995,
+    "isomer_flag": false
+  },
+  {
+    "name": "SUCROSE",
+    "s1_row": 31,
+    "s2_rows": [
+      18
+    ],
+    "rt_seconds": 63.6,
+    "isomer_flag": false
+  },
+  {
+    "name": "LAUROYLCARNITINE",
+    "s1_row": 32,
+    "s2_rows": [
+      71
+    ],
+    "rt_seconds": 706.1999999999999,
+    "isomer_flag": false
+  },
+  {
+    "name": "ADENOSINE-MONOPHOSPHATE",
+    "s1_row": 33,
+    "s2_rows": [
+      25
+    ],
+    "rt_seconds": 92.4,
+    "isomer_flag": false
+  },
+  {
+    "name": "CORTISONE",
+    "s1_row": 34,
+    "s2_rows": [
+      50
+    ],
+    "rt_seconds": 575.4,
+    "isomer_flag": false
+  },
+  {
+    "name": "CORTISOL",
+    "s1_row": 35,
+    "s2_rows": [
+      51
+    ],
+    "rt_seconds": 583.2,
+    "isomer_flag": false
+  },
+  {
+    "name": "GUANOSINE MONOPHOSPHATE",
+    "s1_row": 36,
+    "s2_rows": [
+      22
+    ],
+    "rt_seconds": 63.6,
+    "isomer_flag": false
+  },
+  {
+    "name": "RIBOFLAVIN",
+    "s1_row": 37,
+    "s2_rows": [
+      48
+    ],
+    "rt_seconds": 425.4,
+    "isomer_flag": false
+  },
+  {
+    "name": "S-ADENOSYLHOMOCYSTEINE",
+    "s1_row": 38,
+    "s2_rows": [
+      40
+    ],
+    "rt_seconds": 238.8,
+    "isomer_flag": false
+  },
+  {
+    "name": "ADENOSINE 5'-DIPHOSPHATE",
+    "s1_row": 39,
+    "s2_rows": [
+      52
+    ],
+    "rt_seconds": null,
+    "isomer_flag": false
+  },
+  {
+    "name": "CITICOLINE",
+    "s1_row": 40,
+    "s2_rows": [
+      9
+    ],
+    "rt_seconds": 58.199999999999996,
+    "isomer_flag": false
+  },
+  {
+    "name": "ADENOSINE DIPHOSPHATE RIBOSE",
+    "s1_row": 41,
+    "s2_rows": [
+      19
+    ],
+    "rt_seconds": 64.2,
+    "isomer_flag": false
+  },
+  {
+    "name": "URIDINE DIPHOSPHATE GLUCOSE",
+    "s1_row": 42,
+    "s2_rows": [
+      6
+    ],
+    "rt_seconds": 57.599999999999994,
+    "isomer_flag": false
+  },
+  {
+    "name": "URIDINE DIPHOSPHATE-N-ACETYLGLUCOSAMINE",
+    "s1_row": 43,
+    "s2_rows": [
+      5
+    ],
+    "rt_seconds": 57.599999999999994,
+    "isomer_flag": false
+  },
+  {
+    "name": "BETA-NICOTINAMIDE ADENINE DINUCLEOTIDE",
+    "s1_row": 44,
+    "s2_rows": [
+      32
+    ],
+    "rt_seconds": 111.60000000000001,
+    "isomer_flag": false
+  },
+  {
+    "name": "CHOLINE",
+    "s1_row": 45,
+    "s2_rows": [
+      58
+    ],
+    "rt_seconds": 61.800000000000004,
+    "isomer_flag": false
+  },
+  {
+    "name": "HISTAMINE",
+    "s1_row": 46,
+    "s2_rows": [
+      63
+    ],
+    "rt_seconds": 78.0,
+    "isomer_flag": false
+  },
+  {
+    "name": "NICOTINAMIDE",
+    "s1_row": 47,
+    "s2_rows": [
+      64
+    ],
+    "rt_seconds": 170.39999999999998,
+    "isomer_flag": false
+  },
+  {
+    "name": "CREATINE",
+    "s1_row": 48,
+    "s2_rows": [
+      59
+    ],
+    "rt_seconds": 61.800000000000004,
+    "isomer_flag": false
+  },
+  {
+    "name": "ISOLEUCINE",
+    "s1_row": 49,
+    "s2_rows": [
+      57
+    ],
+    "rt_seconds": 94.80000000000001,
+    "isomer_flag": false
+  },
+  {
+    "name": "ACETYLCHOLINE",
+    "s1_row": 50,
+    "s2_rows": [
+      62
+    ],
+    "rt_seconds": 79.2,
+    "isomer_flag": false
+  },
+  {
+    "name": "METHIONINE",
+    "s1_row": 51,
+    "s2_rows": [
+      56
+    ],
+    "rt_seconds": 79.2,
+    "isomer_flag": false
+  },
+  {
+    "name": "TRYPTAMINE",
+    "s1_row": 52,
+    "s2_rows": [
+      68
+    ],
+    "rt_seconds": 360.0,
+    "isomer_flag": false
+  },
+  {
+    "name": "SEROTONIN",
+    "s1_row": 53,
+    "s2_rows": [
+      67
+    ],
+    "rt_seconds": 205.2,
+    "isomer_flag": false
+  },
+  {
+    "name": "PHOSPHORYLCHOLINE",
+    "s1_row": 54,
+    "s2_rows": [
+      61
+    ],
+    "rt_seconds": 63.6,
+    "isomer_flag": false
+  },
+  {
+    "name": "CAFFEINE",
+    "s1_row": 55,
+    "s2_rows": [
+      69
+    ],
+    "rt_seconds": 387.6,
+    "isomer_flag": false
+  },
+  {
+    "name": "O-ACETYLCARNITINE",
+    "s1_row": 56,
+    "s2_rows": [
+      60
+    ],
+    "rt_seconds": 64.80000000000001,
+    "isomer_flag": false
+  },
+  {
+    "name": "KYNURENINE",
+    "s1_row": 57,
+    "s2_rows": [
+      66
+    ],
+    "rt_seconds": 171.0,
+    "isomer_flag": false
+  },
+  {
+    "name": "SPHINGANINE",
+    "s1_row": 58,
+    "s2_rows": [
+      72
+    ],
+    "rt_seconds": null,
+    "isomer_flag": false
+  },
+  {
+    "name": "CORTICOSTERONE",
+    "s1_row": 59,
+    "s2_rows": [
+      70
+    ],
+    "rt_seconds": 623.4000000000001,
+    "isomer_flag": false
+  },
+  {
+    "name": "SERINE",
+    "s1_row": 60,
+    "s2_rows": [
+      11
+    ],
+    "rt_seconds": 57.599999999999994,
+    "isomer_flag": false
+  },
+  {
+    "name": "THREONINE",
+    "s1_row": 61,
+    "s2_rows": [
+      54
+    ],
+    "rt_seconds": 57.599999999999994,
+    "isomer_flag": false
+  },
+  {
+    "name": "ASPARAGINE",
+    "s1_row": 62,
+    "s2_rows": [
+      12
+    ],
+    "rt_seconds": 57.0,
+    "isomer_flag": false
+  },
+  {
+    "name": "GLUTAMINE",
+    "s1_row": 63,
+    "s2_rows": [
+      10
+    ],
+    "rt_seconds": 57.599999999999994,
+    "isomer_flag": false
+  },
+  {
+    "name": "GLUTAMATE",
+    "s1_row": 64,
+    "s2_rows": [
+      7
+    ],
+    "rt_seconds": 56.4,
+    "isomer_flag": false
+  },
+  {
+    "name": "METHIONINE SULFOXIMINE",
+    "s1_row": 65,
+    "s2_rows": [
+      13
+    ],
+    "rt_seconds": 58.199999999999996,
+    "isomer_flag": false
+  },
+  {
+    "name": "N,N-DIMETHYLARGININE",
+    "s1_row": 66,
+    "s2_rows": [
+      23
+    ],
+    "rt_seconds": 65.4,
+    "isomer_flag": false
+  },
+  {
+    "name": "TRYPTOPHAN",
+    "s1_row": 67,
+    "s2_rows": [
+      44
+    ],
+    "rt_seconds": 268.2,
+    "isomer_flag": false
+  },
+  {
+    "name": "5-HYDROXYTRYPTOPHAN",
+    "s1_row": 68,
+    "s2_rows": [
+      35
+    ],
+    "rt_seconds": 138.6,
+    "isomer_flag": false
+  },
+  {
+    "name": "D-RIBOSE 5-PHOSPHATE",
+    "s1_row": 69,
+    "s2_rows": [
+      88
+    ],
+    "rt_seconds": 57.0,
+    "isomer_flag": false
+  },
+  {
+    "name": "6-PHOSPHOGLUCONATE",
+    "s1_row": 70,
+    "s2_rows": [
+      4
+    ],
+    "rt_seconds": 55.800000000000004,
+    "isomer_flag": false
+  },
+  {
+    "name": "URIDINE DIPHOSPHATE GLUCURONIC ACID",
+    "s1_row": 71,
+    "s2_rows": [
+      2
+    ],
+    "rt_seconds": 54.6,
+    "isomer_flag": false
+  },
+  {
+    "name": "L-ALANINE",
+    "s1_row": 72,
+    "s2_rows": [
+      73
+    ],
+    "rt_seconds": 61.800000000000004,
+    "isomer_flag": false
+  },
+  {
+    "name": "TRANS-4-HYDROXY-L-PROLINE",
+    "s1_row": 73,
+    "s2_rows": [
+      77
+    ],
+    "rt_seconds": 58.8,
+    "isomer_flag": false
+  },
+  {
+    "name": "HOMOCYSTEINE",
+    "s1_row": 74,
+    "s2_rows": [
+      78
+    ],
+    "rt_seconds": null,
+    "isomer_flag": false
+  },
+  {
+    "name": "LYSINE",
+    "s1_row": 75,
+    "s2_rows": [
+      79
+    ],
+    "rt_seconds": 58.199999999999996,
+    "isomer_flag": false
+  },
+  {
+    "name": "PHOSPHOENOLPYRUVATE",
+    "s1_row": 76,
+    "s2_rows": [
+      80,
+      81
+    ],
+    "rt_seconds": null,
+    "isomer_flag": true
+  },
+  {
+    "name": "PHOSPHOENOLPYRUVATE",
+    "s1_row": 77,
+    "s2_rows": [
+      80,
+      81
+    ],
+    "rt_seconds": null,
+    "isomer_flag": true
+  },
+  {
+    "name": "GLYCERALDEHYDE 3-PHOSPHATE",
+    "s1_row": 78,
+    "s2_rows": [
+      83
+    ],
+    "rt_seconds": null,
+    "isomer_flag": true
+  },
+  {
+    "name": "GLYCEROL 3-PHOSPHATE",
+    "s1_row": 79,
+    "s2_rows": [
+      84
+    ],
+    "rt_seconds": 56.4,
+    "isomer_flag": true
+  },
+  {
+    "name": "ALPHA-D-GLUCOSE",
+    "s1_row": 80,
+    "s2_rows": [
+      85
+    ],
+    "rt_seconds": 64.80000000000001,
+    "isomer_flag": true
+  },
+  {
+    "name": "SORBOSE",
+    "s1_row": 81,
+    "s2_rows": [
+      86
+    ],
+    "rt_seconds": 63.6,
+    "isomer_flag": true
+  },
+  {
+    "name": "EPINEPHRINE",
+    "s1_row": 82,
+    "s2_rows": [
+      74
+    ],
+    "rt_seconds": null,
+    "isomer_flag": false
+  },
+  {
+    "name": "2-PHOSPHOGLYCERATE",
+    "s1_row": 83,
+    "s2_rows": [
+      87
+    ],
+    "rt_seconds": 56.4,
+    "isomer_flag": true
+  },
+  {
+    "name": "3-PHOSPHOGLYCERATE",
+    "s1_row": 84,
+    "s2_rows": [
+      53
+    ],
+    "rt_seconds": 56.4,
+    "isomer_flag": true
+  },
+  {
+    "name": "FRUCTOSE 6-PHOSPHATE",
+    "s1_row": 85,
+    "s2_rows": [
+      89
+    ],
+    "rt_seconds": 56.4,
+    "isomer_flag": true
+  },
+  {
+    "name": "GLUCOSE 1-PHOSPHATE",
+    "s1_row": 86,
+    "s2_rows": [
+      90
+    ],
+    "rt_seconds": 55.800000000000004,
+    "isomer_flag": true
+  },
+  {
+    "name": "GLUCOSE 6-PHOSPHATE",
+    "s1_row": 87,
+    "s2_rows": [
+      3,
+      91
+    ],
+    "rt_seconds": 56.4,
+    "isomer_flag": true
+  }
+]

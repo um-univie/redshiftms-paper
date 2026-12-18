@@ -1,0 +1,134 @@
+[
+  {
+    "file": "SWATH-POS-MODE-PathwayMetabolites_PosIDA-1.wiff.mzML",
+    "sha256": "23a3c41862c1b837e3cf55a75eddfe37e5994f06dd8224958504179a345f36f5",
+    "counts": {
+      "ms1": 996,
+      "ms2": 9960,
+      "nonempty_ms2": 2281,
+      "ms2_with_precursor": 2281,
+      "ms2_with_charge": 0,
+      "ms2_with_collision_energy": 0,
+      "multiple_precursors": 0
+    },
+    "polarities": {
+      "positive": 9960
+    },
+    "charges": {
+      "None": 9960
+    },
+    "rt_units": {
+      "minute": 9960
+    }
+  },
+  {
+    "file": "SWATH-POS-MODE-PathwayMetabolites_PosIDA-2.wiff.mzML",
+    "sha256": "b3c9049202769b1fa021fb32503abab68dca887f0a0ab2c53dd5cb3c37d7ac52",
+    "counts": {
+      "ms1": 1015,
+      "ms2": 10150,
+      "nonempty_ms2": 2279,
+      "ms2_with_precursor": 2279,
+      "ms2_with_charge": 0,
+      "ms2_with_collision_energy": 0,
+      "multiple_precursors": 0
+    },
+    "polarities": {
+      "positive": 10150
+    },
+    "charges": {
+      "None": 10150
+    },
+    "rt_units": {
+      "minute": 10150
+    }
+  },
+  {
+    "file": "SWATH-POS-MODE-PathwayMetabolites_PosIDA-3.wiff.mzML",
+    "sha256": "20d8799c987f6285384cd55e3e403acc60b12a2a82deb95a1b461aa98c99edb8",
+    "counts": {
+      "ms1": 1020,
+      "ms2": 10200,
+      "nonempty_ms2": 2248,
+      "ms2_with_precursor": 2248,
+      "ms2_with_charge": 0,
+      "ms2_with_collision_energy": 0,
+      "multiple_precursors": 0
+    },
+    "polarities": {
+      "positive": 10200
+    },
+    "charges": {
+      "None": 10200
+    },
+    "rt_units": {
+      "minute": 10200
+    }
+  },
+  {
+    "file": "SWATH-NEG-MODE-PathwayMetabolites_NEGIDA-1.wiff.mzML",
+    "sha256": "1d6a2b0cfe594564c6098c3c2deb71ae0cbf86cd466c7923c80047c2463333c1",
+    "counts": {
+      "ms1": 1393,
+      "ms2": 13930,
+      "nonempty_ms2": 1152,
+      "ms2_with_precursor": 1242,
+      "ms2_with_charge": 0,
+      "ms2_with_collision_energy": 0,
+      "multiple_precursors": 0
+    },
+    "polarities": {
+      "negative": 13930
+    },
+    "charges": {
+      "None": 13930
+    },
+    "rt_units": {
+      "minute": 13930
+    }
+  },
+  {
+    "file": "SWATH-NEG-MODE-PathwayMetabolites_NEGIDA-2.wiff.mzML",
+    "sha256": "2925d824be91719c367a55156adb39e36cc692f82982e386616524d58b27cfee",
+    "counts": {
+      "ms1": 1451,
+      "ms2": 14510,
+      "nonempty_ms2": 1142,
+      "ms2_with_precursor": 1226,
+      "ms2_with_charge": 0,
+      "ms2_with_collision_energy": 0,
+      "multiple_precursors": 0
+    },
+    "polarities": {
+      "negative": 14510
+    },
+    "charges": {
+      "None": 14510
+    },
+    "rt_units": {
+      "minute": 14510
+    }
+  },
+  {
+    "file": "SWATH-NEG-MODE-PathwayMetabolites_NEGIDA-3.wiff.mzML",
+    "sha256": "dceb3aa61482ececcf7de4f7ab92f1c8955f9c73aacdbfdaabfc23addb15b9d8",
+    "counts": {
+      "ms1": 1374,
+      "ms2": 13740,
+      "nonempty_ms2": 1163,
+      "ms2_with_precursor": 1242,
+      "ms2_with_charge": 0,
+      "ms2_with_collision_energy": 0,
+      "multiple_precursors": 0
+    },
+    "polarities": {
+      "negative": 13740
+    },
+    "charges": {
+      "None": 13740
+    },
+    "rt_units": {
+      "minute": 13740
+    }
+  }
+]

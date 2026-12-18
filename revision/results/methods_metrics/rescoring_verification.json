@@ -1,0 +1,6 @@
+{
+  "archived_sweep_rows_reproduced": 36,
+  "archived_ablation_rows_reproduced": 18,
+  "tolerance": 1e-12,
+  "conclusion": "Scorer reproduces previous scores with old labels; corrected-score differences arise from annotation policy and selected-input scope, without changing cluster assignments."
+}

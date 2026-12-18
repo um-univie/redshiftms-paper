@@ -1,0 +1,11 @@
+{
+  "reference": "new_inmem_dir",
+  "identical": {
+    "new_inmem_dir": true,
+    "new_inmem_list": true,
+    "new_lowmem_dir": true,
+    "old_inmem_dir": true,
+    "old_inmem_list": true,
+    "old_lowmem_dir": true
+  }
+}

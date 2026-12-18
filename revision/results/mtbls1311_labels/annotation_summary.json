@@ -1,0 +1,123 @@
+{
+  "s1_rows": 86,
+  "s2_rows": 91,
+  "s1_unique_names": 84,
+  "s2_unique_names": 89,
+  "references_with_rt": 78,
+  "labelled_windows": [
+    {
+      "rt_window_seconds": 5.0,
+      "annotation_sha256": "26bc1e7d8f555c860352e19f2d04985cc7628f302968643b094613bc900c9b0f",
+      "counts": [
+        {
+          "polarity": "negative",
+          "status": "conflicting_reference_ion",
+          "count": 6
+        },
+        {
+          "polarity": "negative",
+          "status": "labelled",
+          "count": 386
+        },
+        {
+          "polarity": "negative",
+          "status": "no_eligible_reference",
+          "count": 3065
+        },
+        {
+          "polarity": "positive",
+          "status": "conflicting_reference_ion",
+          "count": 6
+        },
+        {
+          "polarity": "positive",
+          "status": "labelled",
+          "count": 546
+        },
+        {
+          "polarity": "positive",
+          "status": "no_eligible_reference",
+          "count": 6256
+        }
+      ],
+      "unique_compounds": 66,
+      "unique_compound_ions": 129
+    },
+    {
+      "rt_window_seconds": 10.0,
+      "annotation_sha256": "1c9290374c7bb5c9d942ed1b21637c9c13ba306223db4704e80fdc22b035062c",
+      "counts": [
+        {
+          "polarity": "negative",
+          "status": "conflicting_reference_ion",
+          "count": 8
+        },
+        {
+          "polarity": "negative",
+          "status": "labelled",
+          "count": 454
+        },
+        {
+          "polarity": "negative",
+          "status": "no_eligible_reference",
+          "count": 2995
+        },
+        {
+          "polarity": "positive",
+          "status": "conflicting_reference_ion",
+          "count": 11
+        },
+        {
+          "polarity": "positive",
+          "status": "labelled",
+          "count": 618
+        },
+        {
+          "polarity": "positive",
+          "status": "no_eligible_reference",
+          "count": 6179
+        }
+      ],
+      "unique_compounds": 65,
+      "unique_compound_ions": 128
+    },
+    {
+      "rt_window_seconds": 20.0,
+      "annotation_sha256": "cd0f0e711330bfcd660f23008ee43b9c743ce0887a256d61517cc354b97e0bf0",
+      "counts": [
+        {
+          "polarity": "negative",
+          "status": "conflicting_reference_ion",
+          "count": 8
+        },
+        {
+          "polarity": "negative",
+          "status": "labelled",
+          "count": 473
+        },
+        {
+          "polarity": "negative",
+          "status": "no_eligible_reference",
+          "count": 2976
+        },
+        {
+          "polarity": "positive",
+          "status": "conflicting_reference_ion",
+          "count": 11
+        },
+        {
+          "polarity": "positive",
+          "status": "labelled",
+          "count": 638
+        },
+        {
+          "polarity": "positive",
+          "status": "no_eligible_reference",
+          "count": 6159
+        }
+      ],
+      "unique_compounds": 65,
+      "unique_compound_ions": 128
+    }
+  ]
+}

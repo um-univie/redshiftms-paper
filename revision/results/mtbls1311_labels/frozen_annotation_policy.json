@@ -1,0 +1,39 @@
+{
+  "accession": "MTBLS1311",
+  "source_files": [
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-labels-20261110/references/supp_d0mo00030b1.pdf",
+      "sha256": "3cc0482508bb9cc533a0609bd39d4d2a57cf7c4cf4d2c5b2c71f94dc3dfffcbc"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-labels-20261110/references/supp_d0mo00030b2.xlsx",
+      "sha256": "261f05ae40809297f87a305be4c3dc2fb466ce74186ecdd829e1fd57b6bda613"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-labels-20261110/references/supp_d0mo00030b3.xlsx",
+      "sha256": "401ed3faf5535aca40cfb3c51617aa262eb440afa131b6b94df101c7d0269a6f"
+    }
+  ],
+  "scan_map_sha256": "39d6eb4de3ed886f2bf993e3286729b81fc7cda1c04f30669c13a21a15e1cd11",
+  "script_sha256": "81f759bfc1c975b369720ca77b398ca06fa3b79a3c975fa269cfdc40d626d4a8",
+  "primary_ppm": 15.0,
+  "primary_rt_window_seconds": 10.0,
+  "rt_window_sensitivity_seconds": [
+    5.0,
+    10.0,
+    20.0
+  ],
+  "rules": [
+    "Join S1/S2 by normalized name plus exact formula, never their incompatible Order columns.",
+    "Use empirical single-compound parent m/z from S1 and TrueRT in minutes from S2; convert RT to seconds.",
+    "Only M+H, M+Na and M-H parents; correct CHOLINE and ACETYLCHOLINE to M+ from explicit S2 records.",
+    "Exclude isomer-flagged, not-detected polarity, missing RT and insufficiently precise reference m/z.",
+    "Veto all conflicting parent/adduct/ISF reference-ion candidates in the same mass/RT window.",
+    "Duplicate source rows for the same ion are collapsed per scan.",
+    "No clustering assignments, cosine scores or parameter optimization enter label mapping.",
+    "Condition group is polarity-specific IDA series with CE explicitly unrecorded; do not infer CE or inject charge into clustering inputs."
+  ],
+  "label_type": "reference_mapped_compound_ion",
+  "quality_scope": "conditional on unambiguous reference mapping, not full-corpus ground truth",
+  "independence_status": "unconfirmed; do not set excluded_from_all_tuning true"
+}

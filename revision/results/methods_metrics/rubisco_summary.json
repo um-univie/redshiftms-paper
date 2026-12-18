@@ -1,0 +1,11 @@
+{
+  "cluster": 60816,
+  "spectra": 1007,
+  "runs": 32,
+  "target_peptide": "DLAVEGNELLR",
+  "target_supported_scans": 803,
+  "annotated_scans": 803,
+  "max_within_run_rt_span": 5897.72068,
+  "min_rt": 42.21432,
+  "max_rt": 6251.5576
+}

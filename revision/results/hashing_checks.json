@@ -1,0 +1,9 @@
+{
+  "signed_800_matches_archived_cli": true,
+  "collision_free_control_zero_error": true,
+  "pairs": 200000,
+  "sampling": "uniform with replacement over co-partition pairs",
+  "seed": 20261109,
+  "candidate_generation": "dense all pairs within identical charge/mass chain partitions; ANN disabled",
+  "reference": "collision-free binned cosine, not sliding-tolerance peak matching"
+}

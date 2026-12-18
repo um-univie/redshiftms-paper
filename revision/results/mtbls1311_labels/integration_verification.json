@@ -1,0 +1,16 @@
+{
+  "main_pages": 44,
+  "si_pages": 24,
+  "undefined_references": false,
+  "undefined_citations": false,
+  "si_overfull_boxes": 0,
+  "main_existing_layout_warnings": true,
+  "visual_checks": [
+    "SI methods",
+    "SI conditional results table",
+    "SI contents"
+  ],
+  "score_job": "187381",
+  "score_exit": "0:0",
+  "source_table_rules_frozen_before_scoring": true
+}

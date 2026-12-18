@@ -15,6 +15,10 @@ It is organised in three layers, from raw data to finished figure:
 | `doe/` | The design-of-experiments screens behind the proteomics and metabolomics presets, plus the cross-domain study |
 | `scripts/` | Turns the outputs of the two stages above, or the summary CSVs in `data/`, into the figures and LaTeX tables in the paper |
 
+The analyses added in the revision (experiments EX01 to EX11, the identical-settings
+comparison with Falcon, the NIST20 summary scores and the RedshiftMS 0.1.6 runtime
+measurements) are in [`revision/`](revision/README.md).
+
 `benchmark/` and `doe/` each carry their own README with full setup and
 reproduction instructions; start there for anything requiring a re-run rather
 than just re-plotting what is already in `data/`.

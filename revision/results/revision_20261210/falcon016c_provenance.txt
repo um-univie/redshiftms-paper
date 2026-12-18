@@ -1,0 +1,7 @@
+ds4-02.tbi.univie.ac.at
+CPU(s):                                  80
+Model name:                              Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz
+CPU(s) scaling MHz:                      29%
+7d40ee4618ae7e0dccf3ae0df96d23b0f6d7c77de613337d3a385e55b141a112  /scratch/tbi/muhlir/falcon016_250381/redshift-ms
+redshift-ms 0.1.6
+falcon 0.1.3

@@ -1,0 +1,53 @@
+--- /scr/kaldra/muhlir/projects_old/oxidems/redshiftms/src/main.rs	2026-08-05 11:32:22.045516588 +0200
++++ /scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/src/redshiftms/src/main.rs	2026-11-09 08:54:51.006720212 +0100
+@@ -217,6 +217,16 @@
+     Default,
+ }
+ 
++fn revision_mark(stage: &str) {
++    unsafe extern "C" { fn dlsym(handle: *mut std::ffi::c_void, symbol: *const std::ffi::c_char) -> *mut std::ffi::c_void; }
++    unsafe {
++        let ptr=dlsym(std::ptr::null_mut(), c"revision_perf_mark".as_ptr());
++        if !ptr.is_null() {
++            let mark: unsafe extern "C" fn(*const std::ffi::c_char)=std::mem::transmute(ptr);
++            let name=std::ffi::CString::new(stage).unwrap(); mark(name.as_ptr());
++        }
++    }
++}
+ fn main() {
+     let args = Args::parse();
+ 
+@@ -435,6 +445,8 @@
+     // set before ingest: filter_unknown_charge is checked while parsing
+     spectral_experiment.filter_unknown_charge = args.filter_unknown;
+ 
++    revision_mark("setup");
++    let revision_ingest_start = std::time::Instant::now();
+     // 3. Ingest Data
+     for path_str in &args.inputs {
+         let path = Path::new(path_str);
+@@ -493,13 +505,24 @@
+         spectral_experiment.engine.hasher.tolerance = tol.0;
+     }
+ 
++    eprintln!("REVISION_STAGE ingest_preprocess {:.9}", revision_ingest_start.elapsed().as_secs_f64());
++    revision_mark("ingest_preprocess");
++    let revision_prepare_start = std::time::Instant::now();
+     spectral_experiment.prepare_clustering();
++    eprintln!("REVISION_STAGE partition {:.9}", revision_prepare_start.elapsed().as_secs_f64());
++    revision_mark("partition");
++    let revision_cluster_start = std::time::Instant::now();
+ 
+     // 5. Run and Write
+     let clusters = spectral_experiment.cluster();
++    eprintln!("REVISION_STAGE clustering {:.9}", revision_cluster_start.elapsed().as_secs_f64());
++    revision_mark("clustering");
++    let revision_write_start = std::time::Instant::now();
+ 
+     spectral_experiment.write_results(&clusters, &final_output);
++    eprintln!("REVISION_STAGE write {:.9}", revision_write_start.elapsed().as_secs_f64());
+ 
++    revision_mark("write");
+     if let Some(consensus_path) = &args.consensus {
+         let bin_width = args.consensus_bin_width.unwrap_or(
+             match spectral_experiment.engine.hasher.tolerance {

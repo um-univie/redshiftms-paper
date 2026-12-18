@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-18",
+  "status": "PASS",
+  "data": "SYNTHETIC ONLY: not a NIST result",
+  "redshiftms_commit": "bcb1d1257397c5338c65ad132f6efa7c9229f02c",
+  "oxidems_commit": "e353b2bb2d79bf295ed537e51e6fcb5d7975b3ad",
+  "binary_sha256": "e9972ee0f644068f9e3c464453ed6e141ef2d4eda38268ef0450538d129ee4d6",
+  "binary_version": "redshift-ms 0.1.2",
+  "glibc_required": "2.38 (mimalloc C code uses __isoc23_strtol; Rust std alone needs 2.34)",
+  "tested_rust": "rustc 1.99.1 (58cf8f9c3 2026-10-13), stable, no RUSTC_BOOTSTRAP",
+  "unit_controls": 17,
+  "doe_smoke": {
+    "features design (72 cells)": "both converted NIST20 synthetic polarities (15 positive / 4 negative records): all cells completed and collected",
+    "custom every_parameter.json": "every tunable parameter in one cell plus baseline, both polarities completed",
+    "old archived binary": "rejected before clustering, listing the six unsupported flags"
+  },
+  "labelled_smoke": {
+    "protocol": "protocol_features.json",
+    "development_configurations": 60,
+    "heldout_configurations": 1,
+    "status": "tune + evaluate completed"
+  },
+  "feature_effect_check": "1,507-spectrum synthetic MGF with chimeric spectra: baseline, epsilon 0.7, complete linkage, overlap 0.3 Jaccard, overlap 1 smaller, min shared peaks 3, rep-min-cosine 0.7, rank transform and exact each change the clustering; all nine partitions are identical between in-memory and --low-mem streaming ingestion",
+  "clean_build": "build.sh with empty CARGO_HOME downloaded dependencies and built; clustering output identical to bundled binary",
+  "return_bundle": "No spectrum identifiers, titles or InChIKeys in generated shareable files",
+  "conversion_validation": "nist20_validation.json (15 November, binary-independent conversion checks; its pilot used the archived binary)",
+  "limitations": [
+    "Actual NIST export compatibility and runtime are unverified.",
+    "No real NIST tuning or validation has run.",
+    "Synthetic smoke results are not a performance benchmark.",
+    "Results are not interchangeable with the 15 November archived-implementation package."
+  ]
+}

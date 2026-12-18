@@ -1,0 +1,41 @@
+{
+  "libraries": [
+    {
+      "dataset": "mona",
+      "files": 6,
+      "counts": {
+        "spectra": 102577,
+        "fingerprinted_spectra": 96958
+      }
+    },
+    {
+      "dataset": "gnps",
+      "files": 105,
+      "counts": {
+        "spectra": 2091382,
+        "fingerprinted_spectra": 2003794
+      }
+    },
+    {
+      "dataset": "enamine_600k",
+      "files": 1292,
+      "counts": {
+        "spectra": 600566,
+        "fingerprinted_spectra": 559577
+      }
+    },
+    {
+      "dataset": "ms3_1_3m",
+      "files": 6803,
+      "counts": {
+        "spectra": 1320653,
+        "fingerprinted_spectra": 1263994
+      }
+    }
+  ],
+  "methods": [
+    "all positive peaks exact floats",
+    "all positive peaks rounded m/z and base-peak-normalized intensity"
+  ],
+  "limitations": "No-match results do not rule out filtered, merged, differently centroided or otherwise altered derivatives. No identity labels or independence declaration are generated."
+}

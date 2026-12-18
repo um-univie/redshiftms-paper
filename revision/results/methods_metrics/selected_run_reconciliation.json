@@ -1,0 +1,21 @@
+{
+  "input_manifest_sha256": "850f1592c8812ee619d17ea291c19fc6b01db773f0f5516e7570f2f7cd9ba8d0",
+  "datasets": [
+    {
+      "dataset": "PXD023047",
+      "selected_mgf": 18,
+      "mzid_audited": 18,
+      "extra_mzid": [],
+      "missing_selected": []
+    },
+    {
+      "dataset": "PXD021518",
+      "selected_mgf": 32,
+      "mzid_audited": 33,
+      "extra_mzid": [
+        "20190716_010_S200325_T48h_2_48h_dirty"
+      ],
+      "missing_selected": []
+    }
+  ]
+}

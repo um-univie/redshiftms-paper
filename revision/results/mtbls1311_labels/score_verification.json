@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "comparisons": 6,
+  "metrics": [
+    "purity",
+    "identity_completeness",
+    "pair_error",
+    "annotated_clustered",
+    "clustered"
+  ],
+  "reference": "experiments/reanalyze.py:score",
+  "note": "Independent pandas implementation agrees with Counter-based subset scorer. No peptide I/L normalization applied to compound labels."
+}

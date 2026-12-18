@@ -1,0 +1,837 @@
+run,polarity,link,full,intact,energy_difference,pairs
+rs_single_0.05,negative,direct,same identity,same identity,0,169
+rs_single_0.05,negative,direct,same identity,same identity,1-10,93825
+rs_single_0.05,negative,direct,same identity,same identity,11-20,32307
+rs_single_0.05,negative,direct,same identity,same identity,21-40,13580
+rs_single_0.05,negative,direct,same identity,same identity,>40,3306
+rs_single_0.05,negative,direct,same identity,same identity,different instrument,25692
+rs_single_0.05,negative,direct,same identity,same identity,energy not recorded,21090
+rs_single_0.05,negative,direct,same identity,unlabelled,0,61
+rs_single_0.05,negative,direct,same identity,unlabelled,1-10,42478
+rs_single_0.05,negative,direct,same identity,unlabelled,11-20,10958
+rs_single_0.05,negative,direct,same identity,unlabelled,21-40,3179
+rs_single_0.05,negative,direct,same identity,unlabelled,>40,409
+rs_single_0.05,negative,direct,same identity,unlabelled,different instrument,8549
+rs_single_0.05,negative,direct,same identity,unlabelled,energy not recorded,7180
+rs_single_0.05,negative,direct,mixed,mixed,0,11345
+rs_single_0.05,negative,direct,mixed,mixed,1-10,36203
+rs_single_0.05,negative,direct,mixed,mixed,11-20,11676
+rs_single_0.05,negative,direct,mixed,mixed,21-40,5838
+rs_single_0.05,negative,direct,mixed,mixed,>40,1181
+rs_single_0.05,negative,direct,mixed,mixed,different instrument,14805
+rs_single_0.05,negative,direct,mixed,mixed,energy not recorded,16520
+rs_single_0.05,negative,direct,mixed,unlabelled,0,13012
+rs_single_0.05,negative,direct,mixed,unlabelled,1-10,41877
+rs_single_0.05,negative,direct,mixed,unlabelled,11-20,13004
+rs_single_0.05,negative,direct,mixed,unlabelled,21-40,4539
+rs_single_0.05,negative,direct,mixed,unlabelled,>40,434
+rs_single_0.05,negative,direct,mixed,unlabelled,different instrument,12513
+rs_single_0.05,negative,direct,mixed,unlabelled,energy not recorded,21535
+rs_single_0.05,negative,direct,unlabelled,unlabelled,0,841
+rs_single_0.05,negative,direct,unlabelled,unlabelled,1-10,1235
+rs_single_0.05,negative,direct,unlabelled,unlabelled,11-20,786
+rs_single_0.05,negative,direct,unlabelled,unlabelled,21-40,215
+rs_single_0.05,negative,direct,unlabelled,unlabelled,>40,54
+rs_single_0.05,negative,direct,unlabelled,unlabelled,different instrument,376
+rs_single_0.05,negative,direct,unlabelled,unlabelled,energy not recorded,944
+rs_single_0.05,negative,chained,same identity,same identity,0,11
+rs_single_0.05,negative,chained,same identity,same identity,1-10,18927
+rs_single_0.05,negative,chained,same identity,same identity,11-20,31725
+rs_single_0.05,negative,chained,same identity,same identity,21-40,30574
+rs_single_0.05,negative,chained,same identity,same identity,>40,13637
+rs_single_0.05,negative,chained,same identity,same identity,different instrument,15101
+rs_single_0.05,negative,chained,same identity,same identity,energy not recorded,11695
+rs_single_0.05,negative,chained,same identity,unlabelled,1-10,9017
+rs_single_0.05,negative,chained,same identity,unlabelled,11-20,16049
+rs_single_0.05,negative,chained,same identity,unlabelled,21-40,12189
+rs_single_0.05,negative,chained,same identity,unlabelled,>40,3437
+rs_single_0.05,negative,chained,same identity,unlabelled,different instrument,4966
+rs_single_0.05,negative,chained,same identity,unlabelled,energy not recorded,5183
+rs_single_0.05,negative,chained,mixed,mixed,0,5052
+rs_single_0.05,negative,chained,mixed,mixed,1-10,29779
+rs_single_0.05,negative,chained,mixed,mixed,11-20,26212
+rs_single_0.05,negative,chained,mixed,mixed,21-40,22247
+rs_single_0.05,negative,chained,mixed,mixed,>40,6502
+rs_single_0.05,negative,chained,mixed,mixed,different instrument,23005
+rs_single_0.05,negative,chained,mixed,mixed,energy not recorded,19713
+rs_single_0.05,negative,chained,mixed,unlabelled,0,6141
+rs_single_0.05,negative,chained,mixed,unlabelled,1-10,38869
+rs_single_0.05,negative,chained,mixed,unlabelled,11-20,36178
+rs_single_0.05,negative,chained,mixed,unlabelled,21-40,28868
+rs_single_0.05,negative,chained,mixed,unlabelled,>40,7294
+rs_single_0.05,negative,chained,mixed,unlabelled,different instrument,22029
+rs_single_0.05,negative,chained,mixed,unlabelled,energy not recorded,41422
+rs_single_0.05,negative,chained,unlabelled,unlabelled,0,112
+rs_single_0.05,negative,chained,unlabelled,unlabelled,1-10,616
+rs_single_0.05,negative,chained,unlabelled,unlabelled,11-20,902
+rs_single_0.05,negative,chained,unlabelled,unlabelled,21-40,873
+rs_single_0.05,negative,chained,unlabelled,unlabelled,>40,239
+rs_single_0.05,negative,chained,unlabelled,unlabelled,different instrument,379
+rs_single_0.05,negative,chained,unlabelled,unlabelled,energy not recorded,505
+rs_single_0.05,positive,direct,same identity,same identity,0,630
+rs_single_0.05,positive,direct,same identity,same identity,1-10,241380
+rs_single_0.05,positive,direct,same identity,same identity,11-20,59682
+rs_single_0.05,positive,direct,same identity,same identity,21-40,20103
+rs_single_0.05,positive,direct,same identity,same identity,>40,3029
+rs_single_0.05,positive,direct,same identity,same identity,different instrument,84694
+rs_single_0.05,positive,direct,same identity,same identity,energy not recorded,53274
+rs_single_0.05,positive,direct,same identity,unlabelled,0,413
+rs_single_0.05,positive,direct,same identity,unlabelled,1-10,165769
+rs_single_0.05,positive,direct,same identity,unlabelled,11-20,27143
+rs_single_0.05,positive,direct,same identity,unlabelled,21-40,5966
+rs_single_0.05,positive,direct,same identity,unlabelled,>40,512
+rs_single_0.05,positive,direct,same identity,unlabelled,different instrument,34017
+rs_single_0.05,positive,direct,same identity,unlabelled,energy not recorded,33838
+rs_single_0.05,positive,direct,mixed,mixed,0,25570
+rs_single_0.05,positive,direct,mixed,mixed,1-10,62425
+rs_single_0.05,positive,direct,mixed,mixed,11-20,22169
+rs_single_0.05,positive,direct,mixed,mixed,21-40,7966
+rs_single_0.05,positive,direct,mixed,mixed,>40,899
+rs_single_0.05,positive,direct,mixed,mixed,different instrument,42242
+rs_single_0.05,positive,direct,mixed,mixed,energy not recorded,39003
+rs_single_0.05,positive,direct,mixed,unlabelled,0,195801
+rs_single_0.05,positive,direct,mixed,unlabelled,1-10,426618
+rs_single_0.05,positive,direct,mixed,unlabelled,11-20,71955
+rs_single_0.05,positive,direct,mixed,unlabelled,21-40,8406
+rs_single_0.05,positive,direct,mixed,unlabelled,>40,434
+rs_single_0.05,positive,direct,mixed,unlabelled,different instrument,103832
+rs_single_0.05,positive,direct,mixed,unlabelled,energy not recorded,239896
+rs_single_0.05,positive,direct,unlabelled,unlabelled,0,2558
+rs_single_0.05,positive,direct,unlabelled,unlabelled,1-10,7019
+rs_single_0.05,positive,direct,unlabelled,unlabelled,11-20,2314
+rs_single_0.05,positive,direct,unlabelled,unlabelled,21-40,638
+rs_single_0.05,positive,direct,unlabelled,unlabelled,>40,95
+rs_single_0.05,positive,direct,unlabelled,unlabelled,different instrument,1950
+rs_single_0.05,positive,direct,unlabelled,unlabelled,energy not recorded,2085
+rs_single_0.05,positive,chained,same identity,same identity,0,35
+rs_single_0.05,positive,chained,same identity,same identity,1-10,77148
+rs_single_0.05,positive,chained,same identity,same identity,11-20,98493
+rs_single_0.05,positive,chained,same identity,same identity,21-40,75914
+rs_single_0.05,positive,chained,same identity,same identity,>40,29537
+rs_single_0.05,positive,chained,same identity,same identity,different instrument,85426
+rs_single_0.05,positive,chained,same identity,same identity,energy not recorded,39108
+rs_single_0.05,positive,chained,same identity,unlabelled,0,40
+rs_single_0.05,positive,chained,same identity,unlabelled,1-10,69335
+rs_single_0.05,positive,chained,same identity,unlabelled,11-20,83030
+rs_single_0.05,positive,chained,same identity,unlabelled,21-40,61304
+rs_single_0.05,positive,chained,same identity,unlabelled,>40,21642
+rs_single_0.05,positive,chained,same identity,unlabelled,different instrument,39055
+rs_single_0.05,positive,chained,same identity,unlabelled,energy not recorded,51215
+rs_single_0.05,positive,chained,mixed,mixed,0,11593
+rs_single_0.05,positive,chained,mixed,mixed,1-10,68233
+rs_single_0.05,positive,chained,mixed,mixed,11-20,56399
+rs_single_0.05,positive,chained,mixed,mixed,21-40,51348
+rs_single_0.05,positive,chained,mixed,mixed,>40,22022
+rs_single_0.05,positive,chained,mixed,mixed,different instrument,74551
+rs_single_0.05,positive,chained,mixed,mixed,energy not recorded,82108
+rs_single_0.05,positive,chained,mixed,unlabelled,0,115282
+rs_single_0.05,positive,chained,mixed,unlabelled,1-10,727932
+rs_single_0.05,positive,chained,mixed,unlabelled,11-20,684162
+rs_single_0.05,positive,chained,mixed,unlabelled,21-40,557357
+rs_single_0.05,positive,chained,mixed,unlabelled,>40,192728
+rs_single_0.05,positive,chained,mixed,unlabelled,different instrument,388870
+rs_single_0.05,positive,chained,mixed,unlabelled,energy not recorded,1152296
+rs_single_0.05,positive,chained,unlabelled,unlabelled,0,831
+rs_single_0.05,positive,chained,unlabelled,unlabelled,1-10,6546
+rs_single_0.05,positive,chained,unlabelled,unlabelled,11-20,7497
+rs_single_0.05,positive,chained,unlabelled,unlabelled,21-40,7529
+rs_single_0.05,positive,chained,unlabelled,unlabelled,>40,3147
+rs_single_0.05,positive,chained,unlabelled,unlabelled,different instrument,2962
+rs_single_0.05,positive,chained,unlabelled,unlabelled,energy not recorded,1940
+rs_single_0.05,pooled,direct,same identity,same identity,0,799
+rs_single_0.05,pooled,direct,same identity,same identity,1-10,335205
+rs_single_0.05,pooled,direct,same identity,same identity,11-20,91989
+rs_single_0.05,pooled,direct,same identity,same identity,21-40,33683
+rs_single_0.05,pooled,direct,same identity,same identity,>40,6335
+rs_single_0.05,pooled,direct,same identity,same identity,different instrument,110386
+rs_single_0.05,pooled,direct,same identity,same identity,energy not recorded,74364
+rs_single_0.05,pooled,direct,same identity,unlabelled,0,474
+rs_single_0.05,pooled,direct,same identity,unlabelled,1-10,208247
+rs_single_0.05,pooled,direct,same identity,unlabelled,11-20,38101
+rs_single_0.05,pooled,direct,same identity,unlabelled,21-40,9145
+rs_single_0.05,pooled,direct,same identity,unlabelled,>40,921
+rs_single_0.05,pooled,direct,same identity,unlabelled,different instrument,42566
+rs_single_0.05,pooled,direct,same identity,unlabelled,energy not recorded,41018
+rs_single_0.05,pooled,direct,mixed,mixed,0,36915
+rs_single_0.05,pooled,direct,mixed,mixed,1-10,98628
+rs_single_0.05,pooled,direct,mixed,mixed,11-20,33845
+rs_single_0.05,pooled,direct,mixed,mixed,21-40,13804
+rs_single_0.05,pooled,direct,mixed,mixed,>40,2080
+rs_single_0.05,pooled,direct,mixed,mixed,different instrument,57047
+rs_single_0.05,pooled,direct,mixed,mixed,energy not recorded,55523
+rs_single_0.05,pooled,direct,mixed,unlabelled,0,208813
+rs_single_0.05,pooled,direct,mixed,unlabelled,1-10,468495
+rs_single_0.05,pooled,direct,mixed,unlabelled,11-20,84959
+rs_single_0.05,pooled,direct,mixed,unlabelled,21-40,12945
+rs_single_0.05,pooled,direct,mixed,unlabelled,>40,868
+rs_single_0.05,pooled,direct,mixed,unlabelled,different instrument,116345
+rs_single_0.05,pooled,direct,mixed,unlabelled,energy not recorded,261431
+rs_single_0.05,pooled,direct,unlabelled,unlabelled,0,3399
+rs_single_0.05,pooled,direct,unlabelled,unlabelled,1-10,8254
+rs_single_0.05,pooled,direct,unlabelled,unlabelled,11-20,3100
+rs_single_0.05,pooled,direct,unlabelled,unlabelled,21-40,853
+rs_single_0.05,pooled,direct,unlabelled,unlabelled,>40,149
+rs_single_0.05,pooled,direct,unlabelled,unlabelled,different instrument,2326
+rs_single_0.05,pooled,direct,unlabelled,unlabelled,energy not recorded,3029
+rs_single_0.05,pooled,chained,same identity,same identity,0,46
+rs_single_0.05,pooled,chained,same identity,same identity,1-10,96075
+rs_single_0.05,pooled,chained,same identity,same identity,11-20,130218
+rs_single_0.05,pooled,chained,same identity,same identity,21-40,106488
+rs_single_0.05,pooled,chained,same identity,same identity,>40,43174
+rs_single_0.05,pooled,chained,same identity,same identity,different instrument,100527
+rs_single_0.05,pooled,chained,same identity,same identity,energy not recorded,50803
+rs_single_0.05,pooled,chained,same identity,unlabelled,0,40
+rs_single_0.05,pooled,chained,same identity,unlabelled,1-10,78352
+rs_single_0.05,pooled,chained,same identity,unlabelled,11-20,99079
+rs_single_0.05,pooled,chained,same identity,unlabelled,21-40,73493
+rs_single_0.05,pooled,chained,same identity,unlabelled,>40,25079
+rs_single_0.05,pooled,chained,same identity,unlabelled,different instrument,44021
+rs_single_0.05,pooled,chained,same identity,unlabelled,energy not recorded,56398
+rs_single_0.05,pooled,chained,mixed,mixed,0,16645
+rs_single_0.05,pooled,chained,mixed,mixed,1-10,98012
+rs_single_0.05,pooled,chained,mixed,mixed,11-20,82611
+rs_single_0.05,pooled,chained,mixed,mixed,21-40,73595
+rs_single_0.05,pooled,chained,mixed,mixed,>40,28524
+rs_single_0.05,pooled,chained,mixed,mixed,different instrument,97556
+rs_single_0.05,pooled,chained,mixed,mixed,energy not recorded,101821
+rs_single_0.05,pooled,chained,mixed,unlabelled,0,121423
+rs_single_0.05,pooled,chained,mixed,unlabelled,1-10,766801
+rs_single_0.05,pooled,chained,mixed,unlabelled,11-20,720340
+rs_single_0.05,pooled,chained,mixed,unlabelled,21-40,586225
+rs_single_0.05,pooled,chained,mixed,unlabelled,>40,200022
+rs_single_0.05,pooled,chained,mixed,unlabelled,different instrument,410899
+rs_single_0.05,pooled,chained,mixed,unlabelled,energy not recorded,1193718
+rs_single_0.05,pooled,chained,unlabelled,unlabelled,0,943
+rs_single_0.05,pooled,chained,unlabelled,unlabelled,1-10,7162
+rs_single_0.05,pooled,chained,unlabelled,unlabelled,11-20,8399
+rs_single_0.05,pooled,chained,unlabelled,unlabelled,21-40,8402
+rs_single_0.05,pooled,chained,unlabelled,unlabelled,>40,3386
+rs_single_0.05,pooled,chained,unlabelled,unlabelled,different instrument,3341
+rs_single_0.05,pooled,chained,unlabelled,unlabelled,energy not recorded,2445
+rs_single_0.1,negative,direct,same identity,same identity,0,184
+rs_single_0.1,negative,direct,same identity,same identity,1-10,117103
+rs_single_0.1,negative,direct,same identity,same identity,11-20,47242
+rs_single_0.1,negative,direct,same identity,same identity,21-40,21362
+rs_single_0.1,negative,direct,same identity,same identity,>40,5515
+rs_single_0.1,negative,direct,same identity,same identity,different instrument,33138
+rs_single_0.1,negative,direct,same identity,same identity,energy not recorded,29052
+rs_single_0.1,negative,direct,same identity,unlabelled,0,65
+rs_single_0.1,negative,direct,same identity,unlabelled,1-10,53326
+rs_single_0.1,negative,direct,same identity,unlabelled,11-20,16444
+rs_single_0.1,negative,direct,same identity,unlabelled,21-40,5362
+rs_single_0.1,negative,direct,same identity,unlabelled,>40,716
+rs_single_0.1,negative,direct,same identity,unlabelled,different instrument,11266
+rs_single_0.1,negative,direct,same identity,unlabelled,energy not recorded,10144
+rs_single_0.1,negative,direct,mixed,mixed,0,14058
+rs_single_0.1,negative,direct,mixed,mixed,1-10,48383
+rs_single_0.1,negative,direct,mixed,mixed,11-20,17691
+rs_single_0.1,negative,direct,mixed,mixed,21-40,8824
+rs_single_0.1,negative,direct,mixed,mixed,>40,1839
+rs_single_0.1,negative,direct,mixed,mixed,different instrument,20635
+rs_single_0.1,negative,direct,mixed,mixed,energy not recorded,22883
+rs_single_0.1,negative,direct,mixed,unlabelled,0,15890
+rs_single_0.1,negative,direct,mixed,unlabelled,1-10,57054
+rs_single_0.1,negative,direct,mixed,unlabelled,11-20,20074
+rs_single_0.1,negative,direct,mixed,unlabelled,21-40,7234
+rs_single_0.1,negative,direct,mixed,unlabelled,>40,738
+rs_single_0.1,negative,direct,mixed,unlabelled,different instrument,18355
+rs_single_0.1,negative,direct,mixed,unlabelled,energy not recorded,31795
+rs_single_0.1,negative,direct,unlabelled,unlabelled,0,1002
+rs_single_0.1,negative,direct,unlabelled,unlabelled,1-10,1855
+rs_single_0.1,negative,direct,unlabelled,unlabelled,11-20,1458
+rs_single_0.1,negative,direct,unlabelled,unlabelled,21-40,555
+rs_single_0.1,negative,direct,unlabelled,unlabelled,>40,90
+rs_single_0.1,negative,direct,unlabelled,unlabelled,different instrument,659
+rs_single_0.1,negative,direct,unlabelled,unlabelled,energy not recorded,1460
+rs_single_0.1,negative,chained,same identity,same identity,0,10
+rs_single_0.1,negative,chained,same identity,same identity,1-10,17898
+rs_single_0.1,negative,chained,same identity,same identity,11-20,47820
+rs_single_0.1,negative,chained,same identity,same identity,21-40,60916
+rs_single_0.1,negative,chained,same identity,same identity,>40,37933
+rs_single_0.1,negative,chained,same identity,same identity,different instrument,27018
+rs_single_0.1,negative,chained,same identity,same identity,energy not recorded,23399
+rs_single_0.1,negative,chained,same identity,unlabelled,1-10,8277
+rs_single_0.1,negative,chained,same identity,unlabelled,11-20,24285
+rs_single_0.1,negative,chained,same identity,unlabelled,21-40,25772
+rs_single_0.1,negative,chained,same identity,unlabelled,>40,9763
+rs_single_0.1,negative,chained,same identity,unlabelled,different instrument,10312
+rs_single_0.1,negative,chained,same identity,unlabelled,energy not recorded,10339
+rs_single_0.1,negative,chained,mixed,mixed,0,9652
+rs_single_0.1,negative,chained,mixed,mixed,1-10,48400
+rs_single_0.1,negative,chained,mixed,mixed,11-20,50024
+rs_single_0.1,negative,chained,mixed,mixed,21-40,51828
+rs_single_0.1,negative,chained,mixed,mixed,>40,20692
+rs_single_0.1,negative,chained,mixed,mixed,different instrument,52638
+rs_single_0.1,negative,chained,mixed,mixed,energy not recorded,39788
+rs_single_0.1,negative,chained,mixed,unlabelled,0,12945
+rs_single_0.1,negative,chained,mixed,unlabelled,1-10,66987
+rs_single_0.1,negative,chained,mixed,unlabelled,11-20,70399
+rs_single_0.1,negative,chained,mixed,unlabelled,21-40,70677
+rs_single_0.1,negative,chained,mixed,unlabelled,>40,22390
+rs_single_0.1,negative,chained,mixed,unlabelled,different instrument,60961
+rs_single_0.1,negative,chained,mixed,unlabelled,energy not recorded,81950
+rs_single_0.1,negative,chained,unlabelled,unlabelled,0,577
+rs_single_0.1,negative,chained,unlabelled,unlabelled,1-10,2223
+rs_single_0.1,negative,chained,unlabelled,unlabelled,11-20,2656
+rs_single_0.1,negative,chained,unlabelled,unlabelled,21-40,3391
+rs_single_0.1,negative,chained,unlabelled,unlabelled,>40,2187
+rs_single_0.1,negative,chained,unlabelled,unlabelled,different instrument,1521
+rs_single_0.1,negative,chained,unlabelled,unlabelled,energy not recorded,1949
+rs_single_0.1,positive,direct,same identity,same identity,0,659
+rs_single_0.1,positive,direct,same identity,same identity,1-10,310097
+rs_single_0.1,positive,direct,same identity,same identity,11-20,96154
+rs_single_0.1,positive,direct,same identity,same identity,21-40,36049
+rs_single_0.1,positive,direct,same identity,same identity,>40,6002
+rs_single_0.1,positive,direct,same identity,same identity,different instrument,113807
+rs_single_0.1,positive,direct,same identity,same identity,energy not recorded,79928
+rs_single_0.1,positive,direct,same identity,unlabelled,0,452
+rs_single_0.1,positive,direct,same identity,unlabelled,1-10,222103
+rs_single_0.1,positive,direct,same identity,unlabelled,11-20,50859
+rs_single_0.1,positive,direct,same identity,unlabelled,21-40,13011
+rs_single_0.1,positive,direct,same identity,unlabelled,>40,1239
+rs_single_0.1,positive,direct,same identity,unlabelled,different instrument,47990
+rs_single_0.1,positive,direct,same identity,unlabelled,energy not recorded,54604
+rs_single_0.1,positive,direct,mixed,mixed,0,32720
+rs_single_0.1,positive,direct,mixed,mixed,1-10,88908
+rs_single_0.1,positive,direct,mixed,mixed,11-20,35579
+rs_single_0.1,positive,direct,mixed,mixed,21-40,14252
+rs_single_0.1,positive,direct,mixed,mixed,>40,2019
+rs_single_0.1,positive,direct,mixed,mixed,different instrument,60593
+rs_single_0.1,positive,direct,mixed,mixed,energy not recorded,59290
+rs_single_0.1,positive,direct,mixed,unlabelled,0,244522
+rs_single_0.1,positive,direct,mixed,unlabelled,1-10,645122
+rs_single_0.1,positive,direct,mixed,unlabelled,11-20,159673
+rs_single_0.1,positive,direct,mixed,unlabelled,21-40,23022
+rs_single_0.1,positive,direct,mixed,unlabelled,>40,879
+rs_single_0.1,positive,direct,mixed,unlabelled,different instrument,169300
+rs_single_0.1,positive,direct,mixed,unlabelled,energy not recorded,389794
+rs_single_0.1,positive,direct,unlabelled,unlabelled,0,3257
+rs_single_0.1,positive,direct,unlabelled,unlabelled,1-10,11043
+rs_single_0.1,positive,direct,unlabelled,unlabelled,11-20,5158
+rs_single_0.1,positive,direct,unlabelled,unlabelled,21-40,1710
+rs_single_0.1,positive,direct,unlabelled,unlabelled,>40,200
+rs_single_0.1,positive,direct,unlabelled,unlabelled,different instrument,2945
+rs_single_0.1,positive,direct,unlabelled,unlabelled,energy not recorded,3308
+rs_single_0.1,positive,chained,same identity,same identity,0,28
+rs_single_0.1,positive,chained,same identity,same identity,1-10,71552
+rs_single_0.1,positive,chained,same identity,same identity,11-20,148421
+rs_single_0.1,positive,chained,same identity,same identity,21-40,164044
+rs_single_0.1,positive,chained,same identity,same identity,>40,104358
+rs_single_0.1,positive,chained,same identity,same identity,different instrument,137993
+rs_single_0.1,positive,chained,same identity,same identity,energy not recorded,99555
+rs_single_0.1,positive,chained,same identity,unlabelled,0,22
+rs_single_0.1,positive,chained,same identity,unlabelled,1-10,55624
+rs_single_0.1,positive,chained,same identity,unlabelled,11-20,123458
+rs_single_0.1,positive,chained,same identity,unlabelled,21-40,134470
+rs_single_0.1,positive,chained,same identity,unlabelled,>40,76132
+rs_single_0.1,positive,chained,same identity,unlabelled,different instrument,71434
+rs_single_0.1,positive,chained,same identity,unlabelled,energy not recorded,108316
+rs_single_0.1,positive,chained,mixed,mixed,0,25141
+rs_single_0.1,positive,chained,mixed,mixed,1-10,128711
+rs_single_0.1,positive,chained,mixed,mixed,11-20,123896
+rs_single_0.1,positive,chained,mixed,mixed,21-40,148652
+rs_single_0.1,positive,chained,mixed,mixed,>40,111384
+rs_single_0.1,positive,chained,mixed,mixed,different instrument,199833
+rs_single_0.1,positive,chained,mixed,mixed,energy not recorded,208694
+rs_single_0.1,positive,chained,mixed,unlabelled,0,203868
+rs_single_0.1,positive,chained,mixed,unlabelled,1-10,1116260
+rs_single_0.1,positive,chained,mixed,unlabelled,11-20,1140094
+rs_single_0.1,positive,chained,mixed,unlabelled,21-40,1227766
+rs_single_0.1,positive,chained,mixed,unlabelled,>40,717292
+rs_single_0.1,positive,chained,mixed,unlabelled,different instrument,1086836
+rs_single_0.1,positive,chained,mixed,unlabelled,energy not recorded,2394181
+rs_single_0.1,positive,chained,unlabelled,unlabelled,0,1119
+rs_single_0.1,positive,chained,unlabelled,unlabelled,1-10,7030
+rs_single_0.1,positive,chained,unlabelled,unlabelled,11-20,10336
+rs_single_0.1,positive,chained,unlabelled,unlabelled,21-40,14542
+rs_single_0.1,positive,chained,unlabelled,unlabelled,>40,12862
+rs_single_0.1,positive,chained,unlabelled,unlabelled,different instrument,5902
+rs_single_0.1,positive,chained,unlabelled,unlabelled,energy not recorded,5698
+rs_single_0.1,pooled,direct,same identity,same identity,0,843
+rs_single_0.1,pooled,direct,same identity,same identity,1-10,427200
+rs_single_0.1,pooled,direct,same identity,same identity,11-20,143396
+rs_single_0.1,pooled,direct,same identity,same identity,21-40,57411
+rs_single_0.1,pooled,direct,same identity,same identity,>40,11517
+rs_single_0.1,pooled,direct,same identity,same identity,different instrument,146945
+rs_single_0.1,pooled,direct,same identity,same identity,energy not recorded,108980
+rs_single_0.1,pooled,direct,same identity,unlabelled,0,517
+rs_single_0.1,pooled,direct,same identity,unlabelled,1-10,275429
+rs_single_0.1,pooled,direct,same identity,unlabelled,11-20,67303
+rs_single_0.1,pooled,direct,same identity,unlabelled,21-40,18373
+rs_single_0.1,pooled,direct,same identity,unlabelled,>40,1955
+rs_single_0.1,pooled,direct,same identity,unlabelled,different instrument,59256
+rs_single_0.1,pooled,direct,same identity,unlabelled,energy not recorded,64748
+rs_single_0.1,pooled,direct,mixed,mixed,0,46778
+rs_single_0.1,pooled,direct,mixed,mixed,1-10,137291
+rs_single_0.1,pooled,direct,mixed,mixed,11-20,53270
+rs_single_0.1,pooled,direct,mixed,mixed,21-40,23076
+rs_single_0.1,pooled,direct,mixed,mixed,>40,3858
+rs_single_0.1,pooled,direct,mixed,mixed,different instrument,81228
+rs_single_0.1,pooled,direct,mixed,mixed,energy not recorded,82173
+rs_single_0.1,pooled,direct,mixed,unlabelled,0,260412
+rs_single_0.1,pooled,direct,mixed,unlabelled,1-10,702176
+rs_single_0.1,pooled,direct,mixed,unlabelled,11-20,179747
+rs_single_0.1,pooled,direct,mixed,unlabelled,21-40,30256
+rs_single_0.1,pooled,direct,mixed,unlabelled,>40,1617
+rs_single_0.1,pooled,direct,mixed,unlabelled,different instrument,187655
+rs_single_0.1,pooled,direct,mixed,unlabelled,energy not recorded,421589
+rs_single_0.1,pooled,direct,unlabelled,unlabelled,0,4259
+rs_single_0.1,pooled,direct,unlabelled,unlabelled,1-10,12898
+rs_single_0.1,pooled,direct,unlabelled,unlabelled,11-20,6616
+rs_single_0.1,pooled,direct,unlabelled,unlabelled,21-40,2265
+rs_single_0.1,pooled,direct,unlabelled,unlabelled,>40,290
+rs_single_0.1,pooled,direct,unlabelled,unlabelled,different instrument,3604
+rs_single_0.1,pooled,direct,unlabelled,unlabelled,energy not recorded,4768
+rs_single_0.1,pooled,chained,same identity,same identity,0,38
+rs_single_0.1,pooled,chained,same identity,same identity,1-10,89450
+rs_single_0.1,pooled,chained,same identity,same identity,11-20,196241
+rs_single_0.1,pooled,chained,same identity,same identity,21-40,224960
+rs_single_0.1,pooled,chained,same identity,same identity,>40,142291
+rs_single_0.1,pooled,chained,same identity,same identity,different instrument,165011
+rs_single_0.1,pooled,chained,same identity,same identity,energy not recorded,122954
+rs_single_0.1,pooled,chained,same identity,unlabelled,0,22
+rs_single_0.1,pooled,chained,same identity,unlabelled,1-10,63901
+rs_single_0.1,pooled,chained,same identity,unlabelled,11-20,147743
+rs_single_0.1,pooled,chained,same identity,unlabelled,21-40,160242
+rs_single_0.1,pooled,chained,same identity,unlabelled,>40,85895
+rs_single_0.1,pooled,chained,same identity,unlabelled,different instrument,81746
+rs_single_0.1,pooled,chained,same identity,unlabelled,energy not recorded,118655
+rs_single_0.1,pooled,chained,mixed,mixed,0,34793
+rs_single_0.1,pooled,chained,mixed,mixed,1-10,177111
+rs_single_0.1,pooled,chained,mixed,mixed,11-20,173920
+rs_single_0.1,pooled,chained,mixed,mixed,21-40,200480
+rs_single_0.1,pooled,chained,mixed,mixed,>40,132076
+rs_single_0.1,pooled,chained,mixed,mixed,different instrument,252471
+rs_single_0.1,pooled,chained,mixed,mixed,energy not recorded,248482
+rs_single_0.1,pooled,chained,mixed,unlabelled,0,216813
+rs_single_0.1,pooled,chained,mixed,unlabelled,1-10,1183247
+rs_single_0.1,pooled,chained,mixed,unlabelled,11-20,1210493
+rs_single_0.1,pooled,chained,mixed,unlabelled,21-40,1298443
+rs_single_0.1,pooled,chained,mixed,unlabelled,>40,739682
+rs_single_0.1,pooled,chained,mixed,unlabelled,different instrument,1147797
+rs_single_0.1,pooled,chained,mixed,unlabelled,energy not recorded,2476131
+rs_single_0.1,pooled,chained,unlabelled,unlabelled,0,1696
+rs_single_0.1,pooled,chained,unlabelled,unlabelled,1-10,9253
+rs_single_0.1,pooled,chained,unlabelled,unlabelled,11-20,12992
+rs_single_0.1,pooled,chained,unlabelled,unlabelled,21-40,17933
+rs_single_0.1,pooled,chained,unlabelled,unlabelled,>40,15049
+rs_single_0.1,pooled,chained,unlabelled,unlabelled,different instrument,7423
+rs_single_0.1,pooled,chained,unlabelled,unlabelled,energy not recorded,7647
+rs_single_0.3,negative,direct,same identity,same identity,0,197
+rs_single_0.3,negative,direct,same identity,same identity,1-10,145360
+rs_single_0.3,negative,direct,same identity,same identity,11-20,82505
+rs_single_0.3,negative,direct,same identity,same identity,21-40,45791
+rs_single_0.3,negative,direct,same identity,same identity,>40,13386
+rs_single_0.3,negative,direct,same identity,same identity,different instrument,48501
+rs_single_0.3,negative,direct,same identity,same identity,energy not recorded,46023
+rs_single_0.3,negative,direct,same identity,unlabelled,0,66
+rs_single_0.3,negative,direct,same identity,unlabelled,1-10,64682
+rs_single_0.3,negative,direct,same identity,unlabelled,11-20,31859
+rs_single_0.3,negative,direct,same identity,unlabelled,21-40,12534
+rs_single_0.3,negative,direct,same identity,unlabelled,>40,2023
+rs_single_0.3,negative,direct,same identity,unlabelled,different instrument,17031
+rs_single_0.3,negative,direct,same identity,unlabelled,energy not recorded,16049
+rs_single_0.3,negative,direct,mixed,mixed,0,20143
+rs_single_0.3,negative,direct,mixed,mixed,1-10,73453
+rs_single_0.3,negative,direct,mixed,mixed,11-20,37508
+rs_single_0.3,negative,direct,mixed,mixed,21-40,20669
+rs_single_0.3,negative,direct,mixed,mixed,>40,4423
+rs_single_0.3,negative,direct,mixed,mixed,different instrument,36662
+rs_single_0.3,negative,direct,mixed,mixed,energy not recorded,40271
+rs_single_0.3,negative,direct,mixed,unlabelled,0,22265
+rs_single_0.3,negative,direct,mixed,unlabelled,1-10,88388
+rs_single_0.3,negative,direct,mixed,unlabelled,11-20,42899
+rs_single_0.3,negative,direct,mixed,unlabelled,21-40,16739
+rs_single_0.3,negative,direct,mixed,unlabelled,>40,1928
+rs_single_0.3,negative,direct,mixed,unlabelled,different instrument,35692
+rs_single_0.3,negative,direct,mixed,unlabelled,energy not recorded,59141
+rs_single_0.3,negative,direct,unlabelled,unlabelled,0,1313
+rs_single_0.3,negative,direct,unlabelled,unlabelled,1-10,3032
+rs_single_0.3,negative,direct,unlabelled,unlabelled,11-20,3324
+rs_single_0.3,negative,direct,unlabelled,unlabelled,21-40,2056
+rs_single_0.3,negative,direct,unlabelled,unlabelled,>40,550
+rs_single_0.3,negative,direct,unlabelled,unlabelled,different instrument,1491
+rs_single_0.3,negative,direct,unlabelled,unlabelled,energy not recorded,2725
+rs_single_0.3,negative,chained,same identity,same identity,0,4
+rs_single_0.3,negative,chained,same identity,same identity,1-10,6664
+rs_single_0.3,negative,chained,same identity,same identity,11-20,48524
+rs_single_0.3,negative,chained,same identity,same identity,21-40,102676
+rs_single_0.3,negative,chained,same identity,same identity,>40,109918
+rs_single_0.3,negative,chained,same identity,same identity,different instrument,55123
+rs_single_0.3,negative,chained,same identity,same identity,energy not recorded,48693
+rs_single_0.3,negative,chained,same identity,unlabelled,1-10,2314
+rs_single_0.3,negative,chained,same identity,unlabelled,11-20,20808
+rs_single_0.3,negative,chained,same identity,unlabelled,21-40,39770
+rs_single_0.3,negative,chained,same identity,unlabelled,>40,25125
+rs_single_0.3,negative,chained,same identity,unlabelled,different instrument,20123
+rs_single_0.3,negative,chained,same identity,unlabelled,energy not recorded,16685
+rs_single_0.3,negative,chained,mixed,mixed,0,23043
+rs_single_0.3,negative,chained,mixed,mixed,1-10,88680
+rs_single_0.3,negative,chained,mixed,mixed,11-20,98339
+rs_single_0.3,negative,chained,mixed,mixed,21-40,130516
+rs_single_0.3,negative,chained,mixed,mixed,>40,101791
+rs_single_0.3,negative,chained,mixed,mixed,different instrument,124697
+rs_single_0.3,negative,chained,mixed,mixed,energy not recorded,141778
+rs_single_0.3,negative,chained,mixed,unlabelled,0,32604
+rs_single_0.3,negative,chained,mixed,unlabelled,1-10,130270
+rs_single_0.3,negative,chained,mixed,unlabelled,11-20,144451
+rs_single_0.3,negative,chained,mixed,unlabelled,21-40,178606
+rs_single_0.3,negative,chained,mixed,unlabelled,>40,89012
+rs_single_0.3,negative,chained,mixed,unlabelled,different instrument,164788
+rs_single_0.3,negative,chained,mixed,unlabelled,energy not recorded,223218
+rs_single_0.3,negative,chained,unlabelled,unlabelled,0,904
+rs_single_0.3,negative,chained,unlabelled,unlabelled,1-10,2943
+rs_single_0.3,negative,chained,unlabelled,unlabelled,11-20,3822
+rs_single_0.3,negative,chained,unlabelled,unlabelled,21-40,6713
+rs_single_0.3,negative,chained,unlabelled,unlabelled,>40,8917
+rs_single_0.3,negative,chained,unlabelled,unlabelled,different instrument,4445
+rs_single_0.3,negative,chained,unlabelled,unlabelled,energy not recorded,6548
+rs_single_0.3,positive,direct,same identity,same identity,0,697
+rs_single_0.3,positive,direct,same identity,same identity,1-10,398225
+rs_single_0.3,positive,direct,same identity,same identity,11-20,194561
+rs_single_0.3,positive,direct,same identity,same identity,21-40,92006
+rs_single_0.3,positive,direct,same identity,same identity,>40,22069
+rs_single_0.3,positive,direct,same identity,same identity,different instrument,177617
+rs_single_0.3,positive,direct,same identity,same identity,energy not recorded,133288
+rs_single_0.3,positive,direct,same identity,unlabelled,0,479
+rs_single_0.3,positive,direct,same identity,unlabelled,1-10,287854
+rs_single_0.3,positive,direct,same identity,unlabelled,11-20,124417
+rs_single_0.3,positive,direct,same identity,unlabelled,21-40,44748
+rs_single_0.3,positive,direct,same identity,unlabelled,>40,7172
+rs_single_0.3,positive,direct,same identity,unlabelled,different instrument,79310
+rs_single_0.3,positive,direct,same identity,unlabelled,energy not recorded,95059
+rs_single_0.3,positive,direct,mixed,mixed,0,51714
+rs_single_0.3,positive,direct,mixed,mixed,1-10,159341
+rs_single_0.3,positive,direct,mixed,mixed,11-20,85554
+rs_single_0.3,positive,direct,mixed,mixed,21-40,47229
+rs_single_0.3,positive,direct,mixed,mixed,>40,11386
+rs_single_0.3,positive,direct,mixed,mixed,different instrument,116441
+rs_single_0.3,positive,direct,mixed,mixed,energy not recorded,124778
+rs_single_0.3,positive,direct,mixed,unlabelled,0,354190
+rs_single_0.3,positive,direct,mixed,unlabelled,1-10,1168738
+rs_single_0.3,positive,direct,mixed,unlabelled,11-20,496596
+rs_single_0.3,positive,direct,mixed,unlabelled,21-40,155072
+rs_single_0.3,positive,direct,mixed,unlabelled,>40,13811
+rs_single_0.3,positive,direct,mixed,unlabelled,different instrument,399964
+rs_single_0.3,positive,direct,mixed,unlabelled,energy not recorded,913696
+rs_single_0.3,positive,direct,unlabelled,unlabelled,0,4369
+rs_single_0.3,positive,direct,unlabelled,unlabelled,1-10,17406
+rs_single_0.3,positive,direct,unlabelled,unlabelled,11-20,11905
+rs_single_0.3,positive,direct,unlabelled,unlabelled,21-40,7456
+rs_single_0.3,positive,direct,unlabelled,unlabelled,>40,1546
+rs_single_0.3,positive,direct,unlabelled,unlabelled,different instrument,5849
+rs_single_0.3,positive,direct,unlabelled,unlabelled,energy not recorded,6660
+rs_single_0.3,positive,chained,same identity,same identity,0,18
+rs_single_0.3,positive,chained,same identity,same identity,1-10,23568
+rs_single_0.3,positive,chained,same identity,same identity,11-20,140809
+rs_single_0.3,positive,chained,same identity,same identity,21-40,288001
+rs_single_0.3,positive,chained,same identity,same identity,>40,330269
+rs_single_0.3,positive,chained,same identity,same identity,different instrument,208626
+rs_single_0.3,positive,chained,same identity,same identity,energy not recorded,187182
+rs_single_0.3,positive,chained,same identity,unlabelled,0,4
+rs_single_0.3,positive,chained,same identity,unlabelled,1-10,12031
+rs_single_0.3,positive,chained,same identity,unlabelled,11-20,105003
+rs_single_0.3,positive,chained,same identity,unlabelled,21-40,213799
+rs_single_0.3,positive,chained,same identity,unlabelled,>40,186293
+rs_single_0.3,positive,chained,same identity,unlabelled,different instrument,111128
+rs_single_0.3,positive,chained,same identity,unlabelled,energy not recorded,143214
+rs_single_0.3,positive,chained,mixed,mixed,0,92730
+rs_single_0.3,positive,chained,mixed,mixed,1-10,416572
+rs_single_0.3,positive,chained,mixed,mixed,11-20,396274
+rs_single_0.3,positive,chained,mixed,mixed,21-40,549462
+rs_single_0.3,positive,chained,mixed,mixed,>40,498285
+rs_single_0.3,positive,chained,mixed,mixed,different instrument,736169
+rs_single_0.3,positive,chained,mixed,mixed,energy not recorded,769949
+rs_single_0.3,positive,chained,mixed,unlabelled,0,367746
+rs_single_0.3,positive,chained,mixed,unlabelled,1-10,1788009
+rs_single_0.3,positive,chained,mixed,unlabelled,11-20,1782801
+rs_single_0.3,positive,chained,mixed,unlabelled,21-40,2289019
+rs_single_0.3,positive,chained,mixed,unlabelled,>40,1525976
+rs_single_0.3,positive,chained,mixed,unlabelled,different instrument,2490127
+rs_single_0.3,positive,chained,mixed,unlabelled,energy not recorded,4300369
+rs_single_0.3,positive,chained,unlabelled,unlabelled,0,698
+rs_single_0.3,positive,chained,unlabelled,unlabelled,1-10,4473
+rs_single_0.3,positive,chained,unlabelled,unlabelled,11-20,8977
+rs_single_0.3,positive,chained,unlabelled,unlabelled,21-40,18030
+rs_single_0.3,positive,chained,unlabelled,unlabelled,>40,26431
+rs_single_0.3,positive,chained,unlabelled,unlabelled,different instrument,11460
+rs_single_0.3,positive,chained,unlabelled,unlabelled,energy not recorded,12592
+rs_single_0.3,pooled,direct,same identity,same identity,0,894
+rs_single_0.3,pooled,direct,same identity,same identity,1-10,543585
+rs_single_0.3,pooled,direct,same identity,same identity,11-20,277066
+rs_single_0.3,pooled,direct,same identity,same identity,21-40,137797
+rs_single_0.3,pooled,direct,same identity,same identity,>40,35455
+rs_single_0.3,pooled,direct,same identity,same identity,different instrument,226118
+rs_single_0.3,pooled,direct,same identity,same identity,energy not recorded,179311
+rs_single_0.3,pooled,direct,same identity,unlabelled,0,545
+rs_single_0.3,pooled,direct,same identity,unlabelled,1-10,352536
+rs_single_0.3,pooled,direct,same identity,unlabelled,11-20,156276
+rs_single_0.3,pooled,direct,same identity,unlabelled,21-40,57282
+rs_single_0.3,pooled,direct,same identity,unlabelled,>40,9195
+rs_single_0.3,pooled,direct,same identity,unlabelled,different instrument,96341
+rs_single_0.3,pooled,direct,same identity,unlabelled,energy not recorded,111108
+rs_single_0.3,pooled,direct,mixed,mixed,0,71857
+rs_single_0.3,pooled,direct,mixed,mixed,1-10,232794
+rs_single_0.3,pooled,direct,mixed,mixed,11-20,123062
+rs_single_0.3,pooled,direct,mixed,mixed,21-40,67898
+rs_single_0.3,pooled,direct,mixed,mixed,>40,15809
+rs_single_0.3,pooled,direct,mixed,mixed,different instrument,153103
+rs_single_0.3,pooled,direct,mixed,mixed,energy not recorded,165049
+rs_single_0.3,pooled,direct,mixed,unlabelled,0,376455
+rs_single_0.3,pooled,direct,mixed,unlabelled,1-10,1257126
+rs_single_0.3,pooled,direct,mixed,unlabelled,11-20,539495
+rs_single_0.3,pooled,direct,mixed,unlabelled,21-40,171811
+rs_single_0.3,pooled,direct,mixed,unlabelled,>40,15739
+rs_single_0.3,pooled,direct,mixed,unlabelled,different instrument,435656
+rs_single_0.3,pooled,direct,mixed,unlabelled,energy not recorded,972837
+rs_single_0.3,pooled,direct,unlabelled,unlabelled,0,5682
+rs_single_0.3,pooled,direct,unlabelled,unlabelled,1-10,20438
+rs_single_0.3,pooled,direct,unlabelled,unlabelled,11-20,15229
+rs_single_0.3,pooled,direct,unlabelled,unlabelled,21-40,9512
+rs_single_0.3,pooled,direct,unlabelled,unlabelled,>40,2096
+rs_single_0.3,pooled,direct,unlabelled,unlabelled,different instrument,7340
+rs_single_0.3,pooled,direct,unlabelled,unlabelled,energy not recorded,9385
+rs_single_0.3,pooled,chained,same identity,same identity,0,22
+rs_single_0.3,pooled,chained,same identity,same identity,1-10,30232
+rs_single_0.3,pooled,chained,same identity,same identity,11-20,189333
+rs_single_0.3,pooled,chained,same identity,same identity,21-40,390677
+rs_single_0.3,pooled,chained,same identity,same identity,>40,440187
+rs_single_0.3,pooled,chained,same identity,same identity,different instrument,263749
+rs_single_0.3,pooled,chained,same identity,same identity,energy not recorded,235875
+rs_single_0.3,pooled,chained,same identity,unlabelled,0,4
+rs_single_0.3,pooled,chained,same identity,unlabelled,1-10,14345
+rs_single_0.3,pooled,chained,same identity,unlabelled,11-20,125811
+rs_single_0.3,pooled,chained,same identity,unlabelled,21-40,253569
+rs_single_0.3,pooled,chained,same identity,unlabelled,>40,211418
+rs_single_0.3,pooled,chained,same identity,unlabelled,different instrument,131251
+rs_single_0.3,pooled,chained,same identity,unlabelled,energy not recorded,159899
+rs_single_0.3,pooled,chained,mixed,mixed,0,115773
+rs_single_0.3,pooled,chained,mixed,mixed,1-10,505252
+rs_single_0.3,pooled,chained,mixed,mixed,11-20,494613
+rs_single_0.3,pooled,chained,mixed,mixed,21-40,679978
+rs_single_0.3,pooled,chained,mixed,mixed,>40,600076
+rs_single_0.3,pooled,chained,mixed,mixed,different instrument,860866
+rs_single_0.3,pooled,chained,mixed,mixed,energy not recorded,911727
+rs_single_0.3,pooled,chained,mixed,unlabelled,0,400350
+rs_single_0.3,pooled,chained,mixed,unlabelled,1-10,1918279
+rs_single_0.3,pooled,chained,mixed,unlabelled,11-20,1927252
+rs_single_0.3,pooled,chained,mixed,unlabelled,21-40,2467625
+rs_single_0.3,pooled,chained,mixed,unlabelled,>40,1614988
+rs_single_0.3,pooled,chained,mixed,unlabelled,different instrument,2654915
+rs_single_0.3,pooled,chained,mixed,unlabelled,energy not recorded,4523587
+rs_single_0.3,pooled,chained,unlabelled,unlabelled,0,1602
+rs_single_0.3,pooled,chained,unlabelled,unlabelled,1-10,7416
+rs_single_0.3,pooled,chained,unlabelled,unlabelled,11-20,12799
+rs_single_0.3,pooled,chained,unlabelled,unlabelled,21-40,24743
+rs_single_0.3,pooled,chained,unlabelled,unlabelled,>40,35348
+rs_single_0.3,pooled,chained,unlabelled,unlabelled,different instrument,15905
+rs_single_0.3,pooled,chained,unlabelled,unlabelled,energy not recorded,19140
+rs_single_0.5,negative,direct,same identity,same identity,0,206
+rs_single_0.5,negative,direct,same identity,same identity,1-10,151287
+rs_single_0.5,negative,direct,same identity,same identity,11-20,105585
+rs_single_0.5,negative,direct,same identity,same identity,21-40,67916
+rs_single_0.5,negative,direct,same identity,same identity,>40,22621
+rs_single_0.5,negative,direct,same identity,same identity,different instrument,58604
+rs_single_0.5,negative,direct,same identity,same identity,energy not recorded,57213
+rs_single_0.5,negative,direct,same identity,unlabelled,0,66
+rs_single_0.5,negative,direct,same identity,unlabelled,1-10,66746
+rs_single_0.5,negative,direct,same identity,unlabelled,11-20,42365
+rs_single_0.5,negative,direct,same identity,unlabelled,21-40,20124
+rs_single_0.5,negative,direct,same identity,unlabelled,>40,3696
+rs_single_0.5,negative,direct,same identity,unlabelled,different instrument,21005
+rs_single_0.5,negative,direct,same identity,unlabelled,energy not recorded,19834
+rs_single_0.5,negative,direct,mixed,mixed,0,25132
+rs_single_0.5,negative,direct,mixed,mixed,1-10,91739
+rs_single_0.5,negative,direct,mixed,mixed,11-20,54134
+rs_single_0.5,negative,direct,mixed,mixed,21-40,32764
+rs_single_0.5,negative,direct,mixed,mixed,>40,8076
+rs_single_0.5,negative,direct,mixed,mixed,different instrument,51615
+rs_single_0.5,negative,direct,mixed,mixed,energy not recorded,56696
+rs_single_0.5,negative,direct,mixed,unlabelled,0,28724
+rs_single_0.5,negative,direct,mixed,unlabelled,1-10,114876
+rs_single_0.5,negative,direct,mixed,unlabelled,11-20,68240
+rs_single_0.5,negative,direct,mixed,unlabelled,21-40,30542
+rs_single_0.5,negative,direct,mixed,unlabelled,>40,4203
+rs_single_0.5,negative,direct,mixed,unlabelled,different instrument,53864
+rs_single_0.5,negative,direct,mixed,unlabelled,energy not recorded,86371
+rs_single_0.5,negative,direct,unlabelled,unlabelled,0,1562
+rs_single_0.5,negative,direct,unlabelled,unlabelled,1-10,3752
+rs_single_0.5,negative,direct,unlabelled,unlabelled,11-20,4313
+rs_single_0.5,negative,direct,unlabelled,unlabelled,21-40,3553
+rs_single_0.5,negative,direct,unlabelled,unlabelled,>40,1269
+rs_single_0.5,negative,direct,unlabelled,unlabelled,different instrument,2230
+rs_single_0.5,negative,direct,unlabelled,unlabelled,energy not recorded,3845
+rs_single_0.5,negative,chained,same identity,same identity,0,1
+rs_single_0.5,negative,chained,same identity,same identity,1-10,1688
+rs_single_0.5,negative,chained,same identity,same identity,11-20,28279
+rs_single_0.5,negative,chained,same identity,same identity,21-40,87232
+rs_single_0.5,negative,chained,same identity,same identity,>40,113894
+rs_single_0.5,negative,chained,same identity,same identity,different instrument,55025
+rs_single_0.5,negative,chained,same identity,same identity,energy not recorded,44822
+rs_single_0.5,negative,chained,same identity,unlabelled,1-10,399
+rs_single_0.5,negative,chained,same identity,unlabelled,11-20,10725
+rs_single_0.5,negative,chained,same identity,unlabelled,21-40,33205
+rs_single_0.5,negative,chained,same identity,unlabelled,>40,24920
+rs_single_0.5,negative,chained,same identity,unlabelled,different instrument,18980
+rs_single_0.5,negative,chained,same identity,unlabelled,energy not recorded,14319
+rs_single_0.5,negative,chained,mixed,mixed,0,27795
+rs_single_0.5,negative,chained,mixed,mixed,1-10,107529
+rs_single_0.5,negative,chained,mixed,mixed,11-20,115839
+rs_single_0.5,negative,chained,mixed,mixed,21-40,160219
+rs_single_0.5,negative,chained,mixed,mixed,>40,131427
+rs_single_0.5,negative,chained,mixed,mixed,different instrument,155500
+rs_single_0.5,negative,chained,mixed,mixed,energy not recorded,198253
+rs_single_0.5,negative,chained,mixed,unlabelled,0,37562
+rs_single_0.5,negative,chained,mixed,unlabelled,1-10,149749
+rs_single_0.5,negative,chained,mixed,unlabelled,11-20,162795
+rs_single_0.5,negative,chained,mixed,unlabelled,21-40,215585
+rs_single_0.5,negative,chained,mixed,unlabelled,>40,113146
+rs_single_0.5,negative,chained,mixed,unlabelled,different instrument,197017
+rs_single_0.5,negative,chained,mixed,unlabelled,energy not recorded,282620
+rs_single_0.5,negative,chained,unlabelled,unlabelled,0,731
+rs_single_0.5,negative,chained,unlabelled,unlabelled,1-10,2450
+rs_single_0.5,negative,chained,unlabelled,unlabelled,11-20,3151
+rs_single_0.5,negative,chained,unlabelled,unlabelled,21-40,5816
+rs_single_0.5,negative,chained,unlabelled,unlabelled,>40,9190
+rs_single_0.5,negative,chained,unlabelled,unlabelled,different instrument,5819
+rs_single_0.5,negative,chained,unlabelled,unlabelled,energy not recorded,8053
+rs_single_0.5,positive,direct,same identity,same identity,0,711
+rs_single_0.5,positive,direct,same identity,same identity,1-10,417434
+rs_single_0.5,positive,direct,same identity,same identity,11-20,260829
+rs_single_0.5,positive,direct,same identity,same identity,21-40,151534
+rs_single_0.5,positive,direct,same identity,same identity,>40,44734
+rs_single_0.5,positive,direct,same identity,same identity,different instrument,219010
+rs_single_0.5,positive,direct,same identity,same identity,energy not recorded,169634
+rs_single_0.5,positive,direct,same identity,unlabelled,0,484
+rs_single_0.5,positive,direct,same identity,unlabelled,1-10,298514
+rs_single_0.5,positive,direct,same identity,unlabelled,11-20,179364
+rs_single_0.5,positive,direct,same identity,unlabelled,21-40,84774
+rs_single_0.5,positive,direct,same identity,unlabelled,>40,17666
+rs_single_0.5,positive,direct,same identity,unlabelled,different instrument,99666
+rs_single_0.5,positive,direct,same identity,unlabelled,energy not recorded,123928
+rs_single_0.5,positive,direct,mixed,mixed,0,68443
+rs_single_0.5,positive,direct,mixed,mixed,1-10,215429
+rs_single_0.5,positive,direct,mixed,mixed,11-20,137432
+rs_single_0.5,positive,direct,mixed,mixed,21-40,86923
+rs_single_0.5,positive,direct,mixed,mixed,>40,26205
+rs_single_0.5,positive,direct,mixed,mixed,different instrument,172336
+rs_single_0.5,positive,direct,mixed,mixed,energy not recorded,194184
+rs_single_0.5,positive,direct,mixed,unlabelled,0,437579
+rs_single_0.5,positive,direct,mixed,unlabelled,1-10,1527601
+rs_single_0.5,positive,direct,mixed,unlabelled,11-20,876890
+rs_single_0.5,positive,direct,mixed,unlabelled,21-40,371113
+rs_single_0.5,positive,direct,mixed,unlabelled,>40,59625
+rs_single_0.5,positive,direct,mixed,unlabelled,different instrument,629475
+rs_single_0.5,positive,direct,mixed,unlabelled,energy not recorded,1477857
+rs_single_0.5,positive,direct,unlabelled,unlabelled,0,4787
+rs_single_0.5,positive,direct,unlabelled,unlabelled,1-10,20061
+rs_single_0.5,positive,direct,unlabelled,unlabelled,11-20,15709
+rs_single_0.5,positive,direct,unlabelled,unlabelled,21-40,12633
+rs_single_0.5,positive,direct,unlabelled,unlabelled,>40,4908
+rs_single_0.5,positive,direct,unlabelled,unlabelled,different instrument,8383
+rs_single_0.5,positive,direct,unlabelled,unlabelled,energy not recorded,9595
+rs_single_0.5,positive,chained,same identity,same identity,0,4
+rs_single_0.5,positive,chained,same identity,same identity,1-10,6122
+rs_single_0.5,positive,chained,same identity,same identity,11-20,79545
+rs_single_0.5,positive,chained,same identity,same identity,21-40,242232
+rs_single_0.5,positive,chained,same identity,same identity,>40,337819
+rs_single_0.5,positive,chained,same identity,same identity,different instrument,188820
+rs_single_0.5,positive,chained,same identity,same identity,energy not recorded,158032
+rs_single_0.5,positive,chained,same identity,unlabelled,0,3
+rs_single_0.5,positive,chained,same identity,unlabelled,1-10,1864
+rs_single_0.5,positive,chained,same identity,unlabelled,11-20,51887
+rs_single_0.5,positive,chained,same identity,unlabelled,21-40,179799
+rs_single_0.5,positive,chained,same identity,unlabelled,>40,188568
+rs_single_0.5,positive,chained,same identity,unlabelled,different instrument,100154
+rs_single_0.5,positive,chained,same identity,unlabelled,energy not recorded,116459
+rs_single_0.5,positive,chained,mixed,mixed,0,113988
+rs_single_0.5,positive,chained,mixed,mixed,1-10,522440
+rs_single_0.5,positive,chained,mixed,mixed,11-20,485668
+rs_single_0.5,positive,chained,mixed,mixed,21-40,688297
+rs_single_0.5,positive,chained,mixed,mixed,>40,646986
+rs_single_0.5,positive,chained,mixed,mixed,different instrument,961231
+rs_single_0.5,positive,chained,mixed,mixed,energy not recorded,1111658
+rs_single_0.5,positive,chained,mixed,unlabelled,0,382355
+rs_single_0.5,positive,chained,mixed,unlabelled,1-10,1846022
+rs_single_0.5,positive,chained,mixed,unlabelled,11-20,1753838
+rs_single_0.5,positive,chained,mixed,unlabelled,21-40,2494007
+rs_single_0.5,positive,chained,mixed,unlabelled,>40,1792842
+rs_single_0.5,positive,chained,mixed,unlabelled,different instrument,2809837
+rs_single_0.5,positive,chained,mixed,unlabelled,energy not recorded,4630290
+rs_single_0.5,positive,chained,unlabelled,unlabelled,0,456
+rs_single_0.5,positive,chained,unlabelled,unlabelled,1-10,2569
+rs_single_0.5,positive,chained,unlabelled,unlabelled,11-20,5961
+rs_single_0.5,positive,chained,unlabelled,unlabelled,21-40,14114
+rs_single_0.5,positive,chained,unlabelled,unlabelled,>40,25077
+rs_single_0.5,positive,chained,unlabelled,unlabelled,different instrument,15169
+rs_single_0.5,positive,chained,unlabelled,unlabelled,energy not recorded,15347
+rs_single_0.5,pooled,direct,same identity,same identity,0,917
+rs_single_0.5,pooled,direct,same identity,same identity,1-10,568721
+rs_single_0.5,pooled,direct,same identity,same identity,11-20,366414
+rs_single_0.5,pooled,direct,same identity,same identity,21-40,219450
+rs_single_0.5,pooled,direct,same identity,same identity,>40,67355
+rs_single_0.5,pooled,direct,same identity,same identity,different instrument,277614
+rs_single_0.5,pooled,direct,same identity,same identity,energy not recorded,226847
+rs_single_0.5,pooled,direct,same identity,unlabelled,0,550
+rs_single_0.5,pooled,direct,same identity,unlabelled,1-10,365260
+rs_single_0.5,pooled,direct,same identity,unlabelled,11-20,221729
+rs_single_0.5,pooled,direct,same identity,unlabelled,21-40,104898
+rs_single_0.5,pooled,direct,same identity,unlabelled,>40,21362
+rs_single_0.5,pooled,direct,same identity,unlabelled,different instrument,120671
+rs_single_0.5,pooled,direct,same identity,unlabelled,energy not recorded,143762
+rs_single_0.5,pooled,direct,mixed,mixed,0,93575
+rs_single_0.5,pooled,direct,mixed,mixed,1-10,307168
+rs_single_0.5,pooled,direct,mixed,mixed,11-20,191566
+rs_single_0.5,pooled,direct,mixed,mixed,21-40,119687
+rs_single_0.5,pooled,direct,mixed,mixed,>40,34281
+rs_single_0.5,pooled,direct,mixed,mixed,different instrument,223951
+rs_single_0.5,pooled,direct,mixed,mixed,energy not recorded,250880
+rs_single_0.5,pooled,direct,mixed,unlabelled,0,466303
+rs_single_0.5,pooled,direct,mixed,unlabelled,1-10,1642477
+rs_single_0.5,pooled,direct,mixed,unlabelled,11-20,945130
+rs_single_0.5,pooled,direct,mixed,unlabelled,21-40,401655
+rs_single_0.5,pooled,direct,mixed,unlabelled,>40,63828
+rs_single_0.5,pooled,direct,mixed,unlabelled,different instrument,683339
+rs_single_0.5,pooled,direct,mixed,unlabelled,energy not recorded,1564228
+rs_single_0.5,pooled,direct,unlabelled,unlabelled,0,6349
+rs_single_0.5,pooled,direct,unlabelled,unlabelled,1-10,23813
+rs_single_0.5,pooled,direct,unlabelled,unlabelled,11-20,20022
+rs_single_0.5,pooled,direct,unlabelled,unlabelled,21-40,16186
+rs_single_0.5,pooled,direct,unlabelled,unlabelled,>40,6177
+rs_single_0.5,pooled,direct,unlabelled,unlabelled,different instrument,10613
+rs_single_0.5,pooled,direct,unlabelled,unlabelled,energy not recorded,13440
+rs_single_0.5,pooled,chained,same identity,same identity,0,5
+rs_single_0.5,pooled,chained,same identity,same identity,1-10,7810
+rs_single_0.5,pooled,chained,same identity,same identity,11-20,107824
+rs_single_0.5,pooled,chained,same identity,same identity,21-40,329464
+rs_single_0.5,pooled,chained,same identity,same identity,>40,451713
+rs_single_0.5,pooled,chained,same identity,same identity,different instrument,243845
+rs_single_0.5,pooled,chained,same identity,same identity,energy not recorded,202854
+rs_single_0.5,pooled,chained,same identity,unlabelled,0,3
+rs_single_0.5,pooled,chained,same identity,unlabelled,1-10,2263
+rs_single_0.5,pooled,chained,same identity,unlabelled,11-20,62612
+rs_single_0.5,pooled,chained,same identity,unlabelled,21-40,213004
+rs_single_0.5,pooled,chained,same identity,unlabelled,>40,213488
+rs_single_0.5,pooled,chained,same identity,unlabelled,different instrument,119134
+rs_single_0.5,pooled,chained,same identity,unlabelled,energy not recorded,130778
+rs_single_0.5,pooled,chained,mixed,mixed,0,141783
+rs_single_0.5,pooled,chained,mixed,mixed,1-10,629969
+rs_single_0.5,pooled,chained,mixed,mixed,11-20,601507
+rs_single_0.5,pooled,chained,mixed,mixed,21-40,848516
+rs_single_0.5,pooled,chained,mixed,mixed,>40,778413
+rs_single_0.5,pooled,chained,mixed,mixed,different instrument,1116731
+rs_single_0.5,pooled,chained,mixed,mixed,energy not recorded,1309911
+rs_single_0.5,pooled,chained,mixed,unlabelled,0,419917
+rs_single_0.5,pooled,chained,mixed,unlabelled,1-10,1995771
+rs_single_0.5,pooled,chained,mixed,unlabelled,11-20,1916633
+rs_single_0.5,pooled,chained,mixed,unlabelled,21-40,2709592
+rs_single_0.5,pooled,chained,mixed,unlabelled,>40,1905988
+rs_single_0.5,pooled,chained,mixed,unlabelled,different instrument,3006854
+rs_single_0.5,pooled,chained,mixed,unlabelled,energy not recorded,4912910
+rs_single_0.5,pooled,chained,unlabelled,unlabelled,0,1187
+rs_single_0.5,pooled,chained,unlabelled,unlabelled,1-10,5019
+rs_single_0.5,pooled,chained,unlabelled,unlabelled,11-20,9112
+rs_single_0.5,pooled,chained,unlabelled,unlabelled,21-40,19930
+rs_single_0.5,pooled,chained,unlabelled,unlabelled,>40,34267
+rs_single_0.5,pooled,chained,unlabelled,unlabelled,different instrument,20988
+rs_single_0.5,pooled,chained,unlabelled,unlabelled,energy not recorded,23400

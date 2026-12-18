@@ -1,0 +1,21 @@
+cluster,n,runs,charges,mz_min,mz_max,mz_span_ppm,rt_min,rt_max,max_within_run_rt_span_seconds,runs_spanning_over_65s,feature_assignment_status,compound_annotation_status
+2855,12937,48,1,268.2453,268.24588,2.1621981115271094,3.003816,895.48883,892.438902,48,unavailable: no validated run-specific mapping,unavailable
+223,12403,48,1,130.15889,130.15921,2.4585312994304855,2.986784,895.5698,892.565432,48,unavailable: no validated run-specific mapping,unavailable
+141,10727,48,1,118.08495,118.08634,11.77106115947551,2.996192,895.2961,892.017164,48,unavailable: no validated run-specific mapping,unavailable
+905,10318,48,1,182.98499,182.98541,2.295268598841289,3.03356,895.5074,892.192528,48,unavailable: no validated run-specific mapping,unavailable
+498,9519,48,1,154.1225,154.12291,2.660219333059857,3.080104,881.8174,877.18294,48,unavailable: no validated run-specific mapping,unavailable
+2208,8759,48,1,241.19804,241.19865,2.529039698314048,3.090272,895.5543,892.149646,48,unavailable: no validated run-specific mapping,unavailable
+11401,8645,48,2,110.01987,110.02005,1.636066913321548,162.18903,895.56665,733.1903,48,unavailable: no validated run-specific mapping,unavailable
+454,8019,48,1,151.03514,151.03537,1.5228232135180886,3.049408,895.30005,891.9988519999999,48,unavailable: no validated run-specific mapping,unavailable
+769,7454,48,1,174.12753,174.12787,1.9525899669853437,3.328344,895.47314,890.7518680000001,48,unavailable: no validated run-specific mapping,unavailable
+9706,7179,48,1,775.6281,775.63824,13.073238629252234,3.18732,895.4684,892.049804,48,unavailable: no validated run-specific mapping,unavailable
+661,7047,48,1,167.01266,167.01303,2.215399191734564,3.09708,895.4228,892.012152,48,unavailable: no validated run-specific mapping,unavailable
+8938,6025,48,1,610.18311,610.18591,4.588777296164364,5.328872,895.5498,889.013284,48,unavailable: no validated run-specific mapping,unavailable
+176,5619,48,1,123.0401,123.04041,2.519499503853024,160.91609,895.30914,733.25315,48,unavailable: no validated run-specific mapping,unavailable
+9773,5104,48,1,792.6546,792.65887,5.386946784559895,3.517256,895.4773,891.817676,48,unavailable: no validated run-specific mapping,unavailable
+4519,5016,48,1,330.2636,330.26447,2.634256630250908,388.41638,879.72327,487.89482,47,unavailable: no validated run-specific mapping,unavailable
+1241,4918,48,1,199.18034,199.18066,1.6065831349933766,3.878624,882.16064,874.115176,48,unavailable: no validated run-specific mapping,unavailable
+700,4813,48,1,170.09627,170.09656,1.7049154653339529,3.339584,879.7119,876.137684,48,unavailable: no validated run-specific mapping,unavailable
+341,4460,48,1,141.95847,141.95871,1.6906338671785495,3.308536,895.23474,889.355656,48,unavailable: no validated run-specific mapping,unavailable
+192,4381,48,1,124.08679,124.08704,2.014717267942642,590.44135,884.5219,292.5272,48,unavailable: no validated run-specific mapping,unavailable
+8207,4350,48,1,536.16467,536.16675,3.8793985268209763,5.790416,895.369,888.058092,48,unavailable: no validated run-specific mapping,unavailable

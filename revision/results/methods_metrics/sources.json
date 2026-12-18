@@ -1,0 +1,67 @@
+[
+  {
+    "path": "/scr/kaldra/muhlir/projects_old/oxidems/oxidems/tests/PXD023047/Mods.txt",
+    "sha256": "5d61e824842c837fce2efe11590a1c4d87c7b8e1641aede6f455a8ffbb0c6692"
+  },
+  {
+    "path": "/scr/kaldra/muhlir/projects_old/oxidems/oxidems/tests/PXD023047/run_msgf.sh",
+    "sha256": "8a71deb5f42f75e9f5fcce9c7c3ffea120660a09381eef5740d086d001de6e33"
+  },
+  {
+    "path": "/scr/kaldra/muhlir/projects_old/oxidems/oxidems/tests/PXD023047/extract_mzid_annotations.py",
+    "sha256": "6cc205d4760c79a9a9ef24100e099dd726691d067c2953831d20c3d2692ba72d"
+  },
+  {
+    "path": "/scr/kaldra/muhlir/projects_old/oxidems/oxidems/tests/PXD021518/Mods.txt",
+    "sha256": "5d61e824842c837fce2efe11590a1c4d87c7b8e1641aede6f455a8ffbb0c6692"
+  },
+  {
+    "path": "/scr/kaldra/muhlir/projects_old/oxidems/oxidems/tests/PXD021518/run_msgf.sh",
+    "sha256": "8a71deb5f42f75e9f5fcce9c7c3ffea120660a09381eef5740d086d001de6e33"
+  },
+  {
+    "path": "/scr/kaldra/muhlir/projects_old/oxidems/oxidems/tests/PXD021518/extract_mzid_annotations.py",
+    "sha256": "6cc205d4760c79a9a9ef24100e099dd726691d067c2953831d20c3d2692ba72d"
+  },
+  {
+    "path": "/scr/kaldra/muhlir/projects_old/oxidems/dataset_manifests/PXD000561_doe_sample.txt",
+    "sha256": "528e6f3e2d02f05dc86fecc547e18c33903df0c09ad4ffa6699e73f87e0e91fd"
+  },
+  {
+    "path": "/scr/kaldra/muhlir/projects_old/oxidems/dataset_manifests/PXD000865_doe_sample.txt",
+    "sha256": "5f859cd0019d42b8bbefa09fb3b077c9e13987456a3d92b3487006d1d0544396"
+  },
+  {
+    "path": "/scr/kaldra/muhlir/projects_old/oxidems/dataset_manifests/PXD004452_doe_sample.txt",
+    "sha256": "cd983b4f0c1ac478a38d67c20e4704c9ba3da63f7bc1a1abb9eda86fce84f189"
+  },
+  {
+    "path": "/scr/kaldra/muhlir/projects_old/oxidems/dataset_manifests/README.md",
+    "sha256": "c7b864243181a9aad1fb06114f58d3c293757d2dc320339460cbfbbe674e7526"
+  },
+  {
+    "path": "/scr/kaldra/muhlir/projects_old/oxidems/msgf_full_run/setup_split.py",
+    "sha256": "4da8d778f86f0e2c0b89e423b56add078966517d1dd49396c0e437584a06430b"
+  },
+  {
+    "path": "/scr/kaldra/muhlir/projects_old/oxidems/msgf_full_run/jobs/job_00_ds1-01.sbatch",
+    "sha256": "d36e2cbda2babd986ccaced7d34bc266408a5275fed3b6475460584b16cc75ec"
+  },
+  {
+    "path": "/scr/kaldra/muhlir/projects_old/oxidems/oxidems/examples/astral_figures.rs",
+    "sha256": "fdacee2c00edf009d75b374e1ec4c80373ffb56e631259b1f4b1a6a91b7039d4"
+  },
+  {
+    "path": "/scr/kaldra/muhlir/projects_old/oxidems/baseline-427eb43/source/examples/astral_figures.rs",
+    "sha256": "fdacee2c00edf009d75b374e1ec4c80373ffb56e631259b1f4b1a6a91b7039d4"
+  },
+  {
+    "path": "/scr/kaldra/muhlir/projects_old/oxidems/redshiftms-paper/doe/evaluate_clustering.py",
+    "sha256": "a558f06d91e59d0554851173b392db9ebc8693e4ff300155d2471ebebbc90670"
+  },
+  {
+    "path": "/scr/kaldra/muhlir/data/fasta/UP000005640_9606.fasta",
+    "sha256": "d624e83ef4670ba0a7b9d36d91b77018bf766e9441f0f867f576a21d25603085",
+    "note": "Current archived FASTA bytes; release date and identity to every historical search not certified."
+  }
+]

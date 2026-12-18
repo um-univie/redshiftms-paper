@@ -1,0 +1,7 @@
+{
+  "log": "/scr/kaldra/muhlir/artifacts/redshiftms-methods-20261111/logs/astral_figure_raw.log",
+  "log_sha256": "ffd002078b8f178b43fce15b366fda33f8713023de9ed8c033d80662a0e4d680",
+  "binary_sha256": "9a1f49202029a558f80da1c38f270df44e73cfe66b6c7f5bf220899f1e4e80b9",
+  "archived_source_commit": "427eb433dbf48e89dc0ce6f623826c67b26dcdd9",
+  "note": "Reproduction of existing figure, not new independent validation or timing evidence. Purity printed to 4 decimals; ratio reproduces historical printed-precision calculation; clustering rate also retained exactly from counts."
+}

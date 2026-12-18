@@ -1,0 +1,7 @@
+Ingested 3457 spectra in 0.024523988 s. Kept 2893
+REVISION_STAGE ingest_preprocess 0.023116877
+REVISION_STAGE partition 0.001065126
+REVISION_STAGE clustering 0.048840144
+REVISION_STAGE write 0.006136328
+Completed in 80.756768ms
+Processed a total of 3457 and succesfully clustered 2478 spectra

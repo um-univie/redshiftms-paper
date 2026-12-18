@@ -1,0 +1,13 @@
+{
+  "plan_sha256": "44ddb7490e4301b6002e0b375c58b978e48ea6ec38f7004d7d59685ce3186674",
+  "runs": [
+    {
+      "polarity": "positive",
+      "exit_code": 0
+    },
+    {
+      "polarity": "negative",
+      "exit_code": 0
+    }
+  ]
+}

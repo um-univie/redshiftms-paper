@@ -1,0 +1,97 @@
+[
+  {
+    "file": "europepmc.json",
+    "bytes": 897,
+    "sha256": "0f58973b8202360898b200a29f3ff225625947f658b66f7ce8617a6f629806b3"
+  },
+  {
+    "file": "metabokit-old-tree.json",
+    "bytes": 4837,
+    "sha256": "f789f1b412e69f7964e959b364190a956e02d9387004985f75679a7f6d06f88b"
+  },
+  {
+    "file": "metabokit-publisher-metadata.json",
+    "bytes": 14043,
+    "sha256": "d78d92f79162dd7f80ba76f1cda078f6a67f185c52bde0bca6557623fb6948b5"
+  },
+  {
+    "file": "metabokit-releases.json",
+    "bytes": 90456,
+    "sha256": "dcac330165a054d7b4dc41ae5c4d03a8cac44c517816842884240156f9bc22aa"
+  },
+  {
+    "file": "metabokit-tree.json",
+    "bytes": 5536,
+    "sha256": "afd1ba80d0dae57881897a674dab9a29bca7b83a2ab6c9a9433703c62d96a5ff"
+  },
+  {
+    "file": "metabr4-fulltext.xml",
+    "bytes": 192631,
+    "sha256": "1d8a583082f210e358b3838a9c9c5f0f70deac27a656f223c90e4eb3560a981e"
+  },
+  {
+    "file": "metabr4-neg-code.R",
+    "bytes": 41801,
+    "sha256": "64023f5c83350779da7a889a0b3476b37cff8de12c54785f542a558fca7ca883"
+  },
+  {
+    "file": "metabr4-pos-code.R",
+    "bytes": 39838,
+    "sha256": "3f064d3e5c63bffc3120eb0fe78d26b368abbc729e925be05dc11963f355e1c5"
+  },
+  {
+    "file": "metabr4-source-direct.html",
+    "bytes": 1817,
+    "sha256": "7c4f627391396e54c1f481b744ad190b281ab78dc066ff19e7e7ed6331e713c9"
+  },
+  {
+    "file": "metabr4-source-springer.xlsx",
+    "bytes": 23755369,
+    "sha256": "bf3f07eb90b8977fc60f5d5f9010e0b388c82e7634ee2daba03a2c9bb4c3e10c"
+  },
+  {
+    "file": "metabr4-supplement.pdf",
+    "bytes": 4156952,
+    "sha256": "17528e30c32d746ceb727f42d64a11797cc58ed7c1bad016e142d435532eb0c3"
+  },
+  {
+    "file": "metabr4-supplement.txt",
+    "bytes": 43355,
+    "sha256": "4181b28e2e59af0bb70aa295ad0fa46b6318492f04fa020b3fb301d8eacadfce"
+  },
+  {
+    "file": "metabr4-supplementary.zip",
+    "bytes": 31914896,
+    "sha256": "566033ac3824cb8bab957599b1b22d74f2e8420e471ea18cf7f74e785b0d302b"
+  },
+  {
+    "file": "metabr4-tree.json",
+    "bytes": 10173,
+    "sha256": "74cd56aa7fa6677f3bd3c931affcc8d79199931fd70f5fe4767101b8648dea68"
+  },
+  {
+    "file": "mtbls1311-metadata-revisions.html",
+    "bytes": 1260,
+    "sha256": "5b4daea888d25d2f452acaec2f9514dcaed62095121e88fdb60faa3e53bd70f8"
+  },
+  {
+    "file": "mtbls1311-revision1.html",
+    "bytes": 1803,
+    "sha256": "ed13cb2d637a72fc73992172a789f5520e0423510d9d3496df40ff352c3691eb"
+  },
+  {
+    "file": "mtbls1311-revision2.html",
+    "bytes": 1803,
+    "sha256": "623e5e63efa65d87d42ca2b6316f74cbdb1df082e32ce738b1680f594e81796d"
+  },
+  {
+    "file": "spectraverse-metadata-header.fragment.gz",
+    "bytes": 65536,
+    "sha256": "5e792575b08572eb6c390376827ad13e425ae5918ba366ca1810a1333a4bd42f"
+  },
+  {
+    "file": "spectraverse-tree.json",
+    "bytes": 15239,
+    "sha256": "c80811efab045a733670ad41888aff9f9e78e2af61e23403d7007d4c5ea6c63d"
+  }
+]

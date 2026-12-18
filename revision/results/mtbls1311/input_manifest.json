@@ -1,0 +1,62 @@
+[
+  {
+    "url": "https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS1311/FILES/DERIVED_FILES/POS/SWATH-POS-MODE-PathwayMetabolites_PosIDA-1.wiff.mzML",
+    "status": 200,
+    "content_length": "126755018",
+    "last_modified": "Fri, 05 Jul 2019 08:12:30 GMT",
+    "etag": "\"78e20ca-58ceaa7dbf780\"",
+    "path": "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-20261109/inputs/SWATH-POS-MODE-PathwayMetabolites_PosIDA-1.wiff.mzML",
+    "bytes": 126755018,
+    "sha256": "23a3c41862c1b837e3cf55a75eddfe37e5994f06dd8224958504179a345f36f5"
+  },
+  {
+    "url": "https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS1311/FILES/DERIVED_FILES/POS/SWATH-POS-MODE-PathwayMetabolites_PosIDA-2.wiff.mzML",
+    "status": 200,
+    "content_length": "127658748",
+    "last_modified": "Fri, 05 Jul 2019 08:12:46 GMT",
+    "etag": "\"79beafc-58ceaa8d01b80\"",
+    "path": "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-20261109/inputs/SWATH-POS-MODE-PathwayMetabolites_PosIDA-2.wiff.mzML",
+    "bytes": 127658748,
+    "sha256": "b3c9049202769b1fa021fb32503abab68dca887f0a0ab2c53dd5cb3c37d7ac52"
+  },
+  {
+    "url": "https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS1311/FILES/DERIVED_FILES/POS/SWATH-POS-MODE-PathwayMetabolites_PosIDA-3.wiff.mzML",
+    "status": 200,
+    "content_length": "128593806",
+    "last_modified": "Fri, 05 Jul 2019 08:13:19 GMT",
+    "etag": "\"7aa2f8e-58ceaaac7a5c0\"",
+    "path": "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-20261109/inputs/SWATH-POS-MODE-PathwayMetabolites_PosIDA-3.wiff.mzML",
+    "bytes": 128593806,
+    "sha256": "20d8799c987f6285384cd55e3e403acc60b12a2a82deb95a1b461aa98c99edb8"
+  },
+  {
+    "url": "https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS1311/FILES/DERIVED_FILES/NEG/SWATH-NEG-MODE-PathwayMetabolites_NEGIDA-1.wiff.mzML",
+    "status": 200,
+    "content_length": "132280487",
+    "last_modified": "Fri, 05 Jul 2019 08:08:29 GMT",
+    "etag": "\"7e270a7-58cea997e9940\"",
+    "path": "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-20261109/inputs/SWATH-NEG-MODE-PathwayMetabolites_NEGIDA-1.wiff.mzML",
+    "bytes": 132280487,
+    "sha256": "1d6a2b0cfe594564c6098c3c2deb71ae0cbf86cd466c7923c80047c2463333c1"
+  },
+  {
+    "url": "https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS1311/FILES/DERIVED_FILES/NEG/SWATH-NEG-MODE-PathwayMetabolites_NEGIDA-2.wiff.mzML",
+    "status": 200,
+    "content_length": "137497245",
+    "last_modified": "Fri, 05 Jul 2019 08:09:19 GMT",
+    "etag": "\"8320a9d-58cea9c7989c0\"",
+    "path": "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-20261109/inputs/SWATH-NEG-MODE-PathwayMetabolites_NEGIDA-2.wiff.mzML",
+    "bytes": 137497245,
+    "sha256": "2925d824be91719c367a55156adb39e36cc692f82982e386616524d58b27cfee"
+  },
+  {
+    "url": "https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS1311/FILES/DERIVED_FILES/NEG/SWATH-NEG-MODE-PathwayMetabolites_NEGIDA-3.wiff.mzML",
+    "status": 200,
+    "content_length": "128455816",
+    "last_modified": "Fri, 05 Jul 2019 08:09:32 GMT",
+    "etag": "\"7a81488-58cea9d3fe700\"",
+    "path": "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-20261109/inputs/SWATH-NEG-MODE-PathwayMetabolites_NEGIDA-3.wiff.mzML",
+    "bytes": 128455816,
+    "sha256": "dceb3aa61482ececcf7de4f7ab92f1c8955f9c73aacdbfdaabfc23addb15b9d8"
+  }
+]

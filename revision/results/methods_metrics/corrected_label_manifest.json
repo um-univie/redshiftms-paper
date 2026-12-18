@@ -1,0 +1,12 @@
+[
+  {
+    "path": "/scr/kaldra/muhlir/artifacts/redshiftms-methods-20261111/target_labels_v2/PXD023047.csv",
+    "bytes": 4021055,
+    "sha256": "d2c2a3d3a709772c8b638c1049bb0060c20b2558976ff62f7bfd5f50fb39a701"
+  },
+  {
+    "path": "/scr/kaldra/muhlir/artifacts/redshiftms-methods-20261111/target_labels_v2/PXD021518.csv",
+    "bytes": 33623831,
+    "sha256": "7f2bc6439112f98882751d9d67b6e3d30b8c64db73462bd8f8aaf1a886e9d60a"
+  }
+]

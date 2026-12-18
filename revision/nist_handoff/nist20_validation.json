@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-15",
+  "status": "PASS",
+  "dataset": "19 SYNTHETIC records supplied with NIST20 format kit; no licensed spectra",
+  "kit_zip_sha256": "d2370082f0bd34e4bafa0b2257ec8d4fe1c6ffe623112c72237053b9dde3fb42",
+  "reference_reader_sha256": "9466b36b8c637d0f1c3359544a9ce245a33a9cd56276f06798aa23e756f1d811",
+  "kit_tests_passed": 47,
+  "runner_controls_passed": 13,
+  "pilot": {
+    "positive": {
+      "input_records": 15,
+      "pilot_cells": 3,
+      "all_assignment_ids_join_to_original_spectrumid": true,
+      "signed_output_charges_match_reference": true,
+      "exclusions": {}
+    },
+    "negative": {
+      "input_records": 4,
+      "pilot_cells": 3,
+      "all_assignment_ids_join_to_original_spectrumid": true,
+      "signed_output_charges_match_reference": true,
+      "exclusions": {}
+    }
+  },
+  "conversion": "All 19 peak lists and precursor values preserved exactly as parsed floats, IDs preserved, signed charges checked",
+  "execution": "Tiny synthetic compatibility tests run locally with two Rayon threads; Slurm controller unavailable. No benchmark timing claims.",
+  "full_library": "Counts and charge/mass validation are collaborator-reported, not independently reproduced here",
+  "artifact_root": "sender-side artifact directory (not included)"
+}

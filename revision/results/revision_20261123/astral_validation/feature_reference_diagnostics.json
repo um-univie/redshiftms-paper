@@ -1,0 +1,18 @@
+{
+ "labelled_assigned_spectra": 43435,
+ "ions": 1118,
+ "runs_per_ion_median": 4.0,
+ "consensus_per_ion_median": 2.0,
+ "run_features_per_ion_median": 4.0,
+ "dominant_consensus_fraction_weighted": 0.4824680557154369,
+ "ions_in_5plus_runs": 554,
+ "rt_range_across_runs_s": {
+  "median": 15.54229800000001,
+  "p75": 79.72810100000001,
+  "p90": 230.1402036
+ },
+ "per_run_offset_s": {
+  "median": 0.0,
+  "max_abs": 16.666784000000007
+ }
+}

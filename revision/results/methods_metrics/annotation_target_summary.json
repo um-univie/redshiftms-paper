@@ -1,0 +1,28 @@
+[
+  {
+    "dataset": "PXD023047",
+    "q_filtered_psms": 77825,
+    "target_only": 77086,
+    "in_annotation_target_only": 75286,
+    "q_filtered_not_in_annotation": 2123,
+    "rank_gt_one": 1422,
+    "decoy_only": 739,
+    "in_annotation_decoy_only": 416,
+    "q_filtered_scans": 75602,
+    "scans_with_multiple_IL_equivalent_sequences": 1371
+  },
+  {
+    "dataset": "PXD021518",
+    "q_filtered_psms": 459316,
+    "target_only": 454954,
+    "in_annotation_target_only": 448820,
+    "rank_gt_one": 6302,
+    "q_filtered_not_in_annotation": 6728,
+    "decoy_only": 4312,
+    "in_annotation_decoy_only": 3733,
+    "mixed_target_decoy": 50,
+    "q_filtered_scans": 449384,
+    "scans_with_multiple_IL_equivalent_sequences": 3500,
+    "in_annotation_mixed_target_decoy": 35
+  }
+]

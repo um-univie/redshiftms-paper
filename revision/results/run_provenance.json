@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-09",
+  "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+  "cargo": "cargo 1.99.1 (5f94df478 2026-08-27)",
+  "archived_cli_commit": "fd51eec45e5ff9d7de148cdbf70daef0d207a13c",
+  "core_commit": "427eb433dbf48e89dc0ce6f623826c67b26dcdd9",
+  "files": [
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/bin/redshift-timing-v1",
+      "sha256": "615631dfe542b1fc61f160d84e586c448c642ee6268289c49c02638b57fb6cdc"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/target/release/redshift-ms",
+      "sha256": "61211dc244e86ece7f3f5aeffb8cdf41cd62f1a8d1882cb5a5acc48ef09e9f5c"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/target/release/revision-harness",
+      "sha256": "284dad45d85a25f42c8d0b1330c585b20f7c4023cca1cf046a4e8b4d786c4704"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/bin/librevision_perf.so",
+      "sha256": "826b5c0b77ea67b7ab0723baba78dc359493dd4f00073e0890ed7a76f4571bc2"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/src/redshiftms/Cargo.lock",
+      "sha256": "ccf6f349069498116a029b4f525e3101514b5048d1a6b419a2ba19cce292d2e5"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/src/revision-harness/Cargo.lock",
+      "sha256": "c27398f7d43641425a157b16a4593e59a9dc2087a7ba90103b030fd118a13575"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/src/oxidems/Cargo.lock",
+      "sha256": "712c91bdfe0676d96caf4e5379db8769fec68c36d1ee872bd03ee6a338562023"
+    }
+  ],
+  "raw_artifact_root": "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109",
+  "timing_input_arguments": "Sorted individual MGF file paths for both tools; Redshift ingests these successively (parallel parsing within files), not via the directory-level parallel-file ingestion shortcut."
+}

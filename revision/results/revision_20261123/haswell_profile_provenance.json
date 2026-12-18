@@ -1,0 +1,17 @@
+{
+  "job": "224287",
+  "host": "ds2-03.tbi.univie.ac.at",
+  "cpu_model_name": "Intel(R) Xeon(R) CPU E5-2680 v3 @ 2.50GHz",
+  "cpu_family": 6,
+  "cpu_model": 63,
+  "cpu": 0,
+  "binary_sha256": "61211dc244e86ece7f3f5aeffb8cdf41cd62f1a8d1882cb5a5acc48ef09e9f5c",
+  "library_sha256": "c8fa801ef2f3e54ca6a31330c89f8f90dd2efa0f119e3dfd3053463782afd4c0",
+  "library_source_sha256": "c71eed22a4994c54608a65d50a0aebfb50e297b199bc4a1bfa88772292792776",
+  "perf_event_paranoid": "2",
+  "passes": {
+    "A": "cycles, instructions, L1D read access/miss (generic), L2_RQSTS.ALL_DEMAND_DATA_RD raw 0x24/0xE1, L2_RQSTS.DEMAND_DATA_RD_MISS raw 0x24/0x21",
+    "B": "cycles, instructions, LLC read access/miss (generic HW_CACHE_LL)"
+  },
+  "counter_scope": "user-space only; inherited threads; scaled for time enabled/running; not pooled with EX01/EX02 timings"
+}

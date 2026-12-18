@@ -1,0 +1,8 @@
+{
+  "unavailable": [
+    "LLC_read_misses No such file or directory",
+    "LLC_reads No such file or directory"
+  ],
+  "L2": "No portable generic L2 event: model-specific event validation remains pending",
+  "scope": "user-space counters; multiplex scaling by enabled/running; IPC and miss rates descriptive means across three runs"
+}

@@ -1,0 +1,19 @@
+{
+  "MTBLS1311-raw-index.html": "https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS1311/FILES/RAW_FILES/",
+  "MTBLS1311-derived-index.html": "https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS1311/FILES/DERIVED_FILES/",
+  "MTBLS1311-investigation.txt": "https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS1311/i_Investigation.txt",
+  "MTBLS1311-assay.txt": "https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS1311/a_MTBLS1311_LC-MS_positive_hilic_metabolite_profiling.txt",
+  "MTBLS2207-index.html": "https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS2207/",
+  "tims-bench-tree.json": "https://api.github.com/repos/enveda/tims-bench/git/trees/main?recursive=1",
+  "msrt-tree.json": "https://api.github.com/repos/XianghuWang-287/Metabolomics_Clustering_Benchmark/git/trees/main?recursive=1",
+  "MTBLS1311-RAW-POS.html": "https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS1311/FILES/RAW_FILES/POS/",
+  "MTBLS1311-RAW-NEG.html": "https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS1311/FILES/RAW_FILES/NEG/",
+  "MTBLS1311-DERIVED-POS.html": "https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS1311/FILES/DERIVED_FILES/POS/",
+  "MTBLS1311-DERIVED-NEG.html": "https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS1311/FILES/DERIVED_FILES/NEG/",
+  "MTBLS2207-maf-positive.tsv": "https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS2207/m_MTBLS2207_LC-MS_positive_hilic_metabolite_profiling_v2_maf.tsv",
+  "MTBLS2207-assay-positive.txt": "https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS2207/a_MTBLS2207_LC-MS_positive_hilic_metabolite_profiling.txt",
+  "tims-constants.py": "https://raw.githubusercontent.com/enveda/tims-bench/7bfa6454b7f82cec2e58cc32318b642aec45b336/benchmarking/constants.py",
+  "tims-groundtruth.ipynb": "https://raw.githubusercontent.com/enveda/tims-bench/7bfa6454b7f82cec2e58cc32318b642aec45b336/notebooks/03b_groundtruth_metrics.ipynb",
+  "metabokit-SI2.xlsx": "https://www.rsc.org/suppdata/d0/mo/d0mo00030b/d0mo00030b2.xlsx",
+  "metabokit-SI3.xlsx": "https://www.rsc.org/suppdata/d0/mo/d0mo00030b/d0mo00030b3.xlsx"
+}

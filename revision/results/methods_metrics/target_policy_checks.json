@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "checks": [
+    "Competing target omitted from old CSV excludes scan",
+    "I/L-equivalent targets remain one identity",
+    "Decoy-only labels removed",
+    "No new label added outside archived chosen annotations"
+  ]
+}

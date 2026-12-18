@@ -1,0 +1,32 @@
+[
+  {
+    "path": "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-labels-20261110/references/supp_d0mo00030b1.pdf",
+    "sha256": "3cc0482508bb9cc533a0609bd39d4d2a57cf7c4cf4d2c5b2c71f94dc3dfffcbc",
+    "bytes": 406180
+  },
+  {
+    "path": "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-labels-20261110/references/supp_d0mo00030b2.xlsx",
+    "sha256": "261f05ae40809297f87a305be4c3dc2fb466ce74186ecdd829e1fd57b6bda613",
+    "bytes": 25554
+  },
+  {
+    "path": "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-labels-20261110/references/supp_d0mo00030b3.xlsx",
+    "sha256": "401ed3faf5535aca40cfb3c51617aa262eb440afa131b6b94df101c7d0269a6f",
+    "bytes": 1225402
+  },
+  {
+    "path": "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-labels-20261110/references/supp_d0mo00030b4.xlsx",
+    "sha256": "fbb109df48551bb11ced879e5bb29da42be70c147cf3a64d177a5b4c2fa0f8b3",
+    "bytes": 4336465
+  },
+  {
+    "path": "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-labels-20261110/references/supp_d0mo00030b5.xlsx",
+    "sha256": "dd74c5731a7991592e8df1940904f7bebc168153ff5977b7084c24d5540bb291",
+    "bytes": 2265601
+  },
+  {
+    "path": "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-labels-20261110/references/supp_d0mo00030b6.xlsx",
+    "sha256": "353db392af92bc72d8518d87f438f1344ebe28cdf11dcb7b4e7833e70a404621",
+    "bytes": 10544480
+  }
+]

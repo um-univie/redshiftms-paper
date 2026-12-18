@@ -1,0 +1,12 @@
+{
+  "accession": "PENDING_INDEPENDENT_DATASET",
+  "excluded_from_all_tuning": false,
+  "curation_provenance": "",
+  "label_type": "known_compound_ion",
+  "preset": "metabolomics",
+  "epsilon": 0.5,
+  "raw_spectrum_count": 0,
+  "input_files": [],
+  "annotation_csv": "PENDING",
+  "binary": "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/bin/redshift-timing-v1"
+}

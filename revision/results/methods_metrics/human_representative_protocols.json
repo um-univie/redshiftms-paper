@@ -1,0 +1,656 @@
+[
+  {
+    "path": "/scr/kaldra/muhlir/projects_old/oxidems/msgf_full_run/chunk_00_ds1-01/Adult_Adrenalgland_Gel_Velos_2_f03.mzid",
+    "header_through_inputs_sha256": "6f368cbd778b4ac3cd327071525a8724744447413241791edde5a896b84b44b5",
+    "software": {
+      "version": "Release (v2024.03.26)",
+      "id": "ID_software",
+      "name": "MS-GF+"
+    },
+    "parameters": {
+      "TargetDecoyApproach": "true",
+      "MinIsotopeError": "0",
+      "MaxIsotopeError": "1",
+      "FragmentMethod": "As written in the spectrum or CID if no info",
+      "Instrument": "QExactive",
+      "Protocol": "Standard",
+      "NumTolerableTermini": "2",
+      "NumMatchesPerSpec": "2",
+      "MaxNumModifications": "3",
+      "MinPepLength": "6",
+      "MaxPepLength": "40",
+      "MinCharge": "2",
+      "MaxCharge": "3",
+      "ChargeCarrierMass": "1.00727649"
+    },
+    "modifications": [
+      {
+        "fixedMod": "true",
+        "massDelta": "57.021465",
+        "residues": "C",
+        "terms": [
+          {
+            "cvRef": "UNIMOD",
+            "accession": "UNIMOD:4",
+            "name": "Carbamidomethyl"
+          }
+        ]
+      },
+      {
+        "fixedMod": "false",
+        "massDelta": "15.994915",
+        "residues": "M",
+        "terms": [
+          {
+            "cvRef": "UNIMOD",
+            "accession": "UNIMOD:35",
+            "name": "Oxidation"
+          }
+        ]
+      }
+    ],
+    "enzymes": [
+      {
+        "semiSpecific": "false",
+        "missedCleavages": "-1",
+        "id": "Tryp",
+        "terms": [
+          {
+            "cvRef": "PSI-MS",
+            "accession": "MS:1001251",
+            "name": "Trypsin"
+          }
+        ]
+      }
+    ],
+    "tolerance": [
+      {
+        "cvRef": "PSI-MS",
+        "accession": "MS:1001412",
+        "name": "search tolerance plus value",
+        "value": "10.0",
+        "unitAccession": "UO:0000169",
+        "unitName": "parts per million",
+        "unitCvRef": "UO"
+      },
+      {
+        "cvRef": "PSI-MS",
+        "accession": "MS:1001413",
+        "name": "search tolerance minus value",
+        "value": "10.0",
+        "unitAccession": "UO:0000169",
+        "unitName": "parts per million",
+        "unitCvRef": "UO"
+      }
+    ],
+    "database": {
+      "numDatabaseSequences": "40862",
+      "location": "/scr/kaldra/muhlir/data/fasta/UP000005640_9606.fasta",
+      "id": "SearchDB_1",
+      "terms": [
+        {
+          "cvRef": "PSI-MS",
+          "accession": "MS:1001197",
+          "name": "DB composition target+decoy"
+        },
+        {
+          "cvRef": "PSI-MS",
+          "accession": "MS:1001283",
+          "name": "decoy DB accession regexp",
+          "value": "^XXX"
+        },
+        {
+          "cvRef": "PSI-MS",
+          "accession": "MS:1001195",
+          "name": "decoy DB type reverse"
+        }
+      ]
+    },
+    "dataset": "PXD000561"
+  },
+  {
+    "path": "/scr/kaldra/muhlir/projects_old/oxidems/msgf_full_run/chunk_01_ds1-02/Adult_Bcells_Gel_Elite_76_f07.mzid",
+    "header_through_inputs_sha256": "3198efd85288501dbbb8306f0b29cd8c34b971f4ef587e5471931d146f23a340",
+    "software": {
+      "version": "Release (v2024.03.26)",
+      "id": "ID_software",
+      "name": "MS-GF+"
+    },
+    "parameters": {
+      "TargetDecoyApproach": "true",
+      "MinIsotopeError": "0",
+      "MaxIsotopeError": "1",
+      "FragmentMethod": "As written in the spectrum or CID if no info",
+      "Instrument": "QExactive",
+      "Protocol": "Standard",
+      "NumTolerableTermini": "2",
+      "NumMatchesPerSpec": "2",
+      "MaxNumModifications": "3",
+      "MinPepLength": "6",
+      "MaxPepLength": "40",
+      "MinCharge": "2",
+      "MaxCharge": "3",
+      "ChargeCarrierMass": "1.00727649"
+    },
+    "modifications": [
+      {
+        "fixedMod": "true",
+        "massDelta": "57.021465",
+        "residues": "C",
+        "terms": [
+          {
+            "cvRef": "UNIMOD",
+            "accession": "UNIMOD:4",
+            "name": "Carbamidomethyl"
+          }
+        ]
+      },
+      {
+        "fixedMod": "false",
+        "massDelta": "15.994915",
+        "residues": "M",
+        "terms": [
+          {
+            "cvRef": "UNIMOD",
+            "accession": "UNIMOD:35",
+            "name": "Oxidation"
+          }
+        ]
+      }
+    ],
+    "enzymes": [
+      {
+        "semiSpecific": "false",
+        "missedCleavages": "-1",
+        "id": "Tryp",
+        "terms": [
+          {
+            "cvRef": "PSI-MS",
+            "accession": "MS:1001251",
+            "name": "Trypsin"
+          }
+        ]
+      }
+    ],
+    "tolerance": [
+      {
+        "cvRef": "PSI-MS",
+        "accession": "MS:1001412",
+        "name": "search tolerance plus value",
+        "value": "10.0",
+        "unitAccession": "UO:0000169",
+        "unitName": "parts per million",
+        "unitCvRef": "UO"
+      },
+      {
+        "cvRef": "PSI-MS",
+        "accession": "MS:1001413",
+        "name": "search tolerance minus value",
+        "value": "10.0",
+        "unitAccession": "UO:0000169",
+        "unitName": "parts per million",
+        "unitCvRef": "UO"
+      }
+    ],
+    "database": {
+      "numDatabaseSequences": "40862",
+      "location": "/scr/kaldra/muhlir/data/fasta/UP000005640_9606.fasta",
+      "id": "SearchDB_1",
+      "terms": [
+        {
+          "cvRef": "PSI-MS",
+          "accession": "MS:1001197",
+          "name": "DB composition target+decoy"
+        },
+        {
+          "cvRef": "PSI-MS",
+          "accession": "MS:1001283",
+          "name": "decoy DB accession regexp",
+          "value": "^XXX"
+        },
+        {
+          "cvRef": "PSI-MS",
+          "accession": "MS:1001195",
+          "name": "decoy DB type reverse"
+        }
+      ]
+    },
+    "dataset": "PXD000561"
+  },
+  {
+    "path": "/scr/kaldra/muhlir/projects_old/oxidems/msgf_full_run/chunk_14_ds5-01/00576_B04_P004285_B0B_A00_R1.mzid",
+    "header_through_inputs_sha256": "84c7fa4f965f2cb103eb4dc1057413d5dbc2f3d52c2b722439afaa3234587ace",
+    "software": {
+      "version": "Release (v2024.03.26)",
+      "id": "ID_software",
+      "name": "MS-GF+"
+    },
+    "parameters": {
+      "TargetDecoyApproach": "true",
+      "MinIsotopeError": "0",
+      "MaxIsotopeError": "1",
+      "FragmentMethod": "As written in the spectrum or CID if no info",
+      "Instrument": "QExactive",
+      "Protocol": "Standard",
+      "NumTolerableTermini": "2",
+      "NumMatchesPerSpec": "2",
+      "MaxNumModifications": "3",
+      "MinPepLength": "6",
+      "MaxPepLength": "40",
+      "MinCharge": "2",
+      "MaxCharge": "3",
+      "ChargeCarrierMass": "1.00727649"
+    },
+    "modifications": [
+      {
+        "fixedMod": "true",
+        "massDelta": "57.021465",
+        "residues": "C",
+        "terms": [
+          {
+            "cvRef": "UNIMOD",
+            "accession": "UNIMOD:4",
+            "name": "Carbamidomethyl"
+          }
+        ]
+      },
+      {
+        "fixedMod": "false",
+        "massDelta": "15.994915",
+        "residues": "M",
+        "terms": [
+          {
+            "cvRef": "UNIMOD",
+            "accession": "UNIMOD:35",
+            "name": "Oxidation"
+          }
+        ]
+      }
+    ],
+    "enzymes": [
+      {
+        "semiSpecific": "false",
+        "missedCleavages": "-1",
+        "id": "Tryp",
+        "terms": [
+          {
+            "cvRef": "PSI-MS",
+            "accession": "MS:1001251",
+            "name": "Trypsin"
+          }
+        ]
+      }
+    ],
+    "tolerance": [
+      {
+        "cvRef": "PSI-MS",
+        "accession": "MS:1001412",
+        "name": "search tolerance plus value",
+        "value": "10.0",
+        "unitAccession": "UO:0000169",
+        "unitName": "parts per million",
+        "unitCvRef": "UO"
+      },
+      {
+        "cvRef": "PSI-MS",
+        "accession": "MS:1001413",
+        "name": "search tolerance minus value",
+        "value": "10.0",
+        "unitAccession": "UO:0000169",
+        "unitName": "parts per million",
+        "unitCvRef": "UO"
+      }
+    ],
+    "database": {
+      "numDatabaseSequences": "40862",
+      "location": "/scr/kaldra/muhlir/data/fasta/UP000005640_9606.fasta",
+      "id": "SearchDB_1",
+      "terms": [
+        {
+          "cvRef": "PSI-MS",
+          "accession": "MS:1001197",
+          "name": "DB composition target+decoy"
+        },
+        {
+          "cvRef": "PSI-MS",
+          "accession": "MS:1001283",
+          "name": "decoy DB accession regexp",
+          "value": "^XXX"
+        },
+        {
+          "cvRef": "PSI-MS",
+          "accession": "MS:1001195",
+          "name": "decoy DB type reverse"
+        }
+      ]
+    },
+    "dataset": "PXD000865"
+  },
+  {
+    "path": "/scr/kaldra/muhlir/projects_old/oxidems/msgf_full_run/chunk_14_ds5-01/00576_A04_P004285_B0A_A00_R1.mzid",
+    "header_through_inputs_sha256": "333b8cfd22dabbf1c76410d532ef5dfd194c0e9c783f4ff64713a193797848fd",
+    "software": {
+      "version": "Release (v2024.03.26)",
+      "id": "ID_software",
+      "name": "MS-GF+"
+    },
+    "parameters": {
+      "TargetDecoyApproach": "true",
+      "MinIsotopeError": "0",
+      "MaxIsotopeError": "1",
+      "FragmentMethod": "As written in the spectrum or CID if no info",
+      "Instrument": "QExactive",
+      "Protocol": "Standard",
+      "NumTolerableTermini": "2",
+      "NumMatchesPerSpec": "2",
+      "MaxNumModifications": "3",
+      "MinPepLength": "6",
+      "MaxPepLength": "40",
+      "MinCharge": "2",
+      "MaxCharge": "3",
+      "ChargeCarrierMass": "1.00727649"
+    },
+    "modifications": [
+      {
+        "fixedMod": "true",
+        "massDelta": "57.021465",
+        "residues": "C",
+        "terms": [
+          {
+            "cvRef": "UNIMOD",
+            "accession": "UNIMOD:4",
+            "name": "Carbamidomethyl"
+          }
+        ]
+      },
+      {
+        "fixedMod": "false",
+        "massDelta": "15.994915",
+        "residues": "M",
+        "terms": [
+          {
+            "cvRef": "UNIMOD",
+            "accession": "UNIMOD:35",
+            "name": "Oxidation"
+          }
+        ]
+      }
+    ],
+    "enzymes": [
+      {
+        "semiSpecific": "false",
+        "missedCleavages": "-1",
+        "id": "Tryp",
+        "terms": [
+          {
+            "cvRef": "PSI-MS",
+            "accession": "MS:1001251",
+            "name": "Trypsin"
+          }
+        ]
+      }
+    ],
+    "tolerance": [
+      {
+        "cvRef": "PSI-MS",
+        "accession": "MS:1001412",
+        "name": "search tolerance plus value",
+        "value": "10.0",
+        "unitAccession": "UO:0000169",
+        "unitName": "parts per million",
+        "unitCvRef": "UO"
+      },
+      {
+        "cvRef": "PSI-MS",
+        "accession": "MS:1001413",
+        "name": "search tolerance minus value",
+        "value": "10.0",
+        "unitAccession": "UO:0000169",
+        "unitName": "parts per million",
+        "unitCvRef": "UO"
+      }
+    ],
+    "database": {
+      "numDatabaseSequences": "40862",
+      "location": "/scr/kaldra/muhlir/data/fasta/UP000005640_9606.fasta",
+      "id": "SearchDB_1",
+      "terms": [
+        {
+          "cvRef": "PSI-MS",
+          "accession": "MS:1001197",
+          "name": "DB composition target+decoy"
+        },
+        {
+          "cvRef": "PSI-MS",
+          "accession": "MS:1001283",
+          "name": "decoy DB accession regexp",
+          "value": "^XXX"
+        },
+        {
+          "cvRef": "PSI-MS",
+          "accession": "MS:1001195",
+          "name": "decoy DB type reverse"
+        }
+      ]
+    },
+    "dataset": "PXD000865"
+  },
+  {
+    "path": "/scr/kaldra/muhlir/projects_old/oxidems/pxd004452_doe_sample/raw_chunk_00_ds1-01/20151008_QE5_UPLC10_DBJ_SA_PROSTATE_Pt2_human_46frac_12_2.mzid",
+    "header_through_inputs_sha256": "da663c4931519b41760653e0ac9ea87ba7c0441cd7ea0a24731df2d0405dc469",
+    "software": {
+      "version": "Release (v2024.03.26)",
+      "id": "ID_software",
+      "name": "MS-GF+"
+    },
+    "parameters": {
+      "TargetDecoyApproach": "true",
+      "MinIsotopeError": "0",
+      "MaxIsotopeError": "1",
+      "FragmentMethod": "As written in the spectrum or CID if no info",
+      "Instrument": "QExactive",
+      "Protocol": "Standard",
+      "NumTolerableTermini": "2",
+      "NumMatchesPerSpec": "2",
+      "MaxNumModifications": "3",
+      "MinPepLength": "6",
+      "MaxPepLength": "40",
+      "MinCharge": "2",
+      "MaxCharge": "3",
+      "ChargeCarrierMass": "1.00727649"
+    },
+    "modifications": [
+      {
+        "fixedMod": "true",
+        "massDelta": "57.021465",
+        "residues": "C",
+        "terms": [
+          {
+            "cvRef": "UNIMOD",
+            "accession": "UNIMOD:4",
+            "name": "Carbamidomethyl"
+          }
+        ]
+      },
+      {
+        "fixedMod": "false",
+        "massDelta": "15.994915",
+        "residues": "M",
+        "terms": [
+          {
+            "cvRef": "UNIMOD",
+            "accession": "UNIMOD:35",
+            "name": "Oxidation"
+          }
+        ]
+      }
+    ],
+    "enzymes": [
+      {
+        "semiSpecific": "false",
+        "missedCleavages": "-1",
+        "id": "Tryp",
+        "terms": [
+          {
+            "cvRef": "PSI-MS",
+            "accession": "MS:1001251",
+            "name": "Trypsin"
+          }
+        ]
+      }
+    ],
+    "tolerance": [
+      {
+        "cvRef": "PSI-MS",
+        "accession": "MS:1001412",
+        "name": "search tolerance plus value",
+        "value": "10.0",
+        "unitAccession": "UO:0000169",
+        "unitName": "parts per million",
+        "unitCvRef": "UO"
+      },
+      {
+        "cvRef": "PSI-MS",
+        "accession": "MS:1001413",
+        "name": "search tolerance minus value",
+        "value": "10.0",
+        "unitAccession": "UO:0000169",
+        "unitName": "parts per million",
+        "unitCvRef": "UO"
+      }
+    ],
+    "database": {
+      "numDatabaseSequences": "40862",
+      "location": "/scr/kaldra/muhlir/data/fasta/UP000005640_9606.fasta",
+      "id": "SearchDB_1",
+      "terms": [
+        {
+          "cvRef": "PSI-MS",
+          "accession": "MS:1001197",
+          "name": "DB composition target+decoy"
+        },
+        {
+          "cvRef": "PSI-MS",
+          "accession": "MS:1001283",
+          "name": "decoy DB accession regexp",
+          "value": "^XXX"
+        },
+        {
+          "cvRef": "PSI-MS",
+          "accession": "MS:1001195",
+          "name": "decoy DB type reverse"
+        }
+      ]
+    },
+    "dataset": "PXD004452"
+  },
+  {
+    "path": "/scr/kaldra/muhlir/projects_old/oxidems/pxd004452_doe_sample/raw_chunk_00_ds1-01/20151008_QE5_UPLC10_DBJ_SA_COLON_human_46frac_38_151014213514.mzid",
+    "header_through_inputs_sha256": "ee46ee372798bf2da8bd47896cbb0b4f0238fbbb23c76d7d5535cce2cd996912",
+    "software": {
+      "version": "Release (v2024.03.26)",
+      "id": "ID_software",
+      "name": "MS-GF+"
+    },
+    "parameters": {
+      "TargetDecoyApproach": "true",
+      "MinIsotopeError": "0",
+      "MaxIsotopeError": "1",
+      "FragmentMethod": "As written in the spectrum or CID if no info",
+      "Instrument": "QExactive",
+      "Protocol": "Standard",
+      "NumTolerableTermini": "2",
+      "NumMatchesPerSpec": "2",
+      "MaxNumModifications": "3",
+      "MinPepLength": "6",
+      "MaxPepLength": "40",
+      "MinCharge": "2",
+      "MaxCharge": "3",
+      "ChargeCarrierMass": "1.00727649"
+    },
+    "modifications": [
+      {
+        "fixedMod": "true",
+        "massDelta": "57.021465",
+        "residues": "C",
+        "terms": [
+          {
+            "cvRef": "UNIMOD",
+            "accession": "UNIMOD:4",
+            "name": "Carbamidomethyl"
+          }
+        ]
+      },
+      {
+        "fixedMod": "false",
+        "massDelta": "15.994915",
+        "residues": "M",
+        "terms": [
+          {
+            "cvRef": "UNIMOD",
+            "accession": "UNIMOD:35",
+            "name": "Oxidation"
+          }
+        ]
+      }
+    ],
+    "enzymes": [
+      {
+        "semiSpecific": "false",
+        "missedCleavages": "-1",
+        "id": "Tryp",
+        "terms": [
+          {
+            "cvRef": "PSI-MS",
+            "accession": "MS:1001251",
+            "name": "Trypsin"
+          }
+        ]
+      }
+    ],
+    "tolerance": [
+      {
+        "cvRef": "PSI-MS",
+        "accession": "MS:1001412",
+        "name": "search tolerance plus value",
+        "value": "10.0",
+        "unitAccession": "UO:0000169",
+        "unitName": "parts per million",
+        "unitCvRef": "UO"
+      },
+      {
+        "cvRef": "PSI-MS",
+        "accession": "MS:1001413",
+        "name": "search tolerance minus value",
+        "value": "10.0",
+        "unitAccession": "UO:0000169",
+        "unitName": "parts per million",
+        "unitCvRef": "UO"
+      }
+    ],
+    "database": {
+      "numDatabaseSequences": "40862",
+      "location": "/scr/kaldra/muhlir/data/fasta/UP000005640_9606.fasta",
+      "id": "SearchDB_1",
+      "terms": [
+        {
+          "cvRef": "PSI-MS",
+          "accession": "MS:1001197",
+          "name": "DB composition target+decoy"
+        },
+        {
+          "cvRef": "PSI-MS",
+          "accession": "MS:1001283",
+          "name": "decoy DB accession regexp",
+          "value": "^XXX"
+        },
+        {
+          "cvRef": "PSI-MS",
+          "accession": "MS:1001195",
+          "name": "decoy DB type reverse"
+        }
+      ]
+    },
+    "dataset": "PXD004452"
+  }
+]

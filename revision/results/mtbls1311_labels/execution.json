@@ -1,0 +1,44 @@
+{
+  "slurm_job_id": "187381",
+  "sources": [
+    {
+      "path": "/scr/kaldra/muhlir/projects/redshiftms-manuscript/experiments/score_mtbls1311.py",
+      "sha256": "5cd8d20bdcee73783949f22e97bee98a27c7a6a7f4d901197d630feb218260b4"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-labels-20261110/annotations/frozen_annotation_policy.json",
+      "sha256": "fc1b9b39a5da241547c8286c8e71e949e289cf992e65b814c5fba45902d61168"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-20261109/prepared/spectrum_map.csv",
+      "sha256": "39d6eb4de3ed886f2bf993e3286729b81fc7cda1c04f30669c13a21a15e1cd11"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-20261109/prepared/positive_clusters.csv",
+      "sha256": "ac3fa7c1b172809da8c96c3b9b7c62b729d74f06fc1d9cb5fa8daf557effab54"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-labels-20261110/annotations/labels_rt5s.csv",
+      "sha256": "26bc1e7d8f555c860352e19f2d04985cc7628f302968643b094613bc900c9b0f"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-labels-20261110/annotations/labels_rt10s.csv",
+      "sha256": "1c9290374c7bb5c9d942ed1b21637c9c13ba306223db4704e80fdc22b035062c"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-labels-20261110/annotations/labels_rt20s.csv",
+      "sha256": "cd0f0e711330bfcd660f23008ee43b9c743ce0887a256d61517cc354b97e0bf0"
+    },
+    {
+      "path": "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-20261109/prepared/negative_clusters.csv",
+      "sha256": "f54f509fea2a9e67af4a253fdfaa2a89913d53404d37ff8cdd72469c4d380704"
+    }
+  ],
+  "scope": "Conditional reference-mapped subset; no whole-corpus identity or held-out claim.",
+  "primary_rt_seconds": 10,
+  "sensitivity_rt_seconds": [
+    5,
+    20
+  ],
+  "tests": "Synthetic mixed cluster, unlabelled member, noise, singleton identity, zero-pair and duplicate-label checks passed."
+}

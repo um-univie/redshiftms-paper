@@ -1,0 +1,23 @@
+[
+  {
+    "dataset": "PXD000561",
+    "path": "/scr/kaldra/muhlir/projects_old/oxidems/dataset_manifests/PXD000561_doe_sample.txt",
+    "sha256": "528e6f3e2d02f05dc86fecc547e18c33903df0c09ad4ffa6699e73f87e0e91fd",
+    "selected_files": 1142,
+    "representative_mzid_found": 0
+  },
+  {
+    "dataset": "PXD000865",
+    "path": "/scr/kaldra/muhlir/projects_old/oxidems/dataset_manifests/PXD000865_doe_sample.txt",
+    "sha256": "5f859cd0019d42b8bbefa09fb3b077c9e13987456a3d92b3487006d1d0544396",
+    "selected_files": 1079,
+    "representative_mzid_found": 0
+  },
+  {
+    "dataset": "PXD004452",
+    "path": "/scr/kaldra/muhlir/projects_old/oxidems/dataset_manifests/PXD004452_doe_sample.txt",
+    "sha256": "cd983b4f0c1ac478a38d67c20e4704c9ba3da63f7bc1a1abb9eda86fce84f189",
+    "selected_files": 612,
+    "representative_mzid_found": 0
+  }
+]

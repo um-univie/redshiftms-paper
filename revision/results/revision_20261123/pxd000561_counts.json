@@ -1,0 +1,24 @@
+{
+  "dataset": "PXD000561",
+  "files": 2211,
+  "input_bytes": 99034211843,
+  "parsed": 24992690,
+  "retained": 24693317,
+  "unknown_charge_filtered": 200,
+  "partitions_including_singletons": 83664,
+  "nontrivial_partitions": 53019,
+  "nontrivial_spectra": 24662672,
+  "max_partition": 27832,
+  "partitions_above30000": 0,
+  "max_mass_span_da": 1.898920000000544,
+  "max_span_tolerance_units": 22.9397205394657,
+  "partitions_spanning_over100Da": 0,
+  "filters": {
+    "filter_MinNumberOfPeaks": 26520,
+    "filter_MinMZRangeFilter": 272650,
+    "filter_unknown_charge": 200,
+    "filter_FilterMZ": 1,
+    "filter_RemovePrecursor": 2
+  },
+  "gib": 92.23279714863747
+}

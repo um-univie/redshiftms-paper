@@ -1,0 +1,24 @@
+{
+  "job": "186467",
+  "command": [
+    "/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109/bin/redshift-timing-v1",
+    "--preset",
+    "metabolomics",
+    "--epsilon",
+    "0.5",
+    "--low-mem-threshold",
+    "999999999",
+    "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-20261109/inputs/SWATH-NEG-MODE-PathwayMetabolites_NEGIDA-1.wiff.mzML",
+    "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-20261109/inputs/SWATH-NEG-MODE-PathwayMetabolites_NEGIDA-2.wiff.mzML",
+    "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-20261109/inputs/SWATH-NEG-MODE-PathwayMetabolites_NEGIDA-3.wiff.mzML",
+    "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-20261109/inputs/SWATH-POS-MODE-PathwayMetabolites_PosIDA-1.wiff.mzML",
+    "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-20261109/inputs/SWATH-POS-MODE-PathwayMetabolites_PosIDA-2.wiff.mzML",
+    "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-20261109/inputs/SWATH-POS-MODE-PathwayMetabolites_PosIDA-3.wiff.mzML",
+    "-o",
+    "/scr/kaldra/muhlir/artifacts/redshiftms-mtbls1311-20261109/ingestion/clusters.csv"
+  ],
+  "exit_code": 0,
+  "binary_sha256": "615631dfe542b1fc61f160d84e586c448c642ee6268289c49c02638b57fb6cdc",
+  "input_manifest_sha256": "5f3e72f774333d945d0e348a73b5d713f7e09a547517a022c7351b0f4cfb651e",
+  "purpose": "Native frozen-preset ingestion diagnostic only; no identity-quality or held-out result."
+}

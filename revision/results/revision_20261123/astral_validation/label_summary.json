@@ -1,0 +1,12 @@
+{
+ "spectra":3341154,
+ "library_labelled":46891,
+ "library_labelled_strict":18399,
+ "library_ambiguous":45281,
+ "compounds":853,
+ "ions":1253,
+ "feature_assigned":2868165,
+ "feature_ambiguous":106015,
+ "consensus_assigned":2868165,
+ "consensus_features":101659
+}

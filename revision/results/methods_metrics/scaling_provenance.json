@@ -1,0 +1,6 @@
+{
+  "source": "/scr/kaldra/muhlir/projects_old/oxidems/redshiftms-paper/data/pxd000561_scaling_results.csv",
+  "sha256": "ae6adb5b3f90d9d28bea1402789e96a4f991aef098540d9131c6c7d05da288d0",
+  "rows": 60,
+  "note": "Historical measurements unchanged; x-axis uses recorded input counts. KiB / 1024^2 is GiB. CI is Student t with 2 df."
+}

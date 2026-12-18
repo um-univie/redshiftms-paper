@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-12",
+  "base_commit": "c96e7f8",
+  "manuscript_pages": 45,
+  "si_pages": 25,
+  "undefined_references_or_citations": false,
+  "preserved_main_first_citation_order": 32,
+  "new_figure_previews_inspected": [
+    "quality_coverage",
+    "scaling_counts",
+    "astral_metrics"
+  ],
+  "manuscript_pages_visually_inspected": [
+    15,
+    21
+  ],
+  "si_pages_visually_inspected": [
+    24
+  ],
+  "old_label_scores_reproduced": "36 sweep and 18 ablation outputs within 1e-12; see rescoring_verification.json",
+  "target_policy_synthetic_checks": "passed; see target_policy_checks.json",
+  "nist": "Handoff only. 12 controls plus synthetic CLI smoke runs passed; see ../nist_handoff/validation.json",
+  "layout_limits": "No SI overfull boxes; two pre-existing bibliography overfull boxes remain in main. No new unresolved references.",
+  "artifact_root": "/scr/kaldra/muhlir/artifacts/redshiftms-methods-20261111",
+  "pdf_sha256": {
+    "main": "ae1beb09d2234d8695c99bfac0c4eb594932d44f9b34ff02c973309e9f66435e",
+    "si": "e2e5171cd2d737ca9e8abc409a33932ee454903eb4886006bdff7af24b6e6145"
+  }
+}

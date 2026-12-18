@@ -1,0 +1,72 @@
+[
+  {
+    "path": "input_manifest.json",
+    "bytes": 3375,
+    "sha256": "5f3e72f774333d945d0e348a73b5d713f7e09a547517a022c7351b0f4cfb651e"
+  },
+  {
+    "path": "audit/provenance.json",
+    "bytes": 109,
+    "sha256": "eeca5a60e3713d46d871d75c4ac50c8f9109f3bc80cea85b189f1776d3519550"
+  },
+  {
+    "path": "audit/acquisition_summary.json",
+    "bytes": 3124,
+    "sha256": "c8954bcc87ccc60d119eb22aad1756e1ccdc043e2b9fb8d87a195f665831e17b"
+  },
+  {
+    "path": "audit/ms2_scan_metadata.csv",
+    "bytes": 10641864,
+    "sha256": "dba40854619dc4f6ccc07e0b9604fd48b7e1291156b7edb106d2153f9d467dc8"
+  },
+  {
+    "path": "audit/overlap_summary.json",
+    "bytes": 964,
+    "sha256": "573f8fa85e5addb521b395dc3b94dbaa05aa53574bf3ee32d6678069abd426e5"
+  },
+  {
+    "path": "audit/overlap_candidates.jsonl",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "audit/historical_library_manifest.json",
+    "bytes": 2395720,
+    "sha256": "00be0c0a15eab6d58246374a42940fa9f2820a94751295681c4bd41991bccfd9"
+  },
+  {
+    "path": "prepared/frozen_unscored_plan.json",
+    "bytes": 4781,
+    "sha256": "44ddb7490e4301b6002e0b375c58b978e48ea6ec38f7004d7d59685ce3186674"
+  },
+  {
+    "path": "prepared/execution.json",
+    "bytes": 232,
+    "sha256": "a26b05e234fa77fd35f0a363a8d1c9f92a5e48d8c92b836730fb961de9854ddb"
+  },
+  {
+    "path": "prepared/verification.json",
+    "bytes": 1208,
+    "sha256": "a352b69fd750a6eedc38ed7987f96ba29362865355f270b2dd9477d967e9ce44"
+  },
+  {
+    "path": "prepared/spectrum_map.csv",
+    "bytes": 2246436,
+    "sha256": "39d6eb4de3ed886f2bf993e3286729b81fc7cda1c04f30669c13a21a15e1cd11"
+  },
+  {
+    "path": "prepared/positive_clusters.csv",
+    "bytes": 646379,
+    "sha256": "ac3fa7c1b172809da8c96c3b9b7c62b729d74f06fc1d9cb5fa8daf557effab54"
+  },
+  {
+    "path": "prepared/negative_clusters.csv",
+    "bytes": 266366,
+    "sha256": "f54f509fea2a9e67af4a253fdfaa2a89913d53404d37ff8cdd72469c4d380704"
+  },
+  {
+    "path": "executed_sources/prepare_mtbls1311.py",
+    "bytes": 5882,
+    "sha256": "3741dc03207efa3e11e1f199a780ab7d29deb838424cdb963a40f19f701fc334"
+  }
+]

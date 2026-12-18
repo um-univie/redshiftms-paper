@@ -1,0 +1,36 @@
+{
+  "protocol_version": "nist-ms2-v2",
+  "split_seed": "redshiftms-nist-20261112",
+  "development_fraction": 0.8,
+  "purity_floor": 0.99,
+  "epsilons": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8
+  ],
+  "hash_sizes": [
+    400,
+    800,
+    1600
+  ],
+  "baseline": {
+    "epsilon": 0.5,
+    "hash_size": 800
+  },
+  "selection": "maximize_identity_completeness_at_purity_floor_then_minimize_pair_error_then_maximize_coverage_then_prefer_baseline_then_grid_order",
+  "identity": "full_InChIKey+normalized_adduct+signed_charge",
+  "split_group": "first_14_characters_of_InChIKey",
+  "fixed_cli_args": [
+    "--preset",
+    "metabolomics",
+    "--drop-unknown-charge",
+    "--filter-stats",
+    "--low-mem-threshold",
+    "200000"
+  ]
+}
