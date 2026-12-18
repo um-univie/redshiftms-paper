@@ -1,7 +1,7 @@
 """Render the Astral compound/feature validation (revision EX07b): revision_astral_si.tex and
 figures/revision_astral_compound.pdf.
 
-Inputs: experiments/results/revision_20261123/astral_validation/ written by
+Inputs: revision/results/revision_20261123/astral_validation/ written by
 experiments/astral_validation/score.py (labels from libsearch.py and features.py).
 Run: uv run --no-project --with pandas --with matplotlib python experiments/render_astral_si.py
 """
@@ -13,7 +13,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
 REPO = Path(__file__).resolve().parent.parent
-R = REPO / 'experiments/results/revision_20261123/astral_validation'
+R = REPO / 'revision/results/revision_20261123/astral_validation'
 q = pd.read_csv(R / 'astral_label_quality.csv')
 au = pd.read_csv(R / 'astral_top20_audit.csv')
 S = json.load(open(R / 'label_summary.json'))

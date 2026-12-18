@@ -11,7 +11,7 @@ import pandas as pd
 from scipy.stats import t
 
 REPO = Path(__file__).resolve().parent.parent
-R = REPO / 'experiments/results/revision_20261210'; R.mkdir(parents=True, exist_ok=True)
+R = REPO / 'revision/results/revision_20261210'; R.mkdir(parents=True, exist_ok=True)
 A3 = Path('/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261123')
 A7 = Path('/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261127')
 SRC = {'rerun016c': A3 / 'rerun016b/250379/table_times.csv', 'falcon016c': A7 / 'falcon016/250381/times.csv'}

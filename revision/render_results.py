@@ -7,7 +7,7 @@ if (Path(__file__).resolve().parent/'results/mtbls1311_labels').exists():
     raise SystemExit('Historical 9-Nov renderer: later MTBLS1311 edits are present. See mtbls1311_validation_edits.json; refusing to overwrite the current manuscript.')
 import pandas as pd
 ROOT=Path('/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261109');REPO=Path(__file__).resolve().parent.parent
-OUT=REPO/'experiments/results';OUT.mkdir(exist_ok=True)
+OUT=REPO/'revision/results';OUT.mkdir(exist_ok=True)
 copy={
  'timing/timing_summary.csv':'timing_summary.csv','timing/timing_runs.csv':'timing_runs.csv','timing/stage_summary.csv':'stage_summary.csv','timing/assignment_checks.csv':'assignment_checks.csv',
  'profile/stage_profile_summary.csv':'stage_profile_summary.csv','profile/stage_profile_runs.csv':'stage_profile_runs.csv','profile/counter_limits.json':'counter_limits.json',

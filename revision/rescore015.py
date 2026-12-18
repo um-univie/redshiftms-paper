@@ -2,7 +2,7 @@
 archived Falcon 0.1.3 and RedshiftMS 0.1.2 outputs scored the same way (rescore_target_labels.py policy).
 
 Inputs: archived sweep (sweep_falcon013_20260805_000821), the 0.1.5 sweep from rerun015_quality.sbatch,
-target_labels_v2. Output: experiments/results/revision_20261123/quality015_*.csv and the regenerated
+target_labels_v2. Output: revision/results/revision_20261123/quality015_*.csv and the regenerated
 main-text quality figure (figures/revision_quality_coverage.pdf, previous version kept as
 figures/revision_quality_coverage_v012.pdf).
 usage (SLURM): rescore015.py <quality job id>
@@ -24,7 +24,7 @@ A = Path('/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261123')
 NEW = A / 'rerun015_quality' / sys.argv[1] / 'sweep'
 OLDSWEEP = OLD / 'manuscript/reproduce/results/sweep_falcon013_20260805_000821'
 MSRT = OLD / 'baseline-427eb43/bin/msrt_purity_from_csv'
-R = REPO / 'experiments/results/revision_20261123'
+R = REPO / 'revision/results/revision_20261123'
 assert (A / 'rerun015_quality' / sys.argv[1] / 'COMPLETE').exists()
 
 TOOLS = {  # name -> (sweep root, subdir, file)

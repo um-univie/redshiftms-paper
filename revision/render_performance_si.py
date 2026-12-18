@@ -1,6 +1,6 @@
 """Render the SI section for the 23-26 November performance experiments (revision_performance_si.tex).
 
-Every number comes from experiments/results/revision_20261123/ (copied from the artifact bundle
+Every number comes from revision/results/revision_20261123/ (copied from the artifact bundle
 /scr/kaldra/muhlir/artifacts/redshiftms-revision-20261123/) or, for the synthetic-bucket runs, from
 that bundle directly. Run: uv run --with pandas python experiments/render_performance_si.py
 """
@@ -9,7 +9,7 @@ import json
 import pandas as pd
 
 REPO = Path(__file__).resolve().parent.parent
-R = REPO / 'experiments/results/revision_20261123'
+R = REPO / 'revision/results/revision_20261123'
 A = Path('/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261123')
 out = []
 w = out.append

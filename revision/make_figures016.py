@@ -16,14 +16,14 @@ import pandas as pd
 from matplotlib.ticker import FuncFormatter, NullFormatter
 
 REPO = Path(__file__).resolve().parent.parent
-R = REPO / 'experiments/results'
+R = REPO / 'revision/results'
 BLUE, ORANGE, MUTED, INK = '#2a78d6', '#eb6834', '#9a9a94', '#2b2b28'
 FMT = FuncFormatter(lambda v, _: f'{v:g}')
 
 # ---------- PXD000561 scaling, 0.1.6 only ----------
 s = pd.read_csv(R / 'revision_20261210/scaling016_summary.csv')
 plt.rcParams.update({'font.size': 10, 'axes.spines.top': False, 'axes.spines.right': False, 'pdf.fonttype': 42})
-fig, axes = plt.subplots(1, 2, figsize=(10.5, 4.6), constrained_layout=True)
+fig, axes = plt.subplots(1, 2, figsize=(7.2, 3.4), constrained_layout=True)
 for mode, ing, color, ls, mk in [('approx', 'lowmem', BLUE, '-', 'o'), ('approx', 'normal', BLUE, '--', 's'),
                                 ('exact', 'lowmem', ORANGE, '-', 'o'), ('exact', 'normal', ORANGE, '--', 's')]:
     lab = ('Hashed' if mode == 'approx' else 'CLI exact') + ', ' + ('streaming' if ing == 'lowmem' else 'in memory')
@@ -34,7 +34,7 @@ for mode, ing, color, ls, mk in [('approx', 'lowmem', BLUE, '-', 'o'), ('approx'
 for ax, yl in zip(axes, ['Wall time (s)', 'Peak VmRSS (GiB)']):
     ax.set_xlabel('Input spectra (millions)'); ax.set_ylabel(yl); ax.set_ylim(bottom=0); ax.grid(alpha=.2)
     xs = sorted(s.input_spectra.unique() / 1e6); ax.set_xticks(xs, [f'{v:.2f}' for v in xs])
-fig.legend(*axes[0].get_legend_handles_labels(), fontsize=8, loc='outside lower center', ncol=4, frameon=False)
+fig.legend(*axes[0].get_legend_handles_labels(), fontsize=8, loc='outside lower center', ncol=2, frameon=False)
 fig.savefig(REPO / 'figures/revision_scaling_counts.pdf'); fig.savefig(R / 'revision_20261210/scaling016_only.png', dpi=150)
 plt.close(fig)
 

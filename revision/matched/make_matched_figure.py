@@ -1,4 +1,4 @@
-"""Figure: why exact neighbour search needs complete linkage.
+"""Figure: why exhaustive neighbour search needs complete linkage.
 (a) schematic, (b) Falcon's neighbour recall by precursor bucket size (falcon_recall data),
 (c, d) pair error against clustering rate at matched settings (Falcon defaults; RedshiftMS -p default with
 single and complete linkage), PXD021518 and PXD000561, epsilon sweep.
@@ -13,8 +13,8 @@ import matplotlib.pyplot as plt
 
 REPO = Path(__file__).resolve().parent.parent.parent
 M = Path('/scr/kaldra/muhlir/artifacts/redshiftms-matched-20261212/quality')
-REC = REPO / 'experiments/results/revision_20261123'
-OUT = REPO / 'experiments/results/matched_20261212'; OUT.mkdir(parents=True, exist_ok=True)
+REC = REPO / 'revision/results/revision_20261123'
+OUT = REPO / 'revision/results/matched_20261212'; OUT.mkdir(parents=True, exist_ok=True)
 BLUE, ORANGE, AQUA, MUTED, INK, RED = '#2a78d6', '#eb6834', '#1baf7a', '#9a9a94', '#2b2b28', '#d23c3c'
 plt.rcParams.update({'font.size': 8, 'axes.spines.top': False, 'axes.spines.right': False,
                      'axes.edgecolor': MUTED, 'axes.labelcolor': INK, 'xtick.color': INK, 'ytick.color': INK,
@@ -32,7 +32,7 @@ p2 = [(0.74, 0.6), (0.82, 0.38), (0.84, 0.75), (0.92, 0.55)]
 bridge = (0.5, 0.57)
 def edges(pts):
     return [(a, b) for i, a in enumerate(pts) for b in pts[i + 1:]]
-panels = [(0.0, 'Approximate index'), (1.05, 'Exact search\nsingle linkage'), (2.1, 'Exact search\ncomplete linkage')]
+panels = [(0.0, 'Approximate index'), (1.05, 'Exhaustive search\nsingle linkage'), (2.1, 'Exhaustive search\ncomplete linkage')]
 for k, (dx, title) in enumerate(panels):
     sx = lambda p: (dx + p[0] * 0.95, p[1])
     for a, b in edges(p1) + edges(p2):
@@ -85,7 +85,7 @@ for j, (ds, letter) in enumerate([('PXD021518', 'c'), ('PXD000561', 'd')]):
     if j == 0: handles = ax.get_legend_handles_labels()
 fig.legend(*handles, loc='outside lower center', ncol=3, fontsize=7)
 ax = fig.add_subplot(gs[1, 2]); ax.set_title('e', loc='left', fontweight='bold')
-mr = pd.read_csv(REPO / 'experiments/results/matched_20261212/matched_rate.csv')
+mr = pd.read_csv(REPO / 'revision/results/matched_20261212/matched_rate.csv')
 dss = list(dict.fromkeys(mr.dataset))
 for i, (c, col) in enumerate([('falcon', ORANGE), ('single', BLUE), ('complete_graph', AQUA)]):
     v = mr[mr.config == c].set_index('dataset').loc[dss, 'pair_error'] * 100

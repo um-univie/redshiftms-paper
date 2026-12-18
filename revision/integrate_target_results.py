@@ -118,7 +118,7 @@ or unlabelled spectra. This is a scan-RT display, not an extracted-ion chromatog
 # State the correction in the main Methods, alongside the historical extraction.
 edit('main.tex','This limitation must be\nresolved before treating every retained label as an independently confirmed\nidentity.','For the revised Arabidopsis analyses, we exclude decoy-only assignments and\nscans with competing I/L-distinct target sequences among all q-filtered PSMs,\nretain only the original chosen sequence under I/L equivalence, and restrict\nlabels to the selected acquisition files. Human tuning-label correction remains\npending; target support is not a guarantee of chemical correctness.','M08: describe the implemented correction rather than leaving the resolved issue pending')
 # Compact checked outputs; original result tables remain available as history.
-dest=REPO/'experiments/results/methods_metrics'
+dest=REPO/'revision/results/methods_metrics'
 for p in OUT.glob('*'):
  if p.suffix in ['.csv','.json']:shutil.copy2(p,dest/p.name)
 record.write_text(json.dumps(changes,indent=2)+'\n')

@@ -1,6 +1,6 @@
 """Retrieve the six pinned acquisition files; verify size and SHA-256.
 
-Requires experiments/results/mtbls1311/input_manifest.json from the first verified
+Requires revision/results/mtbls1311/input_manifest.json from the first verified
 download. Partial downloads and all outputs remain under the artifact prefix.
 """
 import hashlib

@@ -16,10 +16,10 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
 REPO = Path(__file__).resolve().parent.parent
-R = REPO / 'experiments/results' / (sys.argv[2] if len(sys.argv) > 2 else 'revision_20261205'); R.mkdir(parents=True, exist_ok=True)
+R = REPO / 'revision/results' / (sys.argv[2] if len(sys.argv) > 2 else 'revision_20261205'); R.mkdir(parents=True, exist_ok=True)
 SRC = Path('/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261123/scaling016') / sys.argv[1]
-V015 = REPO / 'experiments/results/revision_20261123/scaling015_summary.csv'
-HIST = REPO / 'experiments/results/methods_metrics/scaling_summary.csv'
+V015 = REPO / 'revision/results/revision_20261123/scaling015_summary.csv'
+HIST = REPO / 'revision/results/methods_metrics/scaling_summary.csv'
 assert (SRC / 'COMPLETE').exists()
 runs = pd.read_csv(SRC / 'scaling_runs.csv'); shutil.copyfile(SRC / 'scaling_runs.csv', R / 'scaling016_runs.csv')
 assert len(runs) == 60 and (runs.groupby('fraction').n_spectra_ingested.nunique() == 1).all()

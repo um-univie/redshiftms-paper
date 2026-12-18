@@ -6,7 +6,7 @@ from pathlib import Path
 import pandas as pd
 
 REPO = Path(__file__).resolve().parents[2]
-R = REPO / 'experiments/results/revision_20261127/mitigation'
+R = REPO / 'revision/results/revision_20261127/mitigation'
 fl = pd.read_csv(R / 'grid_floors.csv')
 DS = ['PXD023047', 'PXD021518', 'PXD000561', 'PXD000865', 'PXD004452']
 ROWS = [('falcon', 'Falcon 0.1.3 (defaults)'),

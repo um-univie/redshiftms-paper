@@ -15,7 +15,7 @@ REPO = Path(__file__).resolve().parents[2]
 g = pd.concat([pd.read_csv(p).assign(dataset=p.stem.split('_')[0]) for p in sorted((A / 'grid').glob('*.csv'))])
 g = g.drop_duplicates(['dataset', 'config', 'epsilon'], keep='last')
 g['tool'] = 'redshift'
-f = pd.read_csv(REPO / 'experiments/results/revision_20261123/quality015_sweep.csv')
+f = pd.read_csv(REPO / 'revision/results/revision_20261123/quality015_sweep.csv')
 f = f[f.tool == 'falcon'].assign(config='falcon')
 fl = A / 'falcon_scores.csv'
 if fl.exists(): f = pd.concat([f, pd.read_csv(fl).assign(config='falcon', tool='falcon')])

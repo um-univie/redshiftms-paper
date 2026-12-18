@@ -18,7 +18,7 @@ of the manuscript.
 |---|---|---|
 | EX01 to EX03: CPU-matched timing, thread scaling, stage profiles with hardware counters | `run_timing.py`, `run_thread_bench.py`, `run_profile*.py`, `perf_stages*.c`, `summarize_timing.py`, `summarize_profile*.py`, `cli_stage_timing.patch`, `*.sbatch` | `results/timing_*.csv`, `results/stage_*.csv`, `results/counter_limits.json`, `results/revision_20261123/` |
 | EX04: signed-hashing ablation | `ablation.rs`, `analyze_ablation.py` | `results/hashing_*.csv`, `results/hashing_checks.json` |
-| EX05: MTBLS1311 reference-mapped subset | `download_mtbls1311.py`, `prepare_mtbls1311.py`, `annotate_mtbls1311.py`, `score_mtbls1311.py`, `verify_mtbls1311*.py`, `audit_mtbls1311.py` | `results/mtbls1311/`, `results/mtbls1311_labels/` |
+| EX05: MTBLS1311 reference-mapped subset | `download_mtbls1311.py`, `prepare_mtbls1311.py`, `annotate_mtbls1311.py`, `score_mtbls1311.py`, `verify_mtbls1311*.py`, `audit_mtbls1311.py`; repeat with RedshiftMS 0.1.6 and Falcon: `rerun016_mtbls1311.py` | `results/mtbls1311/`, `results/mtbls1311_labels/`, `results/mtbls1311_016/` |
 | EX07: Astral compound and feature labels, largest clusters | `astral_validation/` | `results/astral_top20_*.csv`, `results/revision_20261123/astral_validation/` |
 | EX08: corrected target labels, matched purity floors, score sensitivity | `curate_target_labels.py`, `rescore_target_labels.py`, `render_target_comparison.py`, `reanalyze.py` | `results/matched_purity_floors.csv`, `results/matched_quality_points.csv`, `results/score_sensitivity_bounds.csv`, `results/unrounded_error_ratios.csv`, `results/methods_metrics/` |
 | EX09: factorial-design reanalysis (all main effects and two-factor interactions) | `reanalyze.py` | `results/factorial_effects.csv`, `results/factorial_levels.csv`, `results/factorial_grid_audit.csv` |
@@ -29,6 +29,7 @@ of the manuscript.
 | Falcon similarity work, recall and IVF comparison | `pair_work.py`, `falcon_ivf_complexity.py`, `falcon_fine.py`, `run_window_bench.py` | `results/revision_20261123/`, `results/revision_20261205/` |
 | Runtime, memory and thread scaling of RedshiftMS 0.1.6 | `make_scaling016.py`, `make_figures016.py`, `*016*.sbatch`, `*017*.sbatch` | `results/revision_20261205/`, `results/revision_20261210/` |
 | NIST20 validation | `nist_handoff/` (runner and protocol), `nist20/make_nist_figure.py` | `results/nist20_20261214/` |
+| Figures redrawn for print size | `make_partitioning_figure.py`, `make_rubisco_figure.py`, `make_si_scaling_versions.py`, `make_si_quality_versions.py`, `make_si_ex02_figure.py` | `results/` inputs named in each script |
 
 ## NIST20
 

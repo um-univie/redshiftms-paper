@@ -76,18 +76,18 @@ ax = axes[0]
 for t, ls in [(1, '--'), (80, '-')]:
     f = fc[t][fc[t].n >= 1000]; k = kx[t]
     ax.plot(f.n, f.total_s, marker='s', ls=ls, color=ORANGE, label=f'Falcon IVF, {t} thr')
-    ax.plot(k.n, k.exact_s, marker='o', ls=ls, color=BLUE, label=f'exact windowed, {t} thr')
+    ax.plot(k.n, k.exact_s, marker='o', ls=ls, color=BLUE, label=f'exhaustive windowed, {t} thr')
 f80 = fc[80][fc[80].n >= 1000]
 for _, r in f80.iloc[[2, 4, -1]].iterrows():
     ax.annotate(f'recall {r.recall:.0%}', (r.n, r.total_s), textcoords='offset points', xytext=(-4, 6), ha='right', fontsize=7, color=INK)
 ax.set_xscale('log'); ax.set_yscale('log'); ax.set_xlabel('spectra in one bucket / window'); ax.set_ylabel('time (s)')
-ax.set_title('a  Falcon index vs exact search', loc='left', fontsize=8, fontweight='bold'); ax.legend(fontsize=6.5)
+ax.set_title('A  Index cost', loc='left', fontsize=8, fontweight='bold'); ax.legend(fontsize=6.5, loc='upper center', bbox_to_anchor=(0.5, -0.22), ncol=2, frameon=False)
 ax = axes[1]
 for t, ls in [(1, '--'), (80, '-')]:
     k = kx[t]
     ax.plot(k.n, k.exact_s / k.knn_s, marker='o', ls=ls, color=BLUE, label=f'{t} thread' + ('s' if t > 1 else ''))
 ax.axhline(1, color=MUTED, lw=1, ls=':'); ax.text(2e4, 1.08, 'kNN faster above line', fontsize=7, color=INK)
-ax.set_xscale('log'); ax.set_yscale('log'); ax.yaxis.set_major_formatter(FMT); ax.yaxis.set_minor_formatter(NullFormatter()); ax.set_yticks([0.1, 0.2, 0.5, 1, 2]); ax.set_xlabel('spectra in one window'); ax.set_ylabel('exact time / IVF-kNN time')
-ax.set_title('b  IVF kNN (k = 64) relative to exact', loc='left', fontsize=8, fontweight='bold'); ax.legend(fontsize=7)
+ax.set_xscale('log'); ax.set_yscale('log'); ax.yaxis.set_major_formatter(FMT); ax.yaxis.set_minor_formatter(NullFormatter()); ax.set_yticks([0.1, 0.2, 0.5, 1, 2]); ax.set_xlabel('spectra in one window'); ax.set_ylabel('exhaustive / IVF-kNN time')
+ax.set_title('B  IVF kNN (k = 64)', loc='left', fontsize=8, fontweight='bold'); ax.legend(fontsize=7)
 fig.savefig(R / 'fig_falcon_complexity.pdf'); fig.savefig(R / 'fig_falcon_complexity.png', dpi=200)
 print('ok')

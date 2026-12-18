@@ -15,9 +15,9 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
 REPO = Path(__file__).resolve().parent.parent
-R = REPO / 'experiments/results/revision_20261123'
+R = REPO / 'revision/results/revision_20261123'
 SRC = Path('/scr/kaldra/muhlir/artifacts/redshiftms-revision-20261123/rerun015_ds4') / sys.argv[1]
-HIST = REPO / 'experiments/results/methods_metrics/scaling_summary.csv'
+HIST = REPO / 'revision/results/methods_metrics/scaling_summary.csv'
 assert (SRC / 'COMPLETE').exists()
 runs = pd.read_csv(SRC / 'scaling_runs.csv'); shutil.copyfile(SRC / 'scaling_runs.csv', R / 'scaling015_runs.csv')
 assert len(runs) == 60 and (runs.groupby('fraction').n_spectra_ingested.nunique() == 1).all()

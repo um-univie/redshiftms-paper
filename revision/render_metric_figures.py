@@ -10,7 +10,7 @@ from scipy.stats import t
 
 ROOT=Path('/scr/kaldra/muhlir/artifacts/redshiftms-methods-20261111')
 REPO=Path(__file__).resolve().parent.parent
-OUT=REPO/'experiments/results/methods_metrics'
+OUT=REPO/'revision/results/methods_metrics'
 OUT.mkdir(exist_ok=True)
 plt.rcParams.update({'font.size':10,'axes.spines.top':False,'axes.spines.right':False,'pdf.fonttype':42})
 
@@ -73,7 +73,7 @@ def astral():
         ax.plot(x,[r[col] for r in rows],marker='o',markersize=4,color=color)
         ax.set_xlabel('Epsilon');ax.set_ylabel(label);ax.axvline(.5,color='gray',lw=1,ls='--');ax.grid(alpha=.2)
     axes[0].set_ylim(.85,1);axes[1].set_ylim(0,.25);axes[2].set_ylim(0,2.5)
-    axes[2].set_title('Historical selection: epsilon 0.5',fontsize=10)
+    pass
     fig.savefig(REPO/'figures/revision_astral_metrics.pdf');fig.savefig(ROOT/'astral_metrics.png',dpi=150);plt.close(fig)
     (OUT/'astral_provenance.json').write_text(json.dumps(dict(log=str(log),log_sha256=sha(log),binary_sha256=sha(ROOT/'sources/astral_figures'),archived_source_commit='427eb433dbf48e89dc0ce6f623826c67b26dcdd9',note='Reproduction of existing figure, not new independent validation or timing evidence. Purity printed to 4 decimals; ratio reproduces historical printed-precision calculation; clustering rate also retained exactly from counts.'),indent=2)+'\n')
 
