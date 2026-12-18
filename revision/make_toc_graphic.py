@@ -10,6 +10,7 @@ from pathlib import Path
 
 import matplotlib.pyplot as plt
 import numpy as np
+from matplotlib.colors import LinearSegmentedColormap
 
 REPO = Path(__file__).resolve().parent.parent
 OUT = REPO / 'figures'
@@ -19,8 +20,12 @@ DPI = 300
 INK = '#333333'
 GREY = '#a6a6a6'
 CARD_EDGE = '#c8c8c8'
-RS_BLUE = '#3274A1'
-COLORS = ['#3274A1', '#E1812C', '#3A923A', '#9372B2', '#C44E52']
+# RedshiftMS logo colors (oxidems/redshift_logo.py): blue-to-red gradient and the word-mark red.
+LOGO_GRADIENT = ['#00ccff', '#00ffff', '#aa44ff', '#ff44aa', '#ff3366', '#ff2200']
+RS_RED = '#ff3366'
+CMAP = LinearSegmentedColormap.from_list('redshift', LOGO_GRADIENT)
+CLUSTER_STOPS = [0.0, 0.42, 0.62, 0.80, 1.0]
+COLORS = [CMAP(t) for t in CLUSTER_STOPS]
 
 # Layout in inches: one label row at the bottom, two equal content blocks and an arrow between.
 LABEL_Y = 0.13
@@ -65,14 +70,14 @@ for k in range(N_CARDS):
     mz, inten = spectrum()
     base = y0 + 0.03
     ax.vlines(x0 + 0.04 + mz * (card_w - 0.08), base, base + inten * (card_h - 0.07),
-              color=INK, lw=0.8, zorder=z + 1)
+              color=CMAP(mz), lw=1.0, zorder=z + 1)
     ax.hlines(base, x0 + 0.03, x0 + card_w - 0.03, color=CARD_EDGE, lw=0.4, zorder=z + 1)
 
 # Middle: arrow and tool name.
 ax.annotate('', xy=(ARROW_X1, MID_Y), xytext=(ARROW_X0, MID_Y),
-            arrowprops=dict(arrowstyle='-|>', color=RS_BLUE, lw=1.8, mutation_scale=10))
+            arrowprops=dict(arrowstyle='-|>', color=INK, lw=1.8, mutation_scale=10))
 ax.text(0.5 * (ARROW_X0 + ARROW_X1), MID_Y + 0.09, 'RedshiftMS', ha='center', va='bottom',
-        fontsize=7.5, fontweight='bold', color=RS_BLUE)
+        fontsize=7.5, fontweight='bold', fontstyle='italic', color=RS_RED)
 
 # Right: clusters as point clouds of different sizes and shapes, plus unclustered spectra in grey.
 w, h = RIGHT_X1 - RIGHT_X0, CONTENT_Y1 - CONTENT_Y0
